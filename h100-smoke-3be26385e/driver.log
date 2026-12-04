@@ -1,0 +1,23 @@
+GPU 0: NVIDIA H100 80GB HBM3 (UUID: GPU-9d584e72-23a5-3381-cd03-ec8f5334191b)
+===== ttfa_len.py --arms s --rounds 1 --conc 1,4 --base minicpmo_4_5_turn.yaml --stream-base minicpmo_4_5_turn_chunked.yaml
+W1204 09:33:08.198000 7 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1204 09:33:08.199000 7 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1204 09:33:08.199000 7 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[s] vllm_omni.entrypoints.cli.main serve openbmb/MiniCPM-o-4_5 --omni --host 127.0.0.1 --port 8091 --deploy-config /usr/local/lib/python3.12/dist-packages/vllm_omni/deploy/_s6_s.yaml --trust-remote-code --chat-template /usr/local/lib/python3.12/dist-packages/vllm_omni/transformers_utils/chat_templates/minicpmo45_native.jinja --chat-template-content-format openai
+[s] ready=True after 327s
+[s] probe ttft=0.049 ttfa=1.138 audio_s=16.5 err=
+  warm done {'host_used_gb': 21.53, 'host_rss_tree_gb': 40.05, 'gpu_mem_mib_util': '43500, 100'}
+  r0 short0 text ttft=0.031 lat=0.089 tok=10 | audio ttft=0.028 ttfa=0.170 lat=0.235 tok=10 audio_s=2.6 err=
+  r0 short1 text ttft=0.031 lat=0.044 tok=3 | audio ttft=0.027 ttfa=0.125 lat=0.125 tok=3 audio_s=0.9 err=
+  r0 short2 text ttft=0.028 lat=0.033 tok=2 | audio ttft=0.025 ttfa=0.116 lat=0.116 tok=2 audio_s=0.9 err=
+  r0 short3 text ttft=0.024 lat=0.089 tok=11 | audio ttft=0.021 ttfa=0.165 lat=0.242 tok=11 audio_s=2.4 err=
+  r0 medium0 text ttft=0.024 lat=0.338 tok=52 | audio ttft=0.022 ttfa=0.265 lat=1.017 tok=52 audio_s=16.5 err=
+  r0 medium1 text ttft=0.023 lat=0.370 tok=55 | audio ttft=0.024 ttfa=0.262 lat=1.140 tok=55 audio_s=18.9 err=
+  r0 medium2 text ttft=0.026 lat=0.301 tok=44 | audio ttft=0.024 ttfa=0.267 lat=0.908 tok=44 audio_s=14.8 err=
+  r0 medium3 text ttft=0.027 lat=0.321 tok=46 | audio ttft=0.022 ttfa=0.265 lat=0.895 tok=46 audio_s=14.0 err=
+  r0 long0 text ttft=0.026 lat=0.930 tok=146 | audio ttft=0.024 ttfa=0.267 lat=2.858 tok=146 audio_s=46.0 err=
+  r0 long1 text ttft=0.023 lat=1.132 tok=173 | audio ttft=0.022 ttfa=0.268 lat=2.931 tok=173 audio_s=47.6 err=
+  r0 long2 text ttft=0.027 lat=0.695 tok=111 | audio ttft=0.023 ttfa=0.247 lat=2.091 tok=111 audio_s=35.4 err=
+  r0 long3 text ttft=0.027 lat=1.001 tok=157 | audio ttft=0.022 ttfa=0.266 lat=2.620 tok=157 audio_s=42.9 err=
+  r0 c4 wall=6.4s ttfa=[0.726, 0.759, 0.768, 0.77, 0.828, 0.489, 0.484, 0.39]
+===== ttfa_len.py rc 0

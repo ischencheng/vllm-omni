@@ -1,0 +1,108 @@
+GPU 0: NVIDIA H100 80GB HBM3 (UUID: GPU-2109e47e-d58c-ed8c-440d-63bf8e50dc12)
+===== ttfa_len.py --arms s,k --rounds 2 --conc 1,4 --base minicpmo_4_5_turn.yaml --stream-base minicpmo_4_5_turn_chunked.yaml
+W1119 04:13:47.945000 7 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1119 04:13:47.946000 7 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1119 04:13:47.947000 7 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[s] vllm_omni.entrypoints.cli.main serve openbmb/MiniCPM-o-4_5 --omni --host 127.0.0.1 --port 8091 --deploy-config /usr/local/lib/python3.12/dist-packages/vllm_omni/deploy/_s6_s.yaml --trust-remote-code --chat-template /usr/local/lib/python3.12/dist-packages/vllm_omni/transformers_utils/chat_templates/minicpmo45_native.jinja --chat-template-content-format openai
+[s] ready=True after 429s
+[s] probe ttft=0.455 ttfa=1.823 audio_s=16.6 err=
+  warm done {'host_used_gb': 23.34, 'host_rss_tree_gb': 43.27, 'gpu_mem_mib_util': '43590, 100'}
+  r0 short0 text ttft=0.028 lat=0.090 tok=10 | audio ttft=0.030 ttfa=0.182 lat=0.258 tok=10 audio_s=2.6 err=
+  r0 short1 text ttft=0.029 lat=0.043 tok=3 | audio ttft=0.028 ttfa=0.138 lat=0.138 tok=3 audio_s=0.9 err=
+  r0 short2 text ttft=0.029 lat=0.035 tok=2 | audio ttft=0.031 ttfa=0.136 lat=0.136 tok=2 audio_s=0.9 err=
+  r0 short3 text ttft=0.026 lat=0.096 tok=11 | audio ttft=0.028 ttfa=0.187 lat=0.261 tok=11 audio_s=2.4 err=
+  r0 medium0 text ttft=0.026 lat=0.353 tok=48 | audio ttft=0.028 ttfa=0.293 lat=1.131 tok=48 audio_s=16.6 err=
+  r0 medium1 text ttft=0.030 lat=0.413 tok=57 | audio ttft=0.029 ttfa=0.289 lat=1.341 tok=57 audio_s=20.8 err=
+  r0 medium2 text ttft=0.029 lat=0.321 tok=44 | audio ttft=0.028 ttfa=0.294 lat=0.996 tok=44 audio_s=15.0 err=
+  r0 medium3 text ttft=0.028 lat=0.341 tok=46 | audio ttft=0.031 ttfa=0.300 lat=1.014 tok=46 audio_s=14.4 err=
+  r0 long0 text ttft=0.031 lat=0.923 tok=135 | audio ttft=0.029 ttfa=0.300 lat=2.839 tok=135 audio_s=42.4 err=
+  r0 long1 text ttft=0.030 lat=1.091 tok=155 | audio ttft=0.030 ttfa=0.301 lat=2.985 tok=155 audio_s=42.7 err=
+  r0 long2 text ttft=0.031 lat=0.673 tok=102 | audio ttft=0.031 ttfa=0.281 lat=2.121 tok=102 audio_s=32.8 err=
+  r0 long3 text ttft=0.032 lat=1.086 tok=159 | audio ttft=0.031 ttfa=0.302 lat=3.023 tok=159 audio_s=44.5 err=
+  r0 c4 wall=6.8s ttfa=[0.831, 0.884, 0.867, 0.885, 0.632, 0.623, 0.558, 0.432]
+  r1 short0 text ttft=0.030 lat=0.091 tok=10 | audio ttft=0.028 ttfa=0.177 lat=0.248 tok=10 audio_s=2.6 err=
+  r1 short1 text ttft=0.029 lat=0.042 tok=3 | audio ttft=0.027 ttfa=0.133 lat=0.134 tok=3 audio_s=0.9 err=
+  r1 short2 text ttft=0.027 lat=0.034 tok=2 | audio ttft=0.028 ttfa=0.125 lat=0.125 tok=2 audio_s=0.9 err=
+  r1 short3 text ttft=0.026 lat=0.095 tok=11 | audio ttft=0.026 ttfa=0.186 lat=0.257 tok=11 audio_s=2.4 err=
+  r1 medium0 text ttft=0.029 lat=0.356 tok=48 | audio ttft=0.029 ttfa=0.300 lat=1.141 tok=48 audio_s=16.6 err=
+  r1 medium1 text ttft=0.032 lat=0.414 tok=57 | audio ttft=0.029 ttfa=0.292 lat=1.353 tok=57 audio_s=20.8 err=
+  r1 medium2 text ttft=0.030 lat=0.323 tok=44 | audio ttft=0.029 ttfa=0.300 lat=1.001 tok=44 audio_s=15.0 err=
+  r1 medium3 text ttft=0.031 lat=0.344 tok=46 | audio ttft=0.028 ttfa=0.300 lat=1.007 tok=46 audio_s=14.4 err=
+  r1 long0 text ttft=0.030 lat=0.924 tok=135 | audio ttft=0.029 ttfa=0.300 lat=2.830 tok=135 audio_s=42.4 err=
+  r1 long1 text ttft=0.029 lat=1.090 tok=155 | audio ttft=0.029 ttfa=0.300 lat=2.990 tok=155 audio_s=42.7 err=
+  r1 long2 text ttft=0.032 lat=0.673 tok=102 | audio ttft=0.030 ttfa=0.284 lat=2.177 tok=102 audio_s=32.8 err=
+  r1 long3 text ttft=0.034 lat=1.087 tok=159 | audio ttft=0.031 ttfa=0.307 lat=3.090 tok=159 audio_s=44.5 err=
+  r1 c4 wall=6.2s ttfa=[0.353, 0.402, 0.353, 0.402, 0.381, 0.393, 0.381, 0.455]
+[k] vllm_omni.entrypoints.cli.main serve openbmb/MiniCPM-o-4_5 --omni --host 127.0.0.1 --port 8091 --deploy-config /usr/local/lib/python3.12/dist-packages/vllm_omni/deploy/_s6_k.yaml --trust-remote-code --chat-template /usr/local/lib/python3.12/dist-packages/vllm_omni/transformers_utils/chat_templates/minicpmo45_native.jinja --chat-template-content-format openai
+[k] ready=True after 315s
+  warm done {'host_used_gb': 23.02, 'host_rss_tree_gb': 42.86, 'gpu_mem_mib_util': '43588, 100'}
+  r0 short0 text ttft=0.030 lat=0.092 tok=10 | audio ttft=0.090 ttfa=0.185 lat=0.259 tok=10 audio_s=2.6 err=
+  r0 short1 text ttft=0.032 lat=0.045 tok=3 | audio ttft=0.042 ttfa=0.135 lat=0.228 tok=3 audio_s=2.8 err=
+  r0 short2 text ttft=0.033 lat=0.040 tok=2 | audio ttft=0.036 ttfa=0.125 lat=0.202 tok=2 audio_s=2.7 err=
+  r0 short3 text ttft=0.031 lat=0.100 tok=11 | audio ttft=0.097 ttfa=0.186 lat=0.264 tok=11 audio_s=2.4 err=
+  r0 medium0 text ttft=0.030 lat=0.358 tok=48 | audio ttft=0.355 ttfa=0.448 lat=1.056 tok=48 audio_s=15.0 err=
+  r0 medium1 text ttft=0.031 lat=0.413 tok=57 | audio ttft=0.409 ttfa=0.507 lat=1.311 tok=57 audio_s=19.4 err=
+  r0 medium2 text ttft=0.030 lat=0.321 tok=44 | audio ttft=0.321 ttfa=0.413 lat=0.971 tok=44 audio_s=13.6 err=
+  r0 medium3 text ttft=0.031 lat=0.342 tok=46 | audio ttft=0.340 ttfa=0.434 lat=1.022 tok=46 audio_s=14.3 err=
+  r0 long0 text ttft=0.030 lat=0.920 tok=135 | audio ttft=0.919 ttfa=1.015 lat=2.827 tok=135 audio_s=42.2 err=
+  r0 long1 text ttft=0.030 lat=1.088 tok=155 | audio ttft=1.089 ttfa=1.191 lat=2.998 tok=155 audio_s=42.4 err=
+  r0 long2 text ttft=0.030 lat=0.670 tok=102 | audio ttft=0.669 ttfa=0.769 lat=2.011 tok=102 audio_s=29.9 err=
+  r0 long3 text ttft=0.030 lat=1.081 tok=159 | audio ttft=1.080 ttfa=1.176 lat=2.883 tok=159 audio_s=40.8 err=
+  r0 c4 wall=7.2s ttfa=[0.891, 0.892, 0.837, 0.872, 1.306, 1.458, 1.178, 1.534]
+  r1 short0 text ttft=0.029 lat=0.091 tok=10 | audio ttft=0.089 ttfa=0.177 lat=0.248 tok=10 audio_s=2.6 err=
+  r1 short1 text ttft=0.029 lat=0.042 tok=3 | audio ttft=0.038 ttfa=0.124 lat=0.207 tok=3 audio_s=2.8 err=
+  r1 short2 text ttft=0.026 lat=0.032 tok=2 | audio ttft=0.032 ttfa=0.120 lat=0.192 tok=2 audio_s=2.7 err=
+  r1 short3 text ttft=0.026 lat=0.095 tok=11 | audio ttft=0.094 ttfa=0.181 lat=0.251 tok=11 audio_s=2.4 err=
+  r1 medium0 text ttft=0.026 lat=0.352 tok=48 | audio ttft=0.352 ttfa=0.442 lat=1.051 tok=48 audio_s=15.0 err=
+  r1 medium1 text ttft=0.030 lat=0.412 tok=57 | audio ttft=0.409 ttfa=0.502 lat=1.290 tok=57 audio_s=19.4 err=
+  r1 medium2 text ttft=0.030 lat=0.321 tok=44 | audio ttft=0.319 ttfa=0.410 lat=0.953 tok=44 audio_s=13.6 err=
+  r1 medium3 text ttft=0.029 lat=0.341 tok=46 | audio ttft=0.338 ttfa=0.429 lat=0.998 tok=46 audio_s=14.3 err=
+  r1 long0 text ttft=0.029 lat=0.920 tok=135 | audio ttft=0.918 ttfa=1.011 lat=2.789 tok=135 audio_s=42.2 err=
+  r1 long1 text ttft=0.029 lat=1.088 tok=155 | audio ttft=1.085 ttfa=1.178 lat=2.953 tok=155 audio_s=42.4 err=
+  r1 long2 text ttft=0.029 lat=0.669 tok=102 | audio ttft=0.667 ttfa=0.761 lat=1.995 tok=102 audio_s=29.9 err=
+  r1 long3 text ttft=0.029 lat=1.080 tok=159 | audio ttft=1.078 ttfa=1.172 lat=2.877 tok=159 audio_s=40.8 err=
+  r1 c4 wall=5.3s ttfa=[0.535, 0.516, 0.48, 0.53, 1.138, 1.39, 1.03, 1.41]
+===== ttfa_len.py rc 0
+===== quality_ab.py --arms k,s --repeats 1 --stream-base minicpmo_4_5_turn_chunked.yaml
+
+Loading weights:   0%|          | 0/479 [00:00<?, ?it/s]
+Loading weights:  19%|█▉        | 92/479 [00:00<00:00, 878.52it/s]
+Loading weights:  38%|███▊      | 180/479 [00:00<00:00, 870.28it/s]
+Loading weights: 100%|██████████| 479/479 [00:00<00:00, 1811.33it/s]
+[transformers] Using `chunk_length_s` is very experimental with seq2seq models. The results will not necessarily be entirely accurate and will have caveats. More information: https://github.com/huggingface/transformers/pull/20104. Ignore this warning with pipeline(..., ignore_warning=True). To use Whisper for long-form transcription, use rather the model's `generate` method directly as the model relies on its own chunking mechanism (cf. Whisper original paper, section 3.8. Long-form Transcription).
+W1119 04:29:08.614000 2198 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1119 04:29:08.614000 2198 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1119 04:29:08.615000 2198 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[k] ready=True after 318s
+[transformers] Using custom `forced_decoder_ids` from the (generation) config. This is deprecated in favor of the `task` and `language` flags/config options.
+[transformers] Passing `generation_config` together with generation-related arguments=({'suppress_tokens', 'begin_suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+  k medium0 rep0 ttfa=0.463 audio_s=15.0 wer=0.048 tok=48 err=
+  k medium1 rep0 ttfa=0.497 audio_s=19.4 wer=0.000 tok=57 err=
+  k medium2 rep0 ttfa=0.406 audio_s=13.6 wer=0.000 tok=44 err=
+  k medium3 rep0 ttfa=0.424 audio_s=14.3 wer=0.152 tok=46 err=
+  k long0 rep0 ttfa=0.996 audio_s=42.2 wer=0.048 tok=135 err=
+  k long1 rep0 ttfa=1.157 audio_s=42.4 wer=0.000 tok=155 err=
+  k long2 rep0 ttfa=0.749 audio_s=29.9 wer=0.012 tok=102 err=
+  k long3 rep0 ttfa=1.146 audio_s=40.8 wer=0.817 tok=159 err=
+  k extra0 rep0 ttfa=0.677 audio_s=26.4 wer=0.032 tok=85 err=
+  k extra1 rep0 ttfa=0.526 audio_s=18.4 wer=0.000 tok=62 err=
+[transformers] You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+  k extra2 rep0 ttfa=0.587 audio_s=22.5 wer=0.069 tok=70 err=
+  k extra3 rep0 ttfa=0.438 audio_s=14.6 wer=0.086 tok=50 err=
+[k] summary {'n': 12, 'mean_wer': 0.10517129002378924, 'mean_audio_s': 24.956666666666667}
+[s] ready=True after 288s
+  s medium0 rep0 ttfa=0.307 audio_s=16.6 wer=0.048 tok=48 err=
+  s medium1 rep0 ttfa=0.287 audio_s=20.8 wer=0.000 tok=57 err=
+  s medium2 rep0 ttfa=0.294 audio_s=15.0 wer=0.000 tok=44 err=
+  s medium3 rep0 ttfa=0.293 audio_s=14.4 wer=0.152 tok=46 err=
+  s long0 rep0 ttfa=0.295 audio_s=42.4 wer=0.048 tok=135 err=
+  s long1 rep0 ttfa=0.293 audio_s=42.7 wer=0.000 tok=155 err=
+  s long2 rep0 ttfa=0.274 audio_s=32.8 wer=0.012 tok=102 err=
+  s long3 rep0 ttfa=0.297 audio_s=44.5 wer=0.018 tok=159 err=
+  s extra0 rep0 ttfa=0.283 audio_s=25.2 wer=0.000 tok=85 err=
+  s extra1 rep0 ttfa=0.289 audio_s=19.3 wer=0.021 tok=62 err=
+  s extra2 rep0 ttfa=0.293 audio_s=21.0 wer=0.069 tok=70 err=
+  s extra3 rep0 ttfa=0.292 audio_s=15.0 wer=0.086 tok=50 err=
+[s] summary {'n': 12, 'mean_wer': 0.03774813702150779, 'mean_audio_s': 25.8}
+===== quality_ab.py rc 0
