@@ -1,0 +1,5097 @@
+{
+ "arm": "on",
+ "round": 0,
+ "ready": true,
+ "startup_s": 237,
+ "edge": [
+  {
+   "status": 200,
+   "ttft_s": 0.050096173000042654,
+   "usage": {
+    "prompt_tokens": 1047,
+    "total_tokens": 1048,
+    "completion_tokens": 1
+   },
+   "latency_s": 0.06391651700005241,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 1047,
+   "completion_tokens": 1,
+   "workload": "edge",
+   "label": "miss_1tok",
+   "conversation": 0,
+   "turn": 0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.16809979900006056,
+   "usage": {
+    "prompt_tokens": 1044,
+    "total_tokens": 1065,
+    "completion_tokens": 21
+   },
+   "ttfa_s": 0.2523647579999988,
+   "latency_s": 0.49318668299997626,
+   "text": "The capital of China is Beijing. The Great Wall, the Forbidden City, and the Summer Palace.",
+   "cached_tokens": null,
+   "prompt_tokens": 1044,
+   "completion_tokens": 21,
+   "audio_s": 7.16,
+   "workload": "edge",
+   "label": "seed",
+   "conversation": 0,
+   "turn": 0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02622809500007861,
+   "usage": {
+    "prompt_tokens": 1098,
+    "total_tokens": 1099,
+    "completion_tokens": 1
+   },
+   "latency_s": 0.038848933000053876,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 1098,
+   "completion_tokens": 1,
+   "workload": "edge",
+   "label": "hit_1tok",
+   "conversation": 0,
+   "turn": 0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.15364099999999326,
+   "usage": {
+    "prompt_tokens": 1145,
+    "total_tokens": 1164,
+    "completion_tokens": 19
+   },
+   "ttfa_s": 0.2315165470000693,
+   "latency_s": 0.4421157880000237,
+   "text": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+   "cached_tokens": null,
+   "prompt_tokens": 1145,
+   "completion_tokens": 19,
+   "audio_s": 6.44,
+   "workload": "edge",
+   "label": "after",
+   "conversation": 0,
+   "turn": 0
+  }
+ ],
+ "text": {
+  "miss": {
+   "n": 4,
+   "ok": 4,
+   "ttft_p50": 0.0488,
+   "ttft_p90": 0.05,
+   "ttfa_p50": null,
+   "latency_mean": 0.2676,
+   "audio_s_mean": null,
+   "cached_mean": null,
+   "prompt_mean": 1050.0,
+   "completion_mean": 35.0
+  },
+  "hit": {
+   "n": 20,
+   "ok": 20,
+   "ttft_p50": 0.0276,
+   "ttft_p90": 0.0302,
+   "ttfa_p50": null,
+   "latency_mean": 0.0964,
+   "audio_s_mean": null,
+   "cached_mean": null,
+   "prompt_mean": 1192.9,
+   "completion_mean": 24.0
+  }
+ },
+ "text_long": {
+  "miss": {
+   "n": 2,
+   "ok": 2,
+   "ttft_p50": 0.2096,
+   "ttft_p90": 0.2096,
+   "ttfa_p50": null,
+   "latency_mean": 0.5074,
+   "audio_s_mean": null,
+   "cached_mean": null,
+   "prompt_mean": 4040.5,
+   "completion_mean": 49.5
+  },
+  "hit": {
+   "n": 6,
+   "ok": 6,
+   "ttft_p50": 0.0348,
+   "ttft_p90": 0.0355,
+   "ttfa_p50": null,
+   "latency_mean": 0.1906,
+   "audio_s_mean": null,
+   "cached_mean": null,
+   "prompt_mean": 4140.6667,
+   "completion_mean": 30.0
+  }
+ },
+ "conv_audio": {
+  "miss": {
+   "n": 3,
+   "ok": 3,
+   "ttft_p50": 0.301,
+   "ttft_p90": 0.4348,
+   "ttfa_p50": 0.3822,
+   "latency_mean": 0.8818,
+   "audio_s_mean": 13.6267,
+   "cached_mean": null,
+   "prompt_mean": 1047.6667,
+   "completion_mean": 42.6667
+  },
+  "hit": {
+   "n": 12,
+   "ok": 12,
+   "ttft_p50": 0.1325,
+   "ttft_p90": 0.2783,
+   "ttfa_p50": 0.2116,
+   "latency_mean": 0.4948,
+   "audio_s_mean": 8.0233,
+   "cached_mean": null,
+   "prompt_mean": 1170.5,
+   "completion_mean": 27.1667
+  }
+ },
+ "text_c8": {
+  "miss": {
+   "n": 8,
+   "ok": 8,
+   "ttft_p50": 0.4202,
+   "ttft_p90": 0.4245,
+   "ttfa_p50": null,
+   "latency_mean": 0.7572,
+   "audio_s_mean": null,
+   "cached_mean": null,
+   "prompt_mean": 1054.25,
+   "completion_mean": 42.625
+  },
+  "hit": {
+   "n": 32,
+   "ok": 32,
+   "ttft_p50": 0.0697,
+   "ttft_p90": 0.0804,
+   "ttfa_p50": null,
+   "latency_mean": 0.2143,
+   "audio_s_mean": null,
+   "cached_mean": null,
+   "prompt_mean": 1175.9375,
+   "completion_mean": 26.875
+  },
+  "wall_s": 2.067
+ },
+ "mcq": {
+  "miss": {
+   "n": 40,
+   "ok": 40,
+   "ttft_p50": 0.047,
+   "ttft_p90": 0.0593,
+   "ttfa_p50": null,
+   "latency_mean": 0.052,
+   "audio_s_mean": null,
+   "cached_mean": null,
+   "prompt_mean": 819.725,
+   "completion_mean": 2.15
+  },
+  "hit": {
+   "n": 120,
+   "ok": 120,
+   "ttft_p50": 0.0295,
+   "ttft_p90": 0.0425,
+   "ttfa_p50": null,
+   "latency_mean": 0.0371,
+   "audio_s_mean": null,
+   "cached_mean": null,
+   "prompt_mean": 1028.0833,
+   "completion_mean": 2.0
+  },
+  "acc_turn0": 0.7,
+  "acc_later": 0.75,
+  "correct": 118,
+  "n": 160,
+  "unparsed": 1
+ },
+ "rows": [
+  {
+   "status": 200,
+   "ttft_s": 0.050038930000027904,
+   "usage": {
+    "prompt_tokens": 1052,
+    "total_tokens": 1073,
+    "completion_tokens": 21
+   },
+   "latency_s": 0.16828820199998518,
+   "text": "The capital of China is Beijing. The Great Wall, the Forbidden City, and the Summer Palace.",
+   "cached_tokens": null,
+   "prompt_tokens": 1052,
+   "completion_tokens": 21,
+   "workload": "text",
+   "conversation": 0,
+   "turn": 0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.029583778000073835,
+   "usage": {
+    "prompt_tokens": 1106,
+    "total_tokens": 1128,
+    "completion_tokens": 22
+   },
+   "latency_s": 0.1694019170000729,
+   "text": "A hash map uses collision resolution techniques like chaining or open addressing to handle collisions, ensuring efficient data retrieval.",
+   "cached_tokens": null,
+   "prompt_tokens": 1106,
+   "completion_tokens": 22,
+   "workload": "text",
+   "conversation": 0,
+   "turn": 1
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.027820829999996022,
+   "usage": {
+    "prompt_tokens": 1153,
+    "total_tokens": 1172,
+    "completion_tokens": 19
+   },
+   "latency_s": 0.15337955199993303,
+   "text": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+   "cached_tokens": null,
+   "prompt_tokens": 1153,
+   "completion_tokens": 19,
+   "workload": "text",
+   "conversation": 0,
+   "turn": 2
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.028193954000016674,
+   "usage": {
+    "prompt_tokens": 1207,
+    "total_tokens": 1234,
+    "completion_tokens": 27
+   },
+   "latency_s": 0.05453151500000786,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1207,
+   "completion_tokens": 27,
+   "workload": "text",
+   "conversation": 0,
+   "turn": 3
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.03024702100003651,
+   "usage": {
+    "prompt_tokens": 1257,
+    "total_tokens": 1281,
+    "completion_tokens": 24
+   },
+   "latency_s": 0.16266935600003762,
+   "text": "Let me think. I would say the first step is to understand the basic idea, then add a simple example.",
+   "cached_tokens": null,
+   "prompt_tokens": 1257,
+   "completion_tokens": 24,
+   "workload": "text",
+   "conversation": 0,
+   "turn": 4
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.03028760200004399,
+   "usage": {
+    "prompt_tokens": 1302,
+    "total_tokens": 1329,
+    "completion_tokens": 27
+   },
+   "latency_s": 0.057162049999988085,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1302,
+   "completion_tokens": 27,
+   "workload": "text",
+   "conversation": 0,
+   "turn": 5
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04881063400000585,
+   "usage": {
+    "prompt_tokens": 1063,
+    "total_tokens": 1123,
+    "completion_tokens": 60
+   },
+   "latency_s": 0.4282572170000094,
+   "text": "The robot learned to paint. It used a brush to make colorful pictures. It practiced every day. Soon, the robot's art was amazing. People came to see its paintings. The robot was happy to share its new talent with the world. It had found a new way to express itself.",
+   "cached_tokens": null,
+   "prompt_tokens": 1063,
+   "completion_tokens": 60,
+   "workload": "text",
+   "conversation": 1,
+   "turn": 0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.027979697999967357,
+   "usage": {
+    "prompt_tokens": 1112,
+    "total_tokens": 1138,
+    "completion_tokens": 26
+   },
+   "latency_s": 0.19548298899997008,
+   "text": "TCP is connection-oriented, ensuring reliable data transfer with error checking. UDP is connectionless, offering faster transmission but without guarantees.",
+   "cached_tokens": null,
+   "prompt_tokens": 1112,
+   "completion_tokens": 26,
+   "workload": "text",
+   "conversation": 1,
+   "turn": 1
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.028946392000079868,
+   "usage": {
+    "prompt_tokens": 1160,
+    "total_tokens": 1187,
+    "completion_tokens": 27
+   },
+   "latency_s": 0.05601155800002289,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1160,
+   "completion_tokens": 27,
+   "workload": "text",
+   "conversation": 1,
+   "turn": 2
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.028216850999911003,
+   "usage": {
+    "prompt_tokens": 1208,
+    "total_tokens": 1237,
+    "completion_tokens": 29
+   },
+   "latency_s": 0.07617174799997883,
+   "text": "Okay, here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1208,
+   "completion_tokens": 29,
+   "workload": "text",
+   "conversation": 1,
+   "turn": 3
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.027888679000056982,
+   "usage": {
+    "prompt_tokens": 1256,
+    "total_tokens": 1283,
+    "completion_tokens": 27
+   },
+   "latency_s": 0.0544385330000523,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1256,
+   "completion_tokens": 27,
+   "workload": "text",
+   "conversation": 1,
+   "turn": 4
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.027605597000047055,
+   "usage": {
+    "prompt_tokens": 1300,
+    "total_tokens": 1322,
+    "completion_tokens": 22
+   },
+   "latency_s": 0.16785416400000486,
+   "text": "Okay, I can do that. I will focus on the most important points and leave out the rest.",
+   "cached_tokens": null,
+   "prompt_tokens": 1300,
+   "completion_tokens": 22,
+   "workload": "text",
+   "conversation": 1,
+   "turn": 5
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.047228916999983994,
+   "usage": {
+    "prompt_tokens": 1050,
+    "total_tokens": 1085,
+    "completion_tokens": 35
+   },
+   "latency_s": 0.2720801539999229,
+   "text": "Romeo and Juliet is a tragic love story about two young lovers from feuding families in Verona. Their secret marriage and eventual deaths bring peace to their families.",
+   "cached_tokens": null,
+   "prompt_tokens": 1050,
+   "completion_tokens": 35,
+   "workload": "text",
+   "conversation": 2,
+   "turn": 0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02653300000008585,
+   "usage": {
+    "prompt_tokens": 1101,
+    "total_tokens": 1128,
+    "completion_tokens": 27
+   },
+   "latency_s": 0.053604974000108996,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1101,
+   "completion_tokens": 27,
+   "workload": "text",
+   "conversation": 2,
+   "turn": 1
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02678143100001762,
+   "usage": {
+    "prompt_tokens": 1148,
+    "total_tokens": 1175,
+    "completion_tokens": 27
+   },
+   "latency_s": 0.053897210000059204,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1148,
+   "completion_tokens": 27,
+   "workload": "text",
+   "conversation": 2,
+   "turn": 2
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.0270134520000056,
+   "usage": {
+    "prompt_tokens": 1192,
+    "total_tokens": 1219,
+    "completion_tokens": 27
+   },
+   "latency_s": 0.054084623999983705,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1192,
+   "completion_tokens": 27,
+   "workload": "text",
+   "conversation": 2,
+   "turn": 3
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.027632356000026448,
+   "usage": {
+    "prompt_tokens": 1234,
+    "total_tokens": 1261,
+    "completion_tokens": 27
+   },
+   "latency_s": 0.054971521999959805,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1234,
+   "completion_tokens": 27,
+   "workload": "text",
+   "conversation": 2,
+   "turn": 4
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.0258743780000259,
+   "usage": {
+    "prompt_tokens": 1280,
+    "total_tokens": 1298,
+    "completion_tokens": 18
+   },
+   "latency_s": 0.1460451739999371,
+   "text": "Yes, that's the main idea. The rest is just details that support it.",
+   "cached_tokens": null,
+   "prompt_tokens": 1280,
+   "completion_tokens": 18,
+   "workload": "text",
+   "conversation": 2,
+   "turn": 5
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.046762381000007736,
+   "usage": {
+    "prompt_tokens": 1035,
+    "total_tokens": 1059,
+    "completion_tokens": 24
+   },
+   "latency_s": 0.20173608900006457,
+   "text": "The sky appears blue because of Rayleigh scattering. Shorter blue wavelengths scatter more in all directions than other colors.",
+   "cached_tokens": null,
+   "prompt_tokens": 1035,
+   "completion_tokens": 24,
+   "workload": "text",
+   "conversation": 3,
+   "turn": 0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.026998852000019724,
+   "usage": {
+    "prompt_tokens": 1080,
+    "total_tokens": 1088,
+    "completion_tokens": 8
+   },
+   "latency_s": 0.06801801100004923,
+   "text": "Octopuses have three hearts.",
+   "cached_tokens": null,
+   "prompt_tokens": 1080,
+   "completion_tokens": 8,
+   "workload": "text",
+   "conversation": 3,
+   "turn": 1
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02615744399997766,
+   "usage": {
+    "prompt_tokens": 1122,
+    "total_tokens": 1146,
+    "completion_tokens": 24
+   },
+   "latency_s": 0.05335810899998705,
+   "text": "I would put it this way: start with what you already know, then add one new piece at a time.",
+   "cached_tokens": null,
+   "prompt_tokens": 1122,
+   "completion_tokens": 24,
+   "workload": "text",
+   "conversation": 3,
+   "turn": 2
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.026364643000079013,
+   "usage": {
+    "prompt_tokens": 1164,
+    "total_tokens": 1183,
+    "completion_tokens": 19
+   },
+   "latency_s": 0.12423527700002523,
+   "text": "I would say that the first one is the most important, and the others are secondary.",
+   "cached_tokens": null,
+   "prompt_tokens": 1164,
+   "completion_tokens": 19,
+   "workload": "text",
+   "conversation": 3,
+   "turn": 3
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.027515709999988758,
+   "usage": {
+    "prompt_tokens": 1215,
+    "total_tokens": 1246,
+    "completion_tokens": 31
+   },
+   "latency_s": 0.08998493799992957,
+   "text": "I can do that. The short answer is that it depends on the details, but the usual case is simple and I can walk you through it.",
+   "cached_tokens": null,
+   "prompt_tokens": 1215,
+   "completion_tokens": 31,
+   "workload": "text",
+   "conversation": 3,
+   "turn": 4
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02677417699999296,
+   "usage": {
+    "prompt_tokens": 1261,
+    "total_tokens": 1283,
+    "completion_tokens": 22
+   },
+   "latency_s": 0.08200020300000688,
+   "text": "I can do that. The key point is the first one, and the rest mostly follows from it.",
+   "cached_tokens": null,
+   "prompt_tokens": 1261,
+   "completion_tokens": 22,
+   "workload": "text",
+   "conversation": 3,
+   "turn": 5
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.20958703399992373,
+   "usage": {
+    "prompt_tokens": 4036,
+    "total_tokens": 4062,
+    "completion_tokens": 26
+   },
+   "latency_s": 0.3195761009999387,
+   "text": "The capital of China is Beijing. The Great Wall, the Forbidden City, and the Summer Palace are three famous places there.",
+   "cached_tokens": null,
+   "prompt_tokens": 4036,
+   "completion_tokens": 26,
+   "workload": "text_long",
+   "conversation": 0,
+   "turn": 0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.03497599399997853,
+   "usage": {
+    "prompt_tokens": 4090,
+    "total_tokens": 4133,
+    "completion_tokens": 43
+   },
+   "latency_s": 0.33704910699998436,
+   "text": "A hash map uses chaining or open addressing to handle collisions. Chaining stores multiple entries in linked lists at the same index. Open addressing finds another open slot within the table. Both methods ensure efficient data retrieval.",
+   "cached_tokens": null,
+   "prompt_tokens": 4090,
+   "completion_tokens": 43,
+   "workload": "text_long",
+   "conversation": 0,
+   "turn": 1
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.033738835000008294,
+   "usage": {
+    "prompt_tokens": 4137,
+    "total_tokens": 4156,
+    "completion_tokens": 19
+   },
+   "latency_s": 0.16805515699991247,
+   "text": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+   "cached_tokens": null,
+   "prompt_tokens": 4137,
+   "completion_tokens": 19,
+   "workload": "text_long",
+   "conversation": 0,
+   "turn": 2
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.03483623099998567,
+   "usage": {
+    "prompt_tokens": 4191,
+    "total_tokens": 4218,
+    "completion_tokens": 27
+   },
+   "latency_s": 0.06235153000000082,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 4191,
+   "completion_tokens": 27,
+   "workload": "text_long",
+   "conversation": 0,
+   "turn": 3
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.20414573899995503,
+   "usage": {
+    "prompt_tokens": 4045,
+    "total_tokens": 4118,
+    "completion_tokens": 73
+   },
+   "latency_s": 0.6953027810000094,
+   "text": "A robot named Rusty watched humans paint. Curious, it grabbed a brush. At first, the colors bled. But Rusty practiced. Soon, vibrant strokes covered the canvas. It learned to blend, to create. Rusty discovered art wasn't just lines and shapes, but feeling. Now, its paintings bring joy to all who see them.",
+   "cached_tokens": null,
+   "prompt_tokens": 4045,
+   "completion_tokens": 73,
+   "workload": "text_long",
+   "conversation": 1,
+   "turn": 0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.034688362999986566,
+   "usage": {
+    "prompt_tokens": 4094,
+    "total_tokens": 4129,
+    "completion_tokens": 35
+   },
+   "latency_s": 0.283982960000003,
+   "text": "TCP is connection-oriented and guarantees delivery, while UDP is connectionless and faster but without guarantees. TCP uses acknowledgments and retransmissions, whereas UDP just sends packets.",
+   "cached_tokens": null,
+   "prompt_tokens": 4094,
+   "completion_tokens": 35,
+   "workload": "text_long",
+   "conversation": 1,
+   "turn": 1
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.03550235399995927,
+   "usage": {
+    "prompt_tokens": 4142,
+    "total_tokens": 4169,
+    "completion_tokens": 27
+   },
+   "latency_s": 0.06263102399998388,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 4142,
+   "completion_tokens": 27,
+   "workload": "text_long",
+   "conversation": 1,
+   "turn": 2
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.03338507800003754,
+   "usage": {
+    "prompt_tokens": 4190,
+    "total_tokens": 4219,
+    "completion_tokens": 29
+   },
+   "latency_s": 0.22931842400009828,
+   "text": "Okay, I can do that. I will start with the basic idea, then add a key detail, and end with a short takeaway.",
+   "cached_tokens": null,
+   "prompt_tokens": 4190,
+   "completion_tokens": 29,
+   "workload": "text_long",
+   "conversation": 1,
+   "turn": 3
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.1958634740000207,
+   "usage": {
+    "prompt_tokens": 1045,
+    "total_tokens": 1072,
+    "completion_tokens": 27
+   },
+   "ttfa_s": 0.2777808119999463,
+   "latency_s": 0.6332015570000067,
+   "text": "The capital of China is Beijing. Three famous places there are the Great Wall, the Forbidden City, and the Temple of Heaven.",
+   "cached_tokens": null,
+   "prompt_tokens": 1045,
+   "completion_tokens": 27,
+   "audio_s": 10.12,
+   "workload": "conv_audio",
+   "conversation": 0,
+   "turn": 0,
+   "wav": "c0t0.wav",
+   "asr": " The capital of China is Beijing. Three famous places there are the Great Wall, the Forbidden City and the Temple of Heaven.",
+   "wer": 0.0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.2787886290000188,
+   "usage": {
+    "prompt_tokens": 1099,
+    "total_tokens": 1139,
+    "completion_tokens": 40
+   },
+   "ttfa_s": 0.3719735130000572,
+   "latency_s": 0.8461818460000359,
+   "text": "A hash map uses a collision resolution method like chaining or open addressing to handle collisions. Chaining stores multiple entries in a linked list at the same index, while open addressing finds another open slot.",
+   "cached_tokens": null,
+   "prompt_tokens": 1099,
+   "completion_tokens": 40,
+   "audio_s": 13.44,
+   "workload": "conv_audio",
+   "conversation": 0,
+   "turn": 1,
+   "wav": "c0t1.wav",
+   "asr": " A hash map uses a collision resolution method like chaining or open addressing to handle collisions. Chaining stores multiple entries in a linked list at the same index, while open addressing finds another open slot.",
+   "wer": 0.0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.15361420199997156,
+   "usage": {
+    "prompt_tokens": 1146,
+    "total_tokens": 1165,
+    "completion_tokens": 19
+   },
+   "ttfa_s": 0.2319664770000145,
+   "latency_s": 0.4535389589999568,
+   "text": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+   "cached_tokens": null,
+   "prompt_tokens": 1146,
+   "completion_tokens": 19,
+   "audio_s": 6.72,
+   "workload": "conv_audio",
+   "conversation": 0,
+   "turn": 2,
+   "wav": "c0t2.wav",
+   "asr": " Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+   "wer": 0.0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.07553275599991593,
+   "usage": {
+    "prompt_tokens": 1200,
+    "total_tokens": 1229,
+    "completion_tokens": 29
+   },
+   "ttfa_s": 0.1538831289999507,
+   "latency_s": 0.4299943159999202,
+   "text": "Sure, here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1200,
+   "completion_tokens": 29,
+   "audio_s": 7.84,
+   "workload": "conv_audio",
+   "conversation": 0,
+   "turn": 3,
+   "wav": "c0t3.wav",
+   "asr": " Sure, here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "wer": 0.0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.1324527429999307,
+   "usage": {
+    "prompt_tokens": 1250,
+    "total_tokens": 1275,
+    "completion_tokens": 25
+   },
+   "ttfa_s": 0.211623245999931,
+   "latency_s": 0.4140798600000153,
+   "text": "Got it. I would say the key is to start with the basics, then add one new thing at a time.",
+   "cached_tokens": null,
+   "prompt_tokens": 1250,
+   "completion_tokens": 25,
+   "audio_s": 6.12,
+   "workload": "conv_audio",
+   "conversation": 0,
+   "turn": 4,
+   "wav": "c0t4.wav",
+   "asr": " Got it. I would say the key is to start with the basics then add one new thing at a time",
+   "wer": 0.0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.43475277000004553,
+   "usage": {
+    "prompt_tokens": 1046,
+    "total_tokens": 1108,
+    "completion_tokens": 62
+   },
+   "ttfa_s": 0.5177689200000941,
+   "latency_s": 1.2262388090000513,
+   "text": "A robot named REX learned to paint. It mixed colors, made marks, and created art. REX discovered joy in creativity. It painted every day, improving with each stroke. REX's art brought smiles. It learned that beauty comes from practice and passion. REX painted happily, forever.",
+   "cached_tokens": null,
+   "prompt_tokens": 1046,
+   "completion_tokens": 62,
+   "audio_s": 19.32,
+   "workload": "conv_audio",
+   "conversation": 1,
+   "turn": 0,
+   "wav": "c1t0.wav",
+   "asr": " A robot named Rex learned to paint. It mixed colors, made marks, and created art. Rex discovered joy and creativity. It painted every day, improving with each stroke. Rex's art brought smiles. It learned that beauty comes from practice and passion. Rex painted happily forever.",
+   "wer": 0.0222
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.15426370500006215,
+   "usage": {
+    "prompt_tokens": 1095,
+    "total_tokens": 1116,
+    "completion_tokens": 21
+   },
+   "ttfa_s": 0.2329786600000716,
+   "latency_s": 0.5524564629999986,
+   "text": "TCP is connection oriented and guarantees delivery. UDP is connectionless and faster but does not guarantee delivery.",
+   "cached_tokens": null,
+   "prompt_tokens": 1095,
+   "completion_tokens": 21,
+   "audio_s": 9.16,
+   "workload": "conv_audio",
+   "conversation": 1,
+   "turn": 1,
+   "wav": "c1t1.wav",
+   "asr": " TCP is connection-oriented and guarantees delivery. UDP is connectionless and faster, but does not guarantee delivery.",
+   "wer": 0.0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.055262362999997094,
+   "usage": {
+    "prompt_tokens": 1143,
+    "total_tokens": 1170,
+    "completion_tokens": 27
+   },
+   "ttfa_s": 0.13389638200010268,
+   "latency_s": 0.37741094300008626,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1143,
+   "completion_tokens": 27,
+   "audio_s": 7.24,
+   "workload": "conv_audio",
+   "conversation": 1,
+   "turn": 2,
+   "wav": "c1t2.wav",
+   "asr": " Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "wer": 0.0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.1682494950000546,
+   "usage": {
+    "prompt_tokens": 1191,
+    "total_tokens": 1215,
+    "completion_tokens": 24
+   },
+   "ttfa_s": 0.24608588900002815,
+   "latency_s": 0.4505208760000414,
+   "text": "Okay, I will keep it short. First, I will state the main idea, then add a key detail.",
+   "cached_tokens": null,
+   "prompt_tokens": 1191,
+   "completion_tokens": 24,
+   "audio_s": 6.24,
+   "workload": "conv_audio",
+   "conversation": 1,
+   "turn": 3,
+   "wav": "c1t3.wav",
+   "asr": " Okay, I will keep it short. First, I will state the main idea, then add a key detail.",
+   "wer": 0.0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.0556784279999647,
+   "usage": {
+    "prompt_tokens": 1239,
+    "total_tokens": 1266,
+    "completion_tokens": 27
+   },
+   "ttfa_s": 0.13525495299995782,
+   "latency_s": 0.3599368019999929,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1239,
+   "completion_tokens": 27,
+   "audio_s": 7.04,
+   "workload": "conv_audio",
+   "conversation": 1,
+   "turn": 4,
+   "wav": "c1t4.wav",
+   "asr": " Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "wer": 0.0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.300973708000015,
+   "usage": {
+    "prompt_tokens": 1052,
+    "total_tokens": 1091,
+    "completion_tokens": 39
+   },
+   "ttfa_s": 0.382213059000037,
+   "latency_s": 0.7858206409999866,
+   "text": "Romeo and Juliet is a tragic love story about two young lovers from feuding families in Verona. Their secret marriage and eventual deaths unite their families, ending the long-standing feud.",
+   "cached_tokens": null,
+   "prompt_tokens": 1052,
+   "completion_tokens": 39,
+   "audio_s": 11.44,
+   "workload": "conv_audio",
+   "conversation": 2,
+   "turn": 0,
+   "wav": "c2t0.wav",
+   "asr": " Romeo and Juliet is a tragic love story about two young lovers from feuding families in Verona. Their secret marriage and eventual deaths unite their families, ending the long-standing feud.",
+   "wer": 0.0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.054540866000024835,
+   "usage": {
+    "prompt_tokens": 1103,
+    "total_tokens": 1130,
+    "completion_tokens": 27
+   },
+   "ttfa_s": 0.13207283299993833,
+   "latency_s": 0.35766266899997845,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1103,
+   "completion_tokens": 27,
+   "audio_s": 7.04,
+   "workload": "conv_audio",
+   "conversation": 2,
+   "turn": 1,
+   "wav": "c2t1.wav",
+   "asr": " Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "wer": 0.0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.06348655400006464,
+   "usage": {
+    "prompt_tokens": 1150,
+    "total_tokens": 1177,
+    "completion_tokens": 27
+   },
+   "ttfa_s": 0.15564741700006834,
+   "latency_s": 0.4098689429999922,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1150,
+   "completion_tokens": 27,
+   "audio_s": 6.48,
+   "workload": "conv_audio",
+   "conversation": 2,
+   "turn": 2,
+   "wav": "c2t2.wav",
+   "asr": " Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "wer": 0.0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.2783362490000627,
+   "usage": {
+    "prompt_tokens": 1194,
+    "total_tokens": 1227,
+    "completion_tokens": 33
+   },
+   "ttfa_s": 0.37769790800007286,
+   "latency_s": 0.8536905810000235,
+   "text": "The sky appears blue because of a process called Rayleigh scattering. This happens when the molecules and small particles in the Earth's atmosphere scatter sunlight in all directions.",
+   "cached_tokens": null,
+   "prompt_tokens": 1194,
+   "completion_tokens": 33,
+   "audio_s": 12.04,
+   "workload": "conv_audio",
+   "conversation": 2,
+   "turn": 3,
+   "wav": "c2t3.wav",
+   "asr": " the sky appears blue because of a process called Rayleigh scattering. This happens when the molecules and small particles in the Earth's atmosphere scatter sunlight in all directions.",
+   "wer": 0.0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.06696998799998255,
+   "usage": {
+    "prompt_tokens": 1236,
+    "total_tokens": 1263,
+    "completion_tokens": 27
+   },
+   "ttfa_s": 0.1657424479999463,
+   "latency_s": 0.4321499950000316,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1236,
+   "completion_tokens": 27,
+   "audio_s": 6.92,
+   "workload": "conv_audio",
+   "conversation": 2,
+   "turn": 4,
+   "wav": "c2t4.wav",
+   "asr": " Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "wer": 0.0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.419352209000067,
+   "usage": {
+    "prompt_tokens": 1062,
+    "total_tokens": 1081,
+    "completion_tokens": 19
+   },
+   "latency_s": 0.4833116870000822,
+   "text": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+   "cached_tokens": null,
+   "prompt_tokens": 1062,
+   "completion_tokens": 19,
+   "workload": "text_c8",
+   "conversation": 6,
+   "turn": 0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.31867678499997965,
+   "usage": {
+    "prompt_tokens": 1058,
+    "total_tokens": 1084,
+    "completion_tokens": 26
+   },
+   "latency_s": 0.5084383239999397,
+   "text": "The capital of China is Beijing. The Great Wall, the Forbidden City, and the Summer Palace are all famous places there.",
+   "cached_tokens": null,
+   "prompt_tokens": 1058,
+   "completion_tokens": 26,
+   "workload": "text_c8",
+   "conversation": 0,
+   "turn": 0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.4202358769999819,
+   "usage": {
+    "prompt_tokens": 1044,
+    "total_tokens": 1076,
+    "completion_tokens": 32
+   },
+   "latency_s": 0.6204190570000492,
+   "text": "Copper is used in electrical wiring because it conducts electricity very well.  It is also used in plumbing because it is very durable and resists corrosion.",
+   "cached_tokens": null,
+   "prompt_tokens": 1044,
+   "completion_tokens": 32,
+   "workload": "text_c8",
+   "conversation": 5,
+   "turn": 0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.31617331099994317,
+   "usage": {
+    "prompt_tokens": 1051,
+    "total_tokens": 1086,
+    "completion_tokens": 35
+   },
+   "latency_s": 0.6463114729999688,
+   "text": "Romeo and Juliet is a tragic love story about two young lovers from feuding families in Verona. Their secret marriage and eventual deaths bring peace to their families.",
+   "cached_tokens": null,
+   "prompt_tokens": 1051,
+   "completion_tokens": 35,
+   "workload": "text_c8",
+   "conversation": 2,
+   "turn": 0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.4220689640000046,
+   "usage": {
+    "prompt_tokens": 1054,
+    "total_tokens": 1088,
+    "completion_tokens": 34
+   },
+   "latency_s": 0.6744178830000465,
+   "text": "The sky is blue because of a process called Rayleigh scattering. This happens when sunlight hits the gases in the atmosphere, scattering the blue light more than other colors.",
+   "cached_tokens": null,
+   "prompt_tokens": 1054,
+   "completion_tokens": 34,
+   "workload": "text_c8",
+   "conversation": 3,
+   "turn": 0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.08044742399999905,
+   "usage": {
+    "prompt_tokens": 1102,
+    "total_tokens": 1129,
+    "completion_tokens": 27
+   },
+   "latency_s": 0.10979342699999961,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1102,
+   "completion_tokens": 27,
+   "workload": "text_c8",
+   "conversation": 2,
+   "turn": 1
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.05958779399998093,
+   "usage": {
+    "prompt_tokens": 1112,
+    "total_tokens": 1134,
+    "completion_tokens": 22
+   },
+   "latency_s": 0.27257064200000514,
+   "text": "A hash map uses collision resolution techniques like chaining or open addressing to handle collisions, ensuring efficient data retrieval.",
+   "cached_tokens": null,
+   "prompt_tokens": 1112,
+   "completion_tokens": 22,
+   "workload": "text_c8",
+   "conversation": 0,
+   "turn": 1
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.05520194200005335,
+   "usage": {
+    "prompt_tokens": 1099,
+    "total_tokens": 1107,
+    "completion_tokens": 8
+   },
+   "latency_s": 0.10444787599999472,
+   "text": "Octopuses have three hearts.",
+   "cached_tokens": null,
+   "prompt_tokens": 1099,
+   "completion_tokens": 8,
+   "workload": "text_c8",
+   "conversation": 3,
+   "turn": 1
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.4185411120000708,
+   "usage": {
+    "prompt_tokens": 1049,
+    "total_tokens": 1096,
+    "completion_tokens": 47
+   },
+   "latency_s": 0.8329963830000224,
+   "text": "First, crack two eggs into a bowl and beat them with a fork.  Second, heat a pan over medium heat and add a little butter.  Third, pour in the eggs and stir until they're soft and fluffy.",
+   "cached_tokens": null,
+   "prompt_tokens": 1049,
+   "completion_tokens": 47,
+   "workload": "text_c8",
+   "conversation": 7,
+   "turn": 0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.08328037499995844,
+   "usage": {
+    "prompt_tokens": 1149,
+    "total_tokens": 1176,
+    "completion_tokens": 27
+   },
+   "latency_s": 0.10929453099993225,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1149,
+   "completion_tokens": 27,
+   "workload": "text_c8",
+   "conversation": 2,
+   "turn": 2
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.06801892099997531,
+   "usage": {
+    "prompt_tokens": 1141,
+    "total_tokens": 1165,
+    "completion_tokens": 24
+   },
+   "latency_s": 0.08667447799996353,
+   "text": "In short, yes. There are a few exceptions, but for everyday use you can rely on the common rule.",
+   "cached_tokens": null,
+   "prompt_tokens": 1141,
+   "completion_tokens": 24,
+   "workload": "text_c8",
+   "conversation": 3,
+   "turn": 2
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.07684184099991853,
+   "usage": {
+    "prompt_tokens": 1095,
+    "total_tokens": 1116,
+    "completion_tokens": 21
+   },
+   "latency_s": 0.30703613599996515,
+   "text": "The capital of China is Beijing. The Forbidden City, the Great Wall, and the Summer Palace.",
+   "cached_tokens": null,
+   "prompt_tokens": 1095,
+   "completion_tokens": 21,
+   "workload": "text_c8",
+   "conversation": 5,
+   "turn": 1
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.06566160900001705,
+   "usage": {
+    "prompt_tokens": 1193,
+    "total_tokens": 1220,
+    "completion_tokens": 27
+   },
+   "latency_s": 0.09078354799999033,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1193,
+   "completion_tokens": 27,
+   "workload": "text_c8",
+   "conversation": 2,
+   "turn": 3
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.07872650800004521,
+   "usage": {
+    "prompt_tokens": 1149,
+    "total_tokens": 1177,
+    "completion_tokens": 28
+   },
+   "latency_s": 0.10827302699999564,
+   "text": "Sure. The short answer is that it depends on the details, but the usual case is simple and I can walk you through it.",
+   "cached_tokens": null,
+   "prompt_tokens": 1149,
+   "completion_tokens": 28,
+   "workload": "text_c8",
+   "conversation": 5,
+   "turn": 2
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.0602750630000628,
+   "usage": {
+    "prompt_tokens": 1235,
+    "total_tokens": 1262,
+    "completion_tokens": 27
+   },
+   "latency_s": 0.09256785600007333,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1235,
+   "completion_tokens": 27,
+   "workload": "text_c8",
+   "conversation": 2,
+   "turn": 4
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.06583506399999806,
+   "usage": {
+    "prompt_tokens": 1183,
+    "total_tokens": 1204,
+    "completion_tokens": 21
+   },
+   "latency_s": 0.22801577199993517,
+   "text": "I would say yes. The first one is the most important, and the rest are just details.",
+   "cached_tokens": null,
+   "prompt_tokens": 1183,
+   "completion_tokens": 21,
+   "workload": "text_c8",
+   "conversation": 3,
+   "turn": 3
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.4207759720000013,
+   "usage": {
+    "prompt_tokens": 1041,
+    "total_tokens": 1114,
+    "completion_tokens": 73
+   },
+   "latency_s": 1.10476204400004,
+   "text": "For a weekend hiking trip, pack comfortable hiking shoes, weather-appropriate clothing, a water bottle, snacks, a map or GPS device, a first aid kit, and a small backpack. It's also a good idea to bring a light jacket, sunscreen, and a small flashlight or headlamp. Always let someone know your hiking plans and expected return time.",
+   "cached_tokens": null,
+   "prompt_tokens": 1041,
+   "completion_tokens": 73,
+   "workload": "text_c8",
+   "conversation": 4,
+   "turn": 0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.42450509200000397,
+   "usage": {
+    "prompt_tokens": 1075,
+    "total_tokens": 1150,
+    "completion_tokens": 75
+   },
+   "latency_s": 1.1869026800000029,
+   "text": "A robot named Artie was built to clean. One day, it found a paintbrush. Curious, Artie dipped it in paint and made a mark. It experimented, creating vibrant patterns. Soon, Artie discovered a new purpose: painting. Its mechanical heart beat with creative joy, transforming dull walls into masterpieces. Artie had found its true calling.",
+   "cached_tokens": null,
+   "prompt_tokens": 1075,
+   "completion_tokens": 75,
+   "workload": "text_c8",
+   "conversation": 1,
+   "turn": 0
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.07984675199998037,
+   "usage": {
+    "prompt_tokens": 1096,
+    "total_tokens": 1118,
+    "completion_tokens": 22
+   },
+   "latency_s": 0.34884242299995094,
+   "text": "Two young lovers from feuding families fall in love and secretly marry. Their deaths ultimately reconcile their families.",
+   "cached_tokens": null,
+   "prompt_tokens": 1096,
+   "completion_tokens": 22,
+   "workload": "text_c8",
+   "conversation": 7,
+   "turn": 1
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.06963601700010713,
+   "usage": {
+    "prompt_tokens": 1196,
+    "total_tokens": 1219,
+    "completion_tokens": 23
+   },
+   "latency_s": 0.16652089000001524,
+   "text": "That's a good question. The key point is the first one, and the rest mostly follows from it.",
+   "cached_tokens": null,
+   "prompt_tokens": 1196,
+   "completion_tokens": 23,
+   "workload": "text_c8",
+   "conversation": 5,
+   "turn": 3
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.07185795099996994,
+   "usage": {
+    "prompt_tokens": 1117,
+    "total_tokens": 1178,
+    "completion_tokens": 61
+   },
+   "latency_s": 0.7994023090000155,
+   "text": "A robot named Artie was given a paintbrush. It started with simple lines, then shapes. Artie experimented with colors, creating vibrant masterpieces. It learned to express emotions through art, surprising its creators. Artie discovered that painting brought joy, not just to others, but to itself.",
+   "cached_tokens": null,
+   "prompt_tokens": 1117,
+   "completion_tokens": 61,
+   "workload": "text_c8",
+   "conversation": 6,
+   "turn": 1
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.08423493600002985,
+   "usage": {
+    "prompt_tokens": 1147,
+    "total_tokens": 1174,
+    "completion_tokens": 27
+   },
+   "latency_s": 0.11549176400001215,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1147,
+   "completion_tokens": 27,
+   "workload": "text_c8",
+   "conversation": 7,
+   "turn": 2
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.07104291600001034,
+   "usage": {
+    "prompt_tokens": 1250,
+    "total_tokens": 1277,
+    "completion_tokens": 27
+   },
+   "latency_s": 0.10222880100002385,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1250,
+   "completion_tokens": 27,
+   "workload": "text_c8",
+   "conversation": 5,
+   "turn": 4
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.07849945100008426,
+   "usage": {
+    "prompt_tokens": 1234,
+    "total_tokens": 1253,
+    "completion_tokens": 19
+   },
+   "latency_s": 0.28352723900002275,
+   "text": "I would say that the first one is the most important, and the others are secondary.",
+   "cached_tokens": null,
+   "prompt_tokens": 1234,
+   "completion_tokens": 19,
+   "workload": "text_c8",
+   "conversation": 3,
+   "turn": 4
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.06974586700005148,
+   "usage": {
+    "prompt_tokens": 1159,
+    "total_tokens": 1203,
+    "completion_tokens": 44
+   },
+   "latency_s": 0.6175527880000118,
+   "text": "Okay, let's see. I remember there are eight planets. Mercury is the closest to the sun, then Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune. That's the order.",
+   "cached_tokens": null,
+   "prompt_tokens": 1159,
+   "completion_tokens": 44,
+   "workload": "text_c8",
+   "conversation": 0,
+   "turn": 2
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.0684373780001124,
+   "usage": {
+    "prompt_tokens": 1194,
+    "total_tokens": 1223,
+    "completion_tokens": 29
+   },
+   "latency_s": 0.14775350200000048,
+   "text": "Okay, here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1194,
+   "completion_tokens": 29,
+   "workload": "text_c8",
+   "conversation": 7,
+   "turn": 3
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.06862631899991811,
+   "usage": {
+    "prompt_tokens": 1213,
+    "total_tokens": 1240,
+    "completion_tokens": 27
+   },
+   "latency_s": 0.11189174599996932,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1213,
+   "completion_tokens": 27,
+   "workload": "text_c8",
+   "conversation": 0,
+   "turn": 3
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.06608099799996126,
+   "usage": {
+    "prompt_tokens": 1238,
+    "total_tokens": 1262,
+    "completion_tokens": 24
+   },
+   "latency_s": 0.10186937499997839,
+   "text": "In short, yes. There are a few exceptions, but for everyday use you can rely on the common rule.",
+   "cached_tokens": null,
+   "prompt_tokens": 1238,
+   "completion_tokens": 24,
+   "workload": "text_c8",
+   "conversation": 7,
+   "turn": 4
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.0767744990000665,
+   "usage": {
+    "prompt_tokens": 1166,
+    "total_tokens": 1186,
+    "completion_tokens": 20
+   },
+   "latency_s": 0.2741583110000647,
+   "text": "TCP is connection oriented and guarantees delivery, while UDP is connectionless and faster but without guarantees.",
+   "cached_tokens": null,
+   "prompt_tokens": 1166,
+   "completion_tokens": 20,
+   "workload": "text_c8",
+   "conversation": 6,
+   "turn": 2
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.08001239899999746,
+   "usage": {
+    "prompt_tokens": 1088,
+    "total_tokens": 1125,
+    "completion_tokens": 37
+   },
+   "latency_s": 0.462032679999993,
+   "text": "A good habit for better sleep is to keep a consistent sleep schedule, going to bed and waking up at the same time every day, which helps regulate your body's internal clock.",
+   "cached_tokens": null,
+   "prompt_tokens": 1088,
+   "completion_tokens": 37,
+   "workload": "text_c8",
+   "conversation": 4,
+   "turn": 1
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.07417542300004243,
+   "usage": {
+    "prompt_tokens": 1214,
+    "total_tokens": 1241,
+    "completion_tokens": 27
+   },
+   "latency_s": 0.10141678100001172,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1214,
+   "completion_tokens": 27,
+   "workload": "text_c8",
+   "conversation": 6,
+   "turn": 3
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.05438869300007809,
+   "usage": {
+    "prompt_tokens": 1263,
+    "total_tokens": 1288,
+    "completion_tokens": 25
+   },
+   "latency_s": 0.2125653030000194,
+   "text": "Alright. I would say that the first step is to understand the basic idea, then add one detail at a time.",
+   "cached_tokens": null,
+   "prompt_tokens": 1263,
+   "completion_tokens": 25,
+   "workload": "text_c8",
+   "conversation": 0,
+   "turn": 4
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.08565130399995269,
+   "usage": {
+    "prompt_tokens": 1124,
+    "total_tokens": 1168,
+    "completion_tokens": 44
+   },
+   "latency_s": 0.543914463999954,
+   "text": "TCP is connection-oriented, ensuring reliable data transfer with error checking, while UDP is connectionless, offering faster transmission but without guarantees. TCP uses acknowledgments and retransmissions, whereas UDP prioritizes speed over reliability.",
+   "cached_tokens": null,
+   "prompt_tokens": 1124,
+   "completion_tokens": 44,
+   "workload": "text_c8",
+   "conversation": 1,
+   "turn": 1
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.07243328399999882,
+   "usage": {
+    "prompt_tokens": 1132,
+    "total_tokens": 1151,
+    "completion_tokens": 19
+   },
+   "latency_s": 0.21371627099995294,
+   "text": "The tallest mountain in Africa is Mount Kilimanjaro. It is located in Tanzania.",
+   "cached_tokens": null,
+   "prompt_tokens": 1132,
+   "completion_tokens": 19,
+   "workload": "text_c8",
+   "conversation": 4,
+   "turn": 2
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.05501963500000784,
+   "usage": {
+    "prompt_tokens": 1172,
+    "total_tokens": 1199,
+    "completion_tokens": 27
+   },
+   "latency_s": 0.09802868600002057,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1172,
+   "completion_tokens": 27,
+   "workload": "text_c8",
+   "conversation": 1,
+   "turn": 2
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.05249532300001647,
+   "usage": {
+    "prompt_tokens": 1262,
+    "total_tokens": 1290,
+    "completion_tokens": 28
+   },
+   "latency_s": 0.1802897520000215,
+   "text": "Here is a short version. First, the basic idea, then a quick example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1262,
+   "completion_tokens": 28,
+   "workload": "text_c8",
+   "conversation": 6,
+   "turn": 4
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.053631496999969386,
+   "usage": {
+    "prompt_tokens": 1220,
+    "total_tokens": 1246,
+    "completion_tokens": 26
+   },
+   "latency_s": 0.08925490000001446,
+   "text": "Okay, I would put it this way: start with what you already know, then add one new piece at a time.",
+   "cached_tokens": null,
+   "prompt_tokens": 1220,
+   "completion_tokens": 26,
+   "workload": "text_c8",
+   "conversation": 1,
+   "turn": 3
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.05225120500006142,
+   "usage": {
+    "prompt_tokens": 1183,
+    "total_tokens": 1205,
+    "completion_tokens": 22
+   },
+   "latency_s": 0.15426859100000456,
+   "text": "I'll keep it short. The main point is the first one, and the rest is just details.",
+   "cached_tokens": null,
+   "prompt_tokens": 1183,
+   "completion_tokens": 22,
+   "workload": "text_c8",
+   "conversation": 4,
+   "turn": 3
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.07245836900005997,
+   "usage": {
+    "prompt_tokens": 1268,
+    "total_tokens": 1295,
+    "completion_tokens": 27
+   },
+   "latency_s": 0.09763728500001889,
+   "text": "Here is a quick version. First comes the basic fact, then one example, and then a short tip you can use today.",
+   "cached_tokens": null,
+   "prompt_tokens": 1268,
+   "completion_tokens": 27,
+   "workload": "text_c8",
+   "conversation": 1,
+   "turn": 4
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.05633691800005636,
+   "usage": {
+    "prompt_tokens": 1236,
+    "total_tokens": 1259,
+    "completion_tokens": 23
+   },
+   "latency_s": 0.12612292200003594,
+   "text": "I'll keep it simple. The main point is the first one, and the rest mostly follows from it.",
+   "cached_tokens": null,
+   "prompt_tokens": 1236,
+   "completion_tokens": 23,
+   "workload": "text_c8",
+   "conversation": 4,
+   "turn": 4
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.073014986999965,
+   "usage": {
+    "prompt_tokens": 790,
+    "total_tokens": 792,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.07624181100004535,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 790,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 0,
+   "turn": 0,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.0424392469999475,
+   "usage": {
+    "prompt_tokens": 859,
+    "total_tokens": 861,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.0483402049999313,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 859,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 0,
+   "turn": 1,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.040972028000055616,
+   "usage": {
+    "prompt_tokens": 914,
+    "total_tokens": 916,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.04582944300000236,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 914,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 0,
+   "turn": 2,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.0454369140001063,
+   "usage": {
+    "prompt_tokens": 972,
+    "total_tokens": 974,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.05084269000008135,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 972,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 0,
+   "turn": 3,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.06742462300007901,
+   "usage": {
+    "prompt_tokens": 818,
+    "total_tokens": 820,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.07052496000005704,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 818,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 1,
+   "turn": 0,
+   "gold": "A",
+   "pred": "B",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04491090599992731,
+   "usage": {
+    "prompt_tokens": 907,
+    "total_tokens": 909,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.05113039899993055,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 907,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 1,
+   "turn": 1,
+   "gold": "D",
+   "pred": "A",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.03793165299998691,
+   "usage": {
+    "prompt_tokens": 974,
+    "total_tokens": 976,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.04354224799999429,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 974,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 1,
+   "turn": 2,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.03601483399995686,
+   "usage": {
+    "prompt_tokens": 1092,
+    "total_tokens": 1094,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.040807589999985794,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 1092,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 1,
+   "turn": 3,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.05872526600001038,
+   "usage": {
+    "prompt_tokens": 822,
+    "total_tokens": 824,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.06060061999994559,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 822,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 2,
+   "turn": 0,
+   "gold": "B",
+   "pred": "C",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.03421812499993848,
+   "usage": {
+    "prompt_tokens": 885,
+    "total_tokens": 887,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03916218199992727,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 885,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 2,
+   "turn": 1,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.03361643600010211,
+   "usage": {
+    "prompt_tokens": 936,
+    "total_tokens": 938,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.039359794999995756,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 936,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 2,
+   "turn": 2,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.03630414999997811,
+   "usage": {
+    "prompt_tokens": 988,
+    "total_tokens": 990,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.04154723199997079,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 988,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 2,
+   "turn": 3,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.061740826000004745,
+   "usage": {
+    "prompt_tokens": 942,
+    "total_tokens": 944,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.06411584699992545,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 942,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 3,
+   "turn": 0,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.05806430099994486,
+   "usage": {
+    "prompt_tokens": 1497,
+    "total_tokens": 1499,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.060186237000039,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 1497,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 3,
+   "turn": 1,
+   "gold": "B",
+   "pred": "C",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.03993249600000581,
+   "usage": {
+    "prompt_tokens": 1728,
+    "total_tokens": 1730,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.04316387799997301,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 1728,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 3,
+   "turn": 2,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.05717935400002716,
+   "usage": {
+    "prompt_tokens": 1924,
+    "total_tokens": 1926,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.06146652500001437,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 1924,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 3,
+   "turn": 3,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.047274472000026435,
+   "usage": {
+    "prompt_tokens": 784,
+    "total_tokens": 786,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.049197861000038756,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 784,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 4,
+   "turn": 0,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02884826400008933,
+   "usage": {
+    "prompt_tokens": 836,
+    "total_tokens": 838,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03532280300009916,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 836,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 4,
+   "turn": 1,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.03031372200007354,
+   "usage": {
+    "prompt_tokens": 906,
+    "total_tokens": 908,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03484187800006566,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 906,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 4,
+   "turn": 2,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02823173499996301,
+   "usage": {
+    "prompt_tokens": 989,
+    "total_tokens": 991,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03417062899995926,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 989,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 4,
+   "turn": 3,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.050815062000083344,
+   "usage": {
+    "prompt_tokens": 800,
+    "total_tokens": 802,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.05259116299998823,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 800,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 5,
+   "turn": 0,
+   "gold": "A",
+   "pred": "A",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.029635041999995337,
+   "usage": {
+    "prompt_tokens": 872,
+    "total_tokens": 874,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03509110300001339,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 872,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 5,
+   "turn": 1,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02924925100001019,
+   "usage": {
+    "prompt_tokens": 936,
+    "total_tokens": 938,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03495740900007149,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 936,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 5,
+   "turn": 2,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.027914529999975457,
+   "usage": {
+    "prompt_tokens": 1023,
+    "total_tokens": 1025,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.033542061999924044,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 1023,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 5,
+   "turn": 3,
+   "gold": "A",
+   "pred": "B",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04499028800000815,
+   "usage": {
+    "prompt_tokens": 787,
+    "total_tokens": 789,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.046667312000067795,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 787,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 6,
+   "turn": 0,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02895891399998618,
+   "usage": {
+    "prompt_tokens": 850,
+    "total_tokens": 852,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03454550699996162,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 850,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 6,
+   "turn": 1,
+   "gold": "D",
+   "pred": "C",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02779882799995903,
+   "usage": {
+    "prompt_tokens": 925,
+    "total_tokens": 927,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.033492061999936595,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 925,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 6,
+   "turn": 2,
+   "gold": "A",
+   "pred": "A",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.030741091999971104,
+   "usage": {
+    "prompt_tokens": 1083,
+    "total_tokens": 1085,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.035373122999999396,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 1083,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 6,
+   "turn": 3,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.05280984800003807,
+   "usage": {
+    "prompt_tokens": 864,
+    "total_tokens": 866,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.054401520000055825,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 864,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 7,
+   "turn": 0,
+   "gold": "A",
+   "pred": "C",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04857523700002275,
+   "usage": {
+    "prompt_tokens": 1189,
+    "total_tokens": 1191,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.051956419000021015,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 1189,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 7,
+   "turn": 1,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.030654848000040147,
+   "usage": {
+    "prompt_tokens": 1384,
+    "total_tokens": 1386,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03555235700002868,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 1384,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 7,
+   "turn": 2,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04652935299998262,
+   "usage": {
+    "prompt_tokens": 1625,
+    "total_tokens": 1627,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.049821439999959694,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 1625,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 7,
+   "turn": 3,
+   "gold": "D",
+   "pred": "B",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.045906455000022106,
+   "usage": {
+    "prompt_tokens": 785,
+    "total_tokens": 787,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.047904596000080346,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 785,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 8,
+   "turn": 0,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.027567835000013474,
+   "usage": {
+    "prompt_tokens": 831,
+    "total_tokens": 833,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03307691600002727,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 831,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 8,
+   "turn": 1,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.028320999000015945,
+   "usage": {
+    "prompt_tokens": 883,
+    "total_tokens": 885,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.033524413999998615,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 883,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 8,
+   "turn": 2,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.028628049999952054,
+   "usage": {
+    "prompt_tokens": 938,
+    "total_tokens": 940,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03365534099998513,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 938,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 8,
+   "turn": 3,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.05039782899996226,
+   "usage": {
+    "prompt_tokens": 837,
+    "total_tokens": 839,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.05202963700003238,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 837,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 9,
+   "turn": 0,
+   "gold": "C",
+   "pred": "B",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02837650800006486,
+   "usage": {
+    "prompt_tokens": 931,
+    "total_tokens": 933,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03402154499997323,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 931,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 9,
+   "turn": 1,
+   "gold": "D",
+   "pred": "C",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.028607991000058064,
+   "usage": {
+    "prompt_tokens": 1044,
+    "total_tokens": 1046,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03413295300003938,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 1044,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 9,
+   "turn": 2,
+   "gold": "A",
+   "pred": "D",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.028631856000060907,
+   "usage": {
+    "prompt_tokens": 1140,
+    "total_tokens": 1142,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.0343230850000964,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 1140,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 9,
+   "turn": 3,
+   "gold": "D",
+   "pred": "B",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04742124099993816,
+   "usage": {
+    "prompt_tokens": 821,
+    "total_tokens": 823,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.04904702399994676,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 821,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 10,
+   "turn": 0,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.028852344999904744,
+   "usage": {
+    "prompt_tokens": 943,
+    "total_tokens": 945,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03412598699992486,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 943,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 10,
+   "turn": 1,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.030698149000045305,
+   "usage": {
+    "prompt_tokens": 1073,
+    "total_tokens": 1075,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.035706058000073426,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 1073,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 10,
+   "turn": 2,
+   "gold": "A",
+   "pred": "A",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.03032030199995006,
+   "usage": {
+    "prompt_tokens": 1278,
+    "total_tokens": 1280,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03508383199994114,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 1278,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 10,
+   "turn": 3,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04619775699995898,
+   "usage": {
+    "prompt_tokens": 794,
+    "total_tokens": 796,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.048105909000014435,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 794,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 11,
+   "turn": 0,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.029904902999987826,
+   "usage": {
+    "prompt_tokens": 917,
+    "total_tokens": 919,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.035211708000019826,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 917,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 11,
+   "turn": 1,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04578827800003182,
+   "usage": {
+    "prompt_tokens": 1185,
+    "total_tokens": 1187,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.05001451400005408,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 1185,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 11,
+   "turn": 2,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.030473950000100558,
+   "usage": {
+    "prompt_tokens": 1374,
+    "total_tokens": 1376,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03538976300001195,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 1374,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 11,
+   "turn": 3,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.05205857099997502,
+   "usage": {
+    "prompt_tokens": 838,
+    "total_tokens": 840,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.053479859000049146,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 838,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 12,
+   "turn": 0,
+   "gold": "D",
+   "pred": "C",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02929132600002049,
+   "usage": {
+    "prompt_tokens": 941,
+    "total_tokens": 943,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03477399100006551,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 941,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 12,
+   "turn": 1,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.030512956000052327,
+   "usage": {
+    "prompt_tokens": 1093,
+    "total_tokens": 1095,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03490524300002562,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 1093,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 12,
+   "turn": 2,
+   "gold": "A",
+   "pred": "C",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.028946185999984664,
+   "usage": {
+    "prompt_tokens": 1184,
+    "total_tokens": 1186,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03422942500003501,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 1184,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 12,
+   "turn": 3,
+   "gold": "A",
+   "pred": "D",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04679663900003561,
+   "usage": {
+    "prompt_tokens": 841,
+    "total_tokens": 843,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.048155038000004424,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 841,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 13,
+   "turn": 0,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.0296195200000966,
+   "usage": {
+    "prompt_tokens": 961,
+    "total_tokens": 963,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03505947400003606,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 961,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 13,
+   "turn": 1,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.030428668000013204,
+   "usage": {
+    "prompt_tokens": 1082,
+    "total_tokens": 1084,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03479103600000144,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 1082,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 13,
+   "turn": 2,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02947547200005829,
+   "usage": {
+    "prompt_tokens": 1164,
+    "total_tokens": 1166,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03455779800003711,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 1164,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 13,
+   "turn": 3,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.046658955999987484,
+   "usage": {
+    "prompt_tokens": 767,
+    "total_tokens": 769,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.04850032399997417,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 767,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 14,
+   "turn": 0,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.028797617999998693,
+   "usage": {
+    "prompt_tokens": 808,
+    "total_tokens": 810,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03455260199996246,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 808,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 14,
+   "turn": 1,
+   "gold": "A",
+   "pred": "C",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02749572800007627,
+   "usage": {
+    "prompt_tokens": 850,
+    "total_tokens": 852,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03322751700000026,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 850,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 14,
+   "turn": 2,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02763584800004537,
+   "usage": {
+    "prompt_tokens": 923,
+    "total_tokens": 925,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03371978300003775,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 923,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 14,
+   "turn": 3,
+   "gold": "A",
+   "pred": "A",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04906363899999633,
+   "usage": {
+    "prompt_tokens": 1038,
+    "total_tokens": 1040,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.05098802899999555,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 1038,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 15,
+   "turn": 0,
+   "gold": "A",
+   "pred": "D",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04710339899997962,
+   "usage": {
+    "prompt_tokens": 1431,
+    "total_tokens": 1433,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.05062279700007366,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 1431,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 15,
+   "turn": 1,
+   "gold": "A",
+   "pred": "C",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.03113981200010585,
+   "usage": {
+    "prompt_tokens": 1510,
+    "total_tokens": 1512,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.036776988000042365,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 1510,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 15,
+   "turn": 2,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.047581952999962596,
+   "usage": {
+    "prompt_tokens": 1902,
+    "total_tokens": 1904,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.050398454000060156,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 1902,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 15,
+   "turn": 3,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04598944199995003,
+   "usage": {
+    "prompt_tokens": 796,
+    "total_tokens": 798,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.04736524999998437,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 796,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 16,
+   "turn": 0,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.029144997999992484,
+   "usage": {
+    "prompt_tokens": 877,
+    "total_tokens": 879,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03511768900000334,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 877,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 16,
+   "turn": 1,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.027596390999974574,
+   "usage": {
+    "prompt_tokens": 923,
+    "total_tokens": 925,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.032947660999980144,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 923,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 16,
+   "turn": 2,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.030668634999983624,
+   "usage": {
+    "prompt_tokens": 982,
+    "total_tokens": 984,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03637795700001334,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 982,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 16,
+   "turn": 3,
+   "gold": "B",
+   "pred": "D",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.05094492000000628,
+   "usage": {
+    "prompt_tokens": 778,
+    "total_tokens": 780,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.052325281999969775,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 778,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 17,
+   "turn": 0,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.03025175400000535,
+   "usage": {
+    "prompt_tokens": 839,
+    "total_tokens": 841,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.036481188000038856,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 839,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 17,
+   "turn": 1,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.0294035529999519,
+   "usage": {
+    "prompt_tokens": 928,
+    "total_tokens": 930,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03533106199995473,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 928,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 17,
+   "turn": 2,
+   "gold": "A",
+   "pred": "A",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.029864023999948586,
+   "usage": {
+    "prompt_tokens": 1052,
+    "total_tokens": 1054,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.035282442999914565,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 1052,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 17,
+   "turn": 3,
+   "gold": "A",
+   "pred": "A",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.0465763900000411,
+   "usage": {
+    "prompt_tokens": 766,
+    "total_tokens": 768,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.04846946100008154,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 766,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 18,
+   "turn": 0,
+   "gold": "A",
+   "pred": "A",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.030233038999995188,
+   "usage": {
+    "prompt_tokens": 827,
+    "total_tokens": 829,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03580639799997698,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 827,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 18,
+   "turn": 1,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.028936785999917447,
+   "usage": {
+    "prompt_tokens": 882,
+    "total_tokens": 884,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03472608799995669,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 882,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 18,
+   "turn": 2,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02950837700007014,
+   "usage": {
+    "prompt_tokens": 943,
+    "total_tokens": 945,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03521405800006505,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 943,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 18,
+   "turn": 3,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04677179999998771,
+   "usage": {
+    "prompt_tokens": 828,
+    "total_tokens": 830,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.04823282999996081,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 828,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 19,
+   "turn": 0,
+   "gold": "C",
+   "pred": "A",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.029315453999970487,
+   "usage": {
+    "prompt_tokens": 898,
+    "total_tokens": 900,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03488394900000458,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 898,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 19,
+   "turn": 1,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.029437890000053812,
+   "usage": {
+    "prompt_tokens": 985,
+    "total_tokens": 987,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03445604499995625,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 985,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 19,
+   "turn": 2,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.028987886999971124,
+   "usage": {
+    "prompt_tokens": 1089,
+    "total_tokens": 1091,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.034725933999993686,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 1089,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 19,
+   "turn": 3,
+   "gold": "D",
+   "pred": "B",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04515534899996965,
+   "usage": {
+    "prompt_tokens": 792,
+    "total_tokens": 794,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.04714000000001306,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 792,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 20,
+   "turn": 0,
+   "gold": "A",
+   "pred": "A",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02790182299997923,
+   "usage": {
+    "prompt_tokens": 877,
+    "total_tokens": 879,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03363032899994778,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 877,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 20,
+   "turn": 1,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02776376600002095,
+   "usage": {
+    "prompt_tokens": 936,
+    "total_tokens": 938,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03340533499999765,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 936,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 20,
+   "turn": 2,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02861258200005068,
+   "usage": {
+    "prompt_tokens": 1018,
+    "total_tokens": 1020,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.0341040849999672,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 1018,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 20,
+   "turn": 3,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04475468099997215,
+   "usage": {
+    "prompt_tokens": 774,
+    "total_tokens": 776,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.04655925099996239,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 774,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 21,
+   "turn": 0,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.028239705999908438,
+   "usage": {
+    "prompt_tokens": 859,
+    "total_tokens": 861,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03370208000001185,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 859,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 21,
+   "turn": 1,
+   "gold": "A",
+   "pred": "A",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.027959574999954384,
+   "usage": {
+    "prompt_tokens": 909,
+    "total_tokens": 911,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03372199800003273,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 909,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 21,
+   "turn": 2,
+   "gold": "B",
+   "pred": "C",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.028172487000006186,
+   "usage": {
+    "prompt_tokens": 965,
+    "total_tokens": 967,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.034120380999979716,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 965,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 21,
+   "turn": 3,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04646037699990302,
+   "usage": {
+    "prompt_tokens": 769,
+    "total_tokens": 771,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.048787485999923774,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 769,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 22,
+   "turn": 0,
+   "gold": "A",
+   "pred": "A",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.030289788999994016,
+   "usage": {
+    "prompt_tokens": 813,
+    "total_tokens": 815,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03577470100003666,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 813,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 22,
+   "turn": 1,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.030352670999945985,
+   "usage": {
+    "prompt_tokens": 890,
+    "total_tokens": 892,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03627494799991382,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 890,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 22,
+   "turn": 2,
+   "gold": "D",
+   "pred": "C",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.031675596000013684,
+   "usage": {
+    "prompt_tokens": 976,
+    "total_tokens": 978,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.0371584869999424,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 976,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 22,
+   "turn": 3,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.05218025400006354,
+   "usage": {
+    "prompt_tokens": 880,
+    "total_tokens": 882,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.05392775600000732,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 880,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 23,
+   "turn": 0,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.03199220700003025,
+   "usage": {
+    "prompt_tokens": 995,
+    "total_tokens": 997,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03705650400002014,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 995,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 23,
+   "turn": 1,
+   "gold": "B",
+   "pred": "C",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.031196881000028043,
+   "usage": {
+    "prompt_tokens": 1059,
+    "total_tokens": 1061,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.036502007000080994,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 1059,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 23,
+   "turn": 2,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.030164730000024065,
+   "usage": {
+    "prompt_tokens": 1152,
+    "total_tokens": 1154,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03577499400000761,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 1152,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 23,
+   "turn": 3,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04707023700007085,
+   "usage": {
+    "prompt_tokens": 803,
+    "total_tokens": 805,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.048946391000072254,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 803,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 24,
+   "turn": 0,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.029126787999985027,
+   "usage": {
+    "prompt_tokens": 885,
+    "total_tokens": 887,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.034741119999921466,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 885,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 24,
+   "turn": 1,
+   "gold": "A",
+   "pred": "A",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.029678623999984666,
+   "usage": {
+    "prompt_tokens": 946,
+    "total_tokens": 948,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.0352281729999504,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 946,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 24,
+   "turn": 2,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.029604744000039318,
+   "usage": {
+    "prompt_tokens": 1010,
+    "total_tokens": 1012,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03523335399995631,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 1010,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 24,
+   "turn": 3,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04737820399998327,
+   "usage": {
+    "prompt_tokens": 793,
+    "total_tokens": 795,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.04932513899996138,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 793,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 25,
+   "turn": 0,
+   "gold": "A",
+   "pred": "A",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02995910399999957,
+   "usage": {
+    "prompt_tokens": 879,
+    "total_tokens": 881,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03605883400007315,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 879,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 25,
+   "turn": 1,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02935697500004153,
+   "usage": {
+    "prompt_tokens": 956,
+    "total_tokens": 958,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03488289699998859,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 956,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 25,
+   "turn": 2,
+   "gold": "A",
+   "pred": "A",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.030195273999993333,
+   "usage": {
+    "prompt_tokens": 1045,
+    "total_tokens": 1047,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03549241400003211,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 1045,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 25,
+   "turn": 3,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04579533200001151,
+   "usage": {
+    "prompt_tokens": 779,
+    "total_tokens": 781,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.04774055600000793,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 779,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 26,
+   "turn": 0,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.029057992000048216,
+   "usage": {
+    "prompt_tokens": 824,
+    "total_tokens": 826,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03515279800001281,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 824,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 26,
+   "turn": 1,
+   "gold": "B",
+   "pred": "C",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.028302143000018987,
+   "usage": {
+    "prompt_tokens": 869,
+    "total_tokens": 871,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.034093874999939544,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 869,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 26,
+   "turn": 2,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02840787000002365,
+   "usage": {
+    "prompt_tokens": 918,
+    "total_tokens": 920,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.033945520999964174,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 918,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 26,
+   "turn": 3,
+   "gold": "B",
+   "pred": "C",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04580589400006829,
+   "usage": {
+    "prompt_tokens": 792,
+    "total_tokens": 794,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.04777970100008133,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 792,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 27,
+   "turn": 0,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.029245231999993848,
+   "usage": {
+    "prompt_tokens": 899,
+    "total_tokens": 901,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03522099400004208,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 899,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 27,
+   "turn": 1,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.03135801700000229,
+   "usage": {
+    "prompt_tokens": 1010,
+    "total_tokens": 1012,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.036218348000033984,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 1010,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 27,
+   "turn": 2,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02930021499992108,
+   "usage": {
+    "prompt_tokens": 1057,
+    "total_tokens": 1059,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.0357626809999374,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 1057,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 27,
+   "turn": 3,
+   "gold": "A",
+   "pred": "A",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04696399600004497,
+   "usage": {
+    "prompt_tokens": 773,
+    "total_tokens": 775,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.04863344299997152,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 773,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 28,
+   "turn": 0,
+   "gold": "D",
+   "pred": "C",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.029362254000034227,
+   "usage": {
+    "prompt_tokens": 895,
+    "total_tokens": 897,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03434898299997258,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 895,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 28,
+   "turn": 1,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.032820090999962304,
+   "usage": {
+    "prompt_tokens": 942,
+    "total_tokens": 944,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.0357224499999802,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 942,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 28,
+   "turn": 2,
+   "gold": "A",
+   "pred": "A",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.029617057999985263,
+   "usage": {
+    "prompt_tokens": 1009,
+    "total_tokens": 1011,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.035434119000001374,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 1009,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 28,
+   "turn": 3,
+   "gold": "C",
+   "pred": "D",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04540279200000441,
+   "usage": {
+    "prompt_tokens": 781,
+    "total_tokens": 783,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.04722007099996972,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 781,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 29,
+   "turn": 0,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02933708300008675,
+   "usage": {
+    "prompt_tokens": 832,
+    "total_tokens": 834,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.035567281999988154,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 832,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 29,
+   "turn": 1,
+   "gold": "A",
+   "pred": "A",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.029127834000064468,
+   "usage": {
+    "prompt_tokens": 896,
+    "total_tokens": 898,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.034515355000053205,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 896,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 29,
+   "turn": 2,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.028383942000004936,
+   "usage": {
+    "prompt_tokens": 951,
+    "total_tokens": 953,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03391422899994723,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 951,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 29,
+   "turn": 3,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.046763208000015766,
+   "usage": {
+    "prompt_tokens": 770,
+    "total_tokens": 772,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.04869030899999416,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 770,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 30,
+   "turn": 0,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.029966725999997834,
+   "usage": {
+    "prompt_tokens": 825,
+    "total_tokens": 827,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.035213453999972444,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 825,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 30,
+   "turn": 1,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.030404529999941587,
+   "usage": {
+    "prompt_tokens": 884,
+    "total_tokens": 886,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03558042699989983,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 884,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 30,
+   "turn": 2,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02849939899999754,
+   "usage": {
+    "prompt_tokens": 947,
+    "total_tokens": 949,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.034317471999997906,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 947,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 30,
+   "turn": 3,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04683101999989958,
+   "usage": {
+    "prompt_tokens": 782,
+    "total_tokens": 784,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.048256283999990046,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 782,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 31,
+   "turn": 0,
+   "gold": "C",
+   "pred": "A",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.028793813999982376,
+   "usage": {
+    "prompt_tokens": 897,
+    "total_tokens": 899,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03457165699990128,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 897,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 31,
+   "turn": 1,
+   "gold": "A",
+   "pred": "A",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.029296541999997316,
+   "usage": {
+    "prompt_tokens": 973,
+    "total_tokens": 975,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03452269900003557,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 973,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 31,
+   "turn": 2,
+   "gold": "C",
+   "pred": "D",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02951107699993827,
+   "usage": {
+    "prompt_tokens": 1044,
+    "total_tokens": 1046,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03528541599996515,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 1044,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 31,
+   "turn": 3,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.047566770999992514,
+   "usage": {
+    "prompt_tokens": 791,
+    "total_tokens": 793,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.04895661900002324,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 791,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 32,
+   "turn": 0,
+   "gold": "C",
+   "pred": "D",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.029794987000059336,
+   "usage": {
+    "prompt_tokens": 879,
+    "total_tokens": 881,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.035516423000103714,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 879,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 32,
+   "turn": 1,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.029638578999993115,
+   "usage": {
+    "prompt_tokens": 1029,
+    "total_tokens": 1031,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03451960899997175,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 1029,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 32,
+   "turn": 2,
+   "gold": "A",
+   "pred": "B",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.030265481000014915,
+   "usage": {
+    "prompt_tokens": 1105,
+    "total_tokens": 1107,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03607690499995897,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 1105,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 32,
+   "turn": 3,
+   "gold": "A",
+   "pred": "A",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.045810996999989584,
+   "usage": {
+    "prompt_tokens": 804,
+    "total_tokens": 806,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.04717868699992778,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 804,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 33,
+   "turn": 0,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02888277600004585,
+   "usage": {
+    "prompt_tokens": 894,
+    "total_tokens": 896,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.0345872950000512,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 894,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 33,
+   "turn": 1,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.028331527999966966,
+   "usage": {
+    "prompt_tokens": 980,
+    "total_tokens": 982,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.033471831000042584,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 980,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 33,
+   "turn": 2,
+   "gold": "D",
+   "pred": "B",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.03175151800007825,
+   "usage": {
+    "prompt_tokens": 1086,
+    "total_tokens": 1088,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03740659700008564,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 1086,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 33,
+   "turn": 3,
+   "gold": "A",
+   "pred": "B",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.050912788000005094,
+   "usage": {
+    "prompt_tokens": 824,
+    "total_tokens": 832,
+    "completion_tokens": 8
+   },
+   "latency_s": 0.08262034899996706,
+   "text": "To find the maximum distance (radius)",
+   "cached_tokens": null,
+   "prompt_tokens": 824,
+   "completion_tokens": 8,
+   "workload": "mcq",
+   "conversation": 34,
+   "turn": 0,
+   "gold": "D",
+   "pred": null,
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.029870249000055082,
+   "usage": {
+    "prompt_tokens": 896,
+    "total_tokens": 898,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03541179400008332,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 896,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 34,
+   "turn": 1,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.029266655000014907,
+   "usage": {
+    "prompt_tokens": 989,
+    "total_tokens": 991,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.0350594970000202,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 989,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 34,
+   "turn": 2,
+   "gold": "A",
+   "pred": "B",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02932527999996637,
+   "usage": {
+    "prompt_tokens": 1067,
+    "total_tokens": 1069,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03507963100003053,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 1067,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 34,
+   "turn": 3,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.0454854270000169,
+   "usage": {
+    "prompt_tokens": 782,
+    "total_tokens": 784,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.04744247099995391,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 782,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 35,
+   "turn": 0,
+   "gold": "C",
+   "pred": "A",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.030253067999979066,
+   "usage": {
+    "prompt_tokens": 885,
+    "total_tokens": 887,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03581598699997812,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 885,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 35,
+   "turn": 1,
+   "gold": "C",
+   "pred": "D",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.029126697000037893,
+   "usage": {
+    "prompt_tokens": 946,
+    "total_tokens": 948,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03475436600001558,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 946,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 35,
+   "turn": 2,
+   "gold": "C",
+   "pred": "D",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.028464648000067427,
+   "usage": {
+    "prompt_tokens": 1004,
+    "total_tokens": 1006,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03435400299997582,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 1004,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 35,
+   "turn": 3,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04502808199993069,
+   "usage": {
+    "prompt_tokens": 808,
+    "total_tokens": 810,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.046240533999934996,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 808,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 36,
+   "turn": 0,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.027667353000083494,
+   "usage": {
+    "prompt_tokens": 867,
+    "total_tokens": 869,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03334062100009305,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 867,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 36,
+   "turn": 1,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02775789600002554,
+   "usage": {
+    "prompt_tokens": 956,
+    "total_tokens": 958,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.033363959000098475,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 956,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 36,
+   "turn": 2,
+   "gold": "B",
+   "pred": "B",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.028369849999990038,
+   "usage": {
+    "prompt_tokens": 1004,
+    "total_tokens": 1006,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03414678800004367,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 1004,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 36,
+   "turn": 3,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.05934884700002385,
+   "usage": {
+    "prompt_tokens": 1216,
+    "total_tokens": 1218,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.06116873000007672,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 1216,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 37,
+   "turn": 0,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04250085599994691,
+   "usage": {
+    "prompt_tokens": 1539,
+    "total_tokens": 1541,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.04569331899995177,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 1539,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 37,
+   "turn": 1,
+   "gold": "A",
+   "pred": "A",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.050277951999987636,
+   "usage": {
+    "prompt_tokens": 1923,
+    "total_tokens": 1925,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.053458231000035994,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 1923,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 37,
+   "turn": 2,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.04444663199990373,
+   "usage": {
+    "prompt_tokens": 2131,
+    "total_tokens": 2133,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.0485948449999114,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 2131,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 37,
+   "turn": 3,
+   "gold": "C",
+   "pred": "D",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.044108983999990414,
+   "usage": {
+    "prompt_tokens": 791,
+    "total_tokens": 793,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.046257022999952824,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 791,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 38,
+   "turn": 0,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02744585300001745,
+   "usage": {
+    "prompt_tokens": 839,
+    "total_tokens": 841,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.033698454000045786,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 839,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 38,
+   "turn": 1,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.028081947000032415,
+   "usage": {
+    "prompt_tokens": 888,
+    "total_tokens": 890,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03479486399999132,
+   "text": "D",
+   "cached_tokens": null,
+   "prompt_tokens": 888,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 38,
+   "turn": 2,
+   "gold": "D",
+   "pred": "D",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.027500959999997576,
+   "usage": {
+    "prompt_tokens": 937,
+    "total_tokens": 939,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03336716700005127,
+   "text": "A",
+   "cached_tokens": null,
+   "prompt_tokens": 937,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 38,
+   "turn": 3,
+   "gold": "A",
+   "pred": "A",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.047524504000080015,
+   "usage": {
+    "prompt_tokens": 789,
+    "total_tokens": 791,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.04904786600002353,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 789,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 39,
+   "turn": 0,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.02892106199999489,
+   "usage": {
+    "prompt_tokens": 873,
+    "total_tokens": 875,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03438231999996333,
+   "text": "B",
+   "cached_tokens": null,
+   "prompt_tokens": 873,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 39,
+   "turn": 1,
+   "gold": "C",
+   "pred": "B",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.028416186999947968,
+   "usage": {
+    "prompt_tokens": 923,
+    "total_tokens": 925,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03416202199991858,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 923,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 39,
+   "turn": 2,
+   "gold": "A",
+   "pred": "C",
+   "correct": false
+  },
+  {
+   "status": 200,
+   "ttft_s": 0.027762940000002345,
+   "usage": {
+    "prompt_tokens": 983,
+    "total_tokens": 985,
+    "completion_tokens": 2
+   },
+   "latency_s": 0.03374598700008846,
+   "text": "C",
+   "cached_tokens": null,
+   "prompt_tokens": 983,
+   "completion_tokens": 2,
+   "workload": "mcq",
+   "conversation": 39,
+   "turn": 3,
+   "gold": "C",
+   "pred": "C",
+   "correct": true
+  }
+ ],
+ "metrics": [
+  "vllm:spec_decode_num_drafts_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"0\"} 15.0",
+  "vllm:spec_decode_num_drafts_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"1\"} 7.0",
+  "vllm:spec_decode_num_drafts_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"2\"} 0.0",
+  "vllm:spec_decode_num_drafts_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"1\",stage=\"2\"} 0.0",
+  "vllm:spec_decode_num_drafts_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"0\"} 1.7963818004743252e+09",
+  "vllm:spec_decode_num_drafts_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"1\"} 1.7963818004743392e+09",
+  "vllm:spec_decode_num_drafts_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"2\"} 1.7963818004743478e+09",
+  "vllm:spec_decode_num_drafts_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"1\",stage=\"2\"} 1.7963818004743547e+09",
+  "vllm:spec_decode_num_draft_tokens_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"0\"} 105.0",
+  "vllm:spec_decode_num_draft_tokens_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"1\"} 105.0",
+  "vllm:spec_decode_num_draft_tokens_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"2\"} 0.0",
+  "vllm:spec_decode_num_draft_tokens_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"1\",stage=\"2\"} 0.0",
+  "vllm:spec_decode_num_draft_tokens_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"0\"} 1.7963818004743812e+09",
+  "vllm:spec_decode_num_draft_tokens_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"1\"} 1.7963818004743874e+09",
+  "vllm:spec_decode_num_draft_tokens_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"2\"} 1.7963818004743934e+09",
+  "vllm:spec_decode_num_draft_tokens_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"1\",stage=\"2\"} 1.7963818004743986e+09",
+  "vllm:spec_decode_num_accepted_tokens_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"0\"} 15.0",
+  "vllm:spec_decode_num_accepted_tokens_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"1\"} 105.0",
+  "vllm:spec_decode_num_accepted_tokens_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"2\"} 0.0",
+  "vllm:spec_decode_num_accepted_tokens_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"1\",stage=\"2\"} 0.0",
+  "vllm:spec_decode_num_accepted_tokens_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"0\"} 1.7963818004744189e+09",
+  "vllm:spec_decode_num_accepted_tokens_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"1\"} 1.7963818004744256e+09",
+  "vllm:spec_decode_num_accepted_tokens_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"2\"} 1.7963818004744318e+09",
+  "vllm:spec_decode_num_accepted_tokens_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"1\",stage=\"2\"} 1.7963818004744365e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"0\",replica=\"0\",stage=\"0\"} 3.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"1\",replica=\"0\",stage=\"0\"} 2.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"2\",replica=\"0\",stage=\"0\"} 2.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"3\",replica=\"0\",stage=\"0\"} 2.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"4\",replica=\"0\",stage=\"0\"} 2.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"5\",replica=\"0\",stage=\"0\"} 2.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"6\",replica=\"0\",stage=\"0\"} 2.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"0\",replica=\"0\",stage=\"1\"} 7.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"1\",replica=\"0\",stage=\"1\"} 7.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"2\",replica=\"0\",stage=\"1\"} 7.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"3\",replica=\"0\",stage=\"1\"} 7.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"4\",replica=\"0\",stage=\"1\"} 7.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"5\",replica=\"0\",stage=\"1\"} 7.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"6\",replica=\"0\",stage=\"1\"} 7.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"0\",replica=\"0\",stage=\"2\"} 0.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"1\",replica=\"0\",stage=\"2\"} 0.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"2\",replica=\"0\",stage=\"2\"} 0.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"3\",replica=\"0\",stage=\"2\"} 0.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"4\",replica=\"0\",stage=\"2\"} 0.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"5\",replica=\"0\",stage=\"2\"} 0.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"6\",replica=\"0\",stage=\"2\"} 0.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"0\",replica=\"1\",stage=\"2\"} 0.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"1\",replica=\"1\",stage=\"2\"} 0.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"2\",replica=\"1\",stage=\"2\"} 0.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"3\",replica=\"1\",stage=\"2\"} 0.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"4\",replica=\"1\",stage=\"2\"} 0.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"5\",replica=\"1\",stage=\"2\"} 0.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"6\",replica=\"1\",stage=\"2\"} 0.0",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"0\",replica=\"0\",stage=\"0\"} 1.7963818004744606e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"1\",replica=\"0\",stage=\"0\"} 1.7963818004744678e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"2\",replica=\"0\",stage=\"0\"} 1.7963818004744742e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"3\",replica=\"0\",stage=\"0\"} 1.79638180047448e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"4\",replica=\"0\",stage=\"0\"} 1.7963818004744854e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"5\",replica=\"0\",stage=\"0\"} 1.7963818004744914e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"6\",replica=\"0\",stage=\"0\"} 1.7963818004744976e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"0\",replica=\"0\",stage=\"1\"} 1.7963818004745042e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"1\",replica=\"0\",stage=\"1\"} 1.7963818004745178e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"2\",replica=\"0\",stage=\"1\"} 1.7963818004745243e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"3\",replica=\"0\",stage=\"1\"} 1.7963818004745297e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"4\",replica=\"0\",stage=\"1\"} 1.7963818004745364e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"5\",replica=\"0\",stage=\"1\"} 1.7963818004745429e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"6\",replica=\"0\",stage=\"1\"} 1.7963818004745486e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"0\",replica=\"0\",stage=\"2\"} 1.7963818004745548e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"1\",replica=\"0\",stage=\"2\"} 1.7963818004745605e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"2\",replica=\"0\",stage=\"2\"} 1.7963818004745662e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"3\",replica=\"0\",stage=\"2\"} 1.7963818004745717e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"4\",replica=\"0\",stage=\"2\"} 1.796381800474578e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"5\",replica=\"0\",stage=\"2\"} 1.7963818004745843e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"6\",replica=\"0\",stage=\"2\"} 1.7963818004745908e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"0\",replica=\"1\",stage=\"2\"} 1.7963818004745965e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"1\",replica=\"1\",stage=\"2\"} 1.7963818004746027e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"2\",replica=\"1\",stage=\"2\"} 1.796381800474609e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"3\",replica=\"1\",stage=\"2\"} 1.7963818004746146e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"4\",replica=\"1\",stage=\"2\"} 1.7963818004746206e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"5\",replica=\"1\",stage=\"2\"} 1.7963818004746268e+09",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created{model_name=\"openbmb/MiniCPM-o-4_5\",position=\"6\",replica=\"1\",stage=\"2\"} 1.7963818004746327e+09",
+  "vllm:prefix_cache_queries_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"0\"} 280963.0",
+  "vllm:prefix_cache_queries_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"1\"} 0.0",
+  "vllm:prefix_cache_queries_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"2\"} 0.0",
+  "vllm:prefix_cache_queries_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"1\",stage=\"2\"} 0.0",
+  "vllm:prefix_cache_queries_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"0\"} 1.7963818004751446e+09",
+  "vllm:prefix_cache_queries_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"1\"} 1.7963818004751537e+09",
+  "vllm:prefix_cache_queries_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"2\"} 1.7963818004751596e+09",
+  "vllm:prefix_cache_queries_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"1\",stage=\"2\"} 1.7963818004751644e+09",
+  "vllm:prefix_cache_hits_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"0\"} 198976.0",
+  "vllm:prefix_cache_hits_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"1\"} 0.0",
+  "vllm:prefix_cache_hits_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"2\"} 0.0",
+  "vllm:prefix_cache_hits_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"1\",stage=\"2\"} 0.0",
+  "vllm:prefix_cache_hits_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"0\"} 1.7963818004751818e+09",
+  "vllm:prefix_cache_hits_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"1\"} 1.7963818004751868e+09",
+  "vllm:prefix_cache_hits_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"2\"} 1.796381800475192e+09",
+  "vllm:prefix_cache_hits_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"1\",stage=\"2\"} 1.796381800475197e+09",
+  "vllm:external_prefix_cache_queries_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"0\"} 0.0",
+  "vllm:external_prefix_cache_queries_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"1\"} 0.0",
+  "vllm:external_prefix_cache_queries_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"2\"} 0.0",
+  "vllm:external_prefix_cache_queries_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"1\",stage=\"2\"} 0.0",
+  "vllm:external_prefix_cache_queries_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"0\"} 1.7963818004752126e+09",
+  "vllm:external_prefix_cache_queries_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"1\"} 1.7963818004752178e+09",
+  "vllm:external_prefix_cache_queries_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"2\"} 1.7963818004752228e+09",
+  "vllm:external_prefix_cache_queries_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"1\",stage=\"2\"} 1.7963818004752276e+09",
+  "vllm:external_prefix_cache_hits_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"0\"} 0.0",
+  "vllm:external_prefix_cache_hits_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"1\"} 0.0",
+  "vllm:external_prefix_cache_hits_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"2\"} 0.0",
+  "vllm:external_prefix_cache_hits_total{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"1\",stage=\"2\"} 0.0",
+  "vllm:external_prefix_cache_hits_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"0\"} 1.7963818004752417e+09",
+  "vllm:external_prefix_cache_hits_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"1\"} 1.796381800475247e+09",
+  "vllm:external_prefix_cache_hits_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"0\",stage=\"2\"} 1.7963818004752517e+09",
+  "vllm:external_prefix_cache_hits_created{model_name=\"openbmb/MiniCPM-o-4_5\",replica=\"1\",stage=\"2\"} 1.7963818004752572e+09"
+ ],
+ "error_tail": [],
+ "spec_lines": [
+  "le_rocm_segmented_attn_autotune=False, enable_rocm_aiter_gemm_warmup=False, enable_cutedsl_warmup=True, enable_jit_warmup=True, monokernel=False, moe_backend='auto', sparse_indexer_topk_backend='auto', linear_backend='auto', linear_backend_per_quant=None, rdna_hybrid_w4a16_prefill_dequant='disable')",
+  "le_rocm_segmented_attn_autotune=False, enable_rocm_aiter_gemm_warmup=False, enable_cutedsl_warmup=True, enable_jit_warmup=True, monokernel=False, moe_backend='auto', sparse_indexer_topk_backend='auto', linear_backend='auto', linear_backend_per_quant=None, rdna_hybrid_w4a16_prefill_dequant='disable')",
+  "e_rocm_segmented_attn_autotune=False, enable_rocm_aiter_gemm_warmup=False, enable_cutedsl_warmup=True, enable_jit_warmup=False, monokernel=False, moe_backend='auto', sparse_indexer_topk_backend='auto', linear_backend='auto', linear_backend_per_quant=None, rdna_hybrid_w4a16_prefill_dequant='disable')",
+  "e_rocm_segmented_attn_autotune=False, enable_rocm_aiter_gemm_warmup=False, enable_cutedsl_warmup=True, enable_jit_warmup=False, monokernel=False, moe_backend='auto', sparse_indexer_topk_backend='auto', linear_backend='auto', linear_backend_per_quant=None, rdna_hybrid_w4a16_prefill_dequant='disable')"
+ ]
+}
