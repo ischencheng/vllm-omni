@@ -1,0 +1,171 @@
+{
+  "id": "364",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "364",
+    "split": "RTD_world_knowledge",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "Okay, a white bird is standing on the wooden post.",
+        "start": 5.0,
+        "end": 6.0,
+        "sentence_start": 5.0,
+        "sentence_end": 6.0,
+        "sentence_duration": 1.0,
+        "window_start": 3.0,
+        "window_end": 4.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence 'Okay, a white bird is standing on the wooden post' accurately describes the current video segment, which shows a white bird perched on a wooden post. The response is relevant to the user's request for a real-time introduction of real animals appearing in the scene.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". It's got a long neck and an orange beak.",
+        "start": 6.0,
+        "end": 8.0,
+        "sentence_start": 6.0,
+        "sentence_end": 8.0,
+        "sentence_duration": 2.0,
+        "window_start": 4.0,
+        "window_end": 6.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The sentence 'It's got a long neck and an orange beak.' is not semantically correct as the bird in the video has a short neck and a yellow beak.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Yeah, it looks like it might have been placed there to prevent people from speeding.",
+        "start": 15.0,
+        "end": 18.0,
+        "sentence_start": 15.0,
+        "sentence_end": 18.0,
+        "sentence_duration": 3.0,
+        "window_start": 13.0,
+        "window_end": 16.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe any real animal appearing in the current video segment. It is a filler phrase.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". But then we can see it's actually real deer grazing on the lawn in front of someone's house.",
+        "start": 18.0,
+        "end": 23.0,
+        "sentence_start": 18.0,
+        "sentence_end": 23.0,
+        "sentence_duration": 5.0,
+        "window_start": 16.0,
+        "window_end": 21.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment by mentioning the real deer grazing on the lawn.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "Look, that tiny creature just popped up out of the water.",
+        "start": 30.0,
+        "end": 32.0,
+        "sentence_start": 30.0,
+        "sentence_end": 32.0,
+        "sentence_duration": 2.0,
+        "window_start": 28.0,
+        "window_end": 30.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'Look, that tiny creature just popped up out of the water.' does not align with the current video segment. The segment shows a shark, which contradicts the instruction to describe real animals.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". I'm guessing it was probably some kind of shark or fish.",
+        "start": 32.0,
+        "end": 35.0,
+        "sentence_start": 32.0,
+        "sentence_end": 35.0,
+        "sentence_duration": 3.0,
+        "window_start": 30.0,
+        "window_end": 33.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence \"I'm guessing it was probably some kind of shark or fish.\" does not align with the current video segment, which shows a tiny shark mentioned in the subtitle. It is a filler phrase.",
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 6,
+      "evaluated_sentences": 6,
+      "error_count": 0,
+      "relevant_sentences_count": 2,
+      "irrelevant_sentences_count": 4,
+      "score_distribution": {
+        "3_points": 2,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 5.0,
+        "total_relevant_duration": 6.0,
+        "total_irrelevant_duration": 10.0,
+        "irrelevant_duration_ratio": 0.625
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": ". It's got a long neck and an orange beak.",
+          "start": 6.0,
+          "end": 8.0,
+          "temporal_score": 1
+        },
+        {
+          "sentence": "Yeah, it looks like it might have been placed there to prevent people from speeding.",
+          "start": 15.0,
+          "end": 18.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "Look, that tiny creature just popped up out of the water.",
+          "start": 30.0,
+          "end": 32.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". I'm guessing it was probably some kind of shark or fish.",
+          "start": 32.0,
+          "end": 35.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response introduces real animals appearing in each scene, but it includes several hallucinations and irrelevant content. For instance, it mentions a 'white bird' on a wooden post, which is not present in the reference annotations. Additionally, it incorrectly identifies a 'tiny creature' as a shark or fish, which is not mentioned in the reference annotations. The response also includes a mention of a 'deer' grazing, which is not present in the reference annotations. These errors and hallucinations reduce the accuracy of the response."
+  }
+}

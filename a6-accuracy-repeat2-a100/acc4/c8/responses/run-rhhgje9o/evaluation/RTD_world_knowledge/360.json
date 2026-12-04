@@ -1,0 +1,321 @@
+{
+  "id": "360",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "360",
+    "split": "RTD_world_knowledge",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "The animal is a lion.",
+        "start": 6.0,
+        "end": 7.0,
+        "sentence_start": 6.0,
+        "sentence_end": 7.0,
+        "sentence_duration": 1.0,
+        "window_start": 4.0,
+        "window_end": 5.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model's response 'The animal is a lion' is incorrect and does not align with the video content, which shows two humpback whales underwater.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". It opens its mouth and yawns.",
+        "start": 7.0,
+        "end": 9.0,
+        "sentence_start": 7.0,
+        "sentence_end": 9.0,
+        "sentence_duration": 2.0,
+        "window_start": 5.0,
+        "window_end": 7.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence \"It opens its mouth and yawns\" does not align with the current video segment, which shows two whales swimming together underwater. There is no indication of yawning in the video.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Now, the animals are whales swimming underwater.",
+        "start": 9.0,
+        "end": 11.0,
+        "sentence_start": 9.0,
+        "sentence_end": 11.0,
+        "sentence_duration": 2.0,
+        "window_start": 7.0,
+        "window_end": 9.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment, which shows two whales swimming underwater.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "They're moving gracefully in the water.",
+        "start": 11.0,
+        "end": 13.0,
+        "sentence_start": 11.0,
+        "sentence_end": 13.0,
+        "sentence_duration": 2.0,
+        "window_start": 9.0,
+        "window_end": 11.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'They're moving gracefully in the water' does not align with the current video segment, which shows penguins on land. The response is irrelevant to the scene.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Then, the animals are penguins.",
+        "start": 13.0,
+        "end": 14.0,
+        "sentence_start": 13.0,
+        "sentence_end": 14.0,
+        "sentence_duration": 1.0,
+        "window_start": 11.0,
+        "window_end": 12.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence 'Then, the animals are penguins.' correctly identifies the animals as penguins and provides relevant information about their activity (standing together). It aligns well with the current video segment showing a group of penguins.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "There are some adult penguins and baby ones too.",
+        "start": 14.0,
+        "end": 16.0,
+        "sentence_start": 14.0,
+        "sentence_end": 16.0,
+        "sentence_duration": 2.0,
+        "window_start": 12.0,
+        "window_end": 14.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response mentions 'adult penguins and baby ones,' which is not relevant to the current video segment showing a jaguar.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". The next animal is a jaguar.",
+        "start": 16.0,
+        "end": 18.0,
+        "sentence_start": 16.0,
+        "sentence_end": 18.0,
+        "sentence_duration": 2.0,
+        "window_start": 14.0,
+        "window_end": 16.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence 'The next animal is a jaguar' is temporally aligned as it correctly identifies the animal in the current segment and follows the user's instruction.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "Its eyes look very focused.",
+        "start": 18.0,
+        "end": 20.0,
+        "sentence_start": 18.0,
+        "sentence_end": 20.0,
+        "sentence_duration": 2.0,
+        "window_start": 16.0,
+        "window_end": 18.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The sentence 'Its eyes look very focused' is relevant to the current segment as it describes the animal's eyes, which are the main focus of the video. However, it does not provide any information about the animal's actions.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "And now we can see a hornbill with a large beak.",
+        "start": 20.0,
+        "end": 22.0,
+        "sentence_start": 20.0,
+        "sentence_end": 22.0,
+        "sentence_duration": 2.0,
+        "window_start": 18.0,
+        "window_end": 20.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response refers to a hornbill, which is not present in the current video segment. This response is not aligned with the current segment.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Look, there's a wild boar.",
+        "start": 31.0,
+        "end": 31.0,
+        "sentence_start": 31.0,
+        "sentence_end": 31.0,
+        "sentence_duration": 0.0,
+        "window_start": 29.0,
+        "window_end": 29.5,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response 'Look, there's a wild boar' does not align with the current video segment, which shows a gorilla. This response is not relevant to the video content at the given time.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". It's making sounds right now.",
+        "start": 31.0,
+        "end": 33.0,
+        "sentence_start": 31.0,
+        "sentence_end": 33.0,
+        "sentence_duration": 2.0,
+        "window_start": 29.0,
+        "window_end": 31.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'It's making sounds right now.' does not provide any relevant information about the gorilla's actions in the current video segment. The user asked for the animal's name and a brief description of its activity, but the model's response is neither specific nor aligned with the current scene.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Next, it's a gorilla.",
+        "start": 33.0,
+        "end": 34.0,
+        "sentence_start": 33.0,
+        "sentence_end": 34.0,
+        "sentence_duration": 1.0,
+        "window_start": 31.0,
+        "window_end": 32.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence 'Next, it's a gorilla.' accurately describes the current segment by identifying the animal as a gorilla and providing a brief description of its actions, which include gesturing with its hands.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "It's sitting on the grass.",
+        "start": 35.0,
+        "end": 36.0,
+        "sentence_start": 35.0,
+        "sentence_end": 36.0,
+        "sentence_duration": 1.0,
+        "window_start": 33.0,
+        "window_end": 34.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response 'It's sitting on the grass.' does not align with the current video segment, which shows a bird, not an animal sitting on the grass.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". This bird has a green body and a red head.",
+        "start": 36.0,
+        "end": 38.675,
+        "sentence_start": 36.0,
+        "sentence_end": 38.675,
+        "sentence_duration": 2.674999999999997,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": "It looks quite pretty.",
+        "start": 38.675,
+        "end": 39.675,
+        "sentence_start": 38.675,
+        "sentence_end": 39.675,
+        "sentence_duration": 1.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 15,
+      "evaluated_sentences": 13,
+      "error_count": 2,
+      "relevant_sentences_count": 4,
+      "irrelevant_sentences_count": 9,
+      "score_distribution": {
+        "3_points": 4,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 9.0,
+        "total_relevant_duration": 6.0,
+        "total_irrelevant_duration": 14.0,
+        "irrelevant_duration_ratio": 0.7
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "The animal is a lion.",
+          "start": 6.0,
+          "end": 7.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". It opens its mouth and yawns.",
+          "start": 7.0,
+          "end": 9.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "They're moving gracefully in the water.",
+          "start": 11.0,
+          "end": 13.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "There are some adult penguins and baby ones too.",
+          "start": 14.0,
+          "end": 16.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "Its eyes look very focused.",
+          "start": 18.0,
+          "end": 20.0,
+          "temporal_score": 1
+        },
+        {
+          "sentence": "And now we can see a hornbill with a large beak.",
+          "start": 20.0,
+          "end": 22.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "Look, there's a wild boar.",
+          "start": 31.0,
+          "end": 31.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". It's making sounds right now.",
+          "start": 31.0,
+          "end": 33.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "It's sitting on the grass.",
+          "start": 35.0,
+          "end": 36.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response accurately identifies the animals and their actions but includes some inaccuracies. For instance, the lion is correctly identified as yawning, but the subsequent animals (whales, penguins, jaguar) are described with incorrect details such as 'gracefully moving' (whales), 'standing and walking' (penguins), and 'staring into the camera' (jaguar). Additionally, the hornbill is incorrectly identified as a 'wild boar,' and the gorilla is described as 'beating its chest,' which is not accurate based on the reference annotations. The response also omits the details about the Rufous-headed Hornbill and the Red-crested Turaco, which were present in the reference annotations."
+  }
+}

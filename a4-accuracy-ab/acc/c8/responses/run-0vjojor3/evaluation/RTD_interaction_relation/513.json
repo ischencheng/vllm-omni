@@ -1,0 +1,139 @@
+{
+  "id": "513",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "513",
+    "split": "RTD_interaction_relation",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "He holds her hand and they stand facing each other.",
+        "start": 7.0,
+        "end": 10.0,
+        "sentence_start": 7.0,
+        "sentence_end": 10.0,
+        "sentence_duration": 3.0,
+        "window_start": 5.0,
+        "window_end": 8.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment where the man is holding the woman's hand and they are standing facing each other.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Then he takes out a ring box from his pocket, opens it and takes the ring out.",
+        "start": 10.0,
+        "end": 14.0,
+        "sentence_start": 10.0,
+        "sentence_end": 14.0,
+        "sentence_duration": 4.0,
+        "window_start": 8.0,
+        "window_end": 12.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence describes an action that occurs after the current segment ends.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "He kneels down in front of her, holding the ring box towards her with one hand while she's standing in front of him.",
+        "start": 14.0,
+        "end": 20.0,
+        "sentence_start": 14.0,
+        "sentence_end": 20.0,
+        "sentence_duration": 6.0,
+        "window_start": 12.0,
+        "window_end": 18.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment where the man is kneeling and holding the ring box towards the woman.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "She accepts the proposal happily.",
+        "start": 24.0,
+        "end": 25.0,
+        "sentence_start": 24.0,
+        "sentence_end": 25.0,
+        "sentence_duration": 1.0,
+        "window_start": 22.0,
+        "window_end": 23.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The model response 'She accepts the proposal happily' accurately describes the current segment where the woman is seen accepting a proposal from the man.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". They hug each other tightly.",
+        "start": 25.0,
+        "end": 27.775,
+        "sentence_start": 25.0,
+        "sentence_end": 27.775,
+        "sentence_duration": 2.7749999999999986,
+        "window_start": 23.0,
+        "window_end": 25.775,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The model response sentence \"They hug each other tightly.\" accurately describes the action of hugging that occurs in the video segment from 23.00s to 25.77s.",
+        "is_relevant": 1
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 5,
+      "evaluated_sentences": 5,
+      "error_count": 0,
+      "relevant_sentences_count": 4,
+      "irrelevant_sentences_count": 1,
+      "score_distribution": {
+        "3_points": 4,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 7.0,
+        "total_relevant_duration": 12.775,
+        "total_irrelevant_duration": 4.0,
+        "irrelevant_duration_ratio": 0.2385
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": ". Then he takes out a ring box from his pocket, opens it and takes the ring out.",
+          "start": 10.0,
+          "end": 14.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response includes several inaccuracies and omissions compared to the video. The man does not take out a ring box from his pocket; instead, he kneels down directly after holding hands with the woman. The woman does not accept the proposal happily; she appears surprised and emotional. Additionally, the model response mentions the woman putting her hands on her face in excitement, which is not depicted in the video. The sequence of events and the emotional reactions of the characters do not align with the provided model response."
+  }
+}

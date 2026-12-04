@@ -1,0 +1,173 @@
+{
+  "id": "562",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "562",
+    "split": "RTD_OCR",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "Sure, right now Chary is moving to the right side.",
+        "start": 7.0,
+        "end": 10.0,
+        "sentence_start": 7.0,
+        "sentence_end": 10.0,
+        "sentence_duration": 3.0,
+        "window_start": 5.0,
+        "window_end": 8.0,
+        "error": null,
+        "temporal_score": 2,
+        "temporal_reasoning": "The model correctly identifies that Chary is moving to the right side, but it doesn't mention the name of the person who passed by.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Look, there's someone passing by him.",
+        "start": 10.0,
+        "end": 11.0,
+        "sentence_start": 10.0,
+        "sentence_end": 11.0,
+        "sentence_duration": 1.0,
+        "window_start": 8.0,
+        "window_end": 9.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'Look, there's someone passing by him.' does not provide any relevant information about the current video segment. It seems to be a filler phrase rather than a substantive response.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Now he's going up the stairs again and then turns to the left.",
+        "start": 15.0,
+        "end": 18.0,
+        "sentence_start": 15.0,
+        "sentence_end": 18.0,
+        "sentence_duration": 3.0,
+        "window_start": 13.0,
+        "window_end": 16.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The model mentions 'Now he's going up the stairs again', which is incorrect as Chary is already on the stairs in the previous frame. However, it correctly identifies that Chary is moving towards the left.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Oh, look, another person has just passed by him.",
+        "start": 18.0,
+        "end": 21.0,
+        "sentence_start": 18.0,
+        "sentence_end": 21.0,
+        "sentence_duration": 3.0,
+        "window_start": 16.0,
+        "window_end": 19.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model's response does not align with the current video segment. It mentions 'another person has just passed by him,' but there is no indication of a person passing by in the provided frames.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "It's Bill.",
+        "start": 21.0,
+        "end": 22.0,
+        "sentence_start": 21.0,
+        "sentence_end": 22.0,
+        "sentence_duration": 1.0,
+        "window_start": 19.0,
+        "window_end": 20.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response 'It's Bill.' does not provide any information about Chary's movement or the person passing by. It is a filler phrase and does not align with the user's instruction.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Yeah, it looks like a helicopter with its rotor spinning.",
+        "start": 34.044,
+        "end": 35.044,
+        "sentence_start": 34.044,
+        "sentence_end": 35.044,
+        "sentence_duration": 1.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". And now it's getting closer and closer to them.",
+        "start": 35.044,
+        "end": 38.044,
+        "sentence_start": 35.044,
+        "sentence_end": 38.044,
+        "sentence_duration": 3.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 1.5,
+      "total_sentences": 7,
+      "evaluated_sentences": 5,
+      "error_count": 2,
+      "relevant_sentences_count": 2,
+      "irrelevant_sentences_count": 3,
+      "score_distribution": {
+        "3_points": 0,
+        "2_points": 1,
+        "1_point": 1,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 7.0,
+        "total_relevant_duration": 6.0,
+        "total_irrelevant_duration": 5.0,
+        "irrelevant_duration_ratio": 0.4545
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": ". Look, there's someone passing by him.",
+          "start": 10.0,
+          "end": 11.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". Oh, look, another person has just passed by him.",
+          "start": 18.0,
+          "end": 21.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "It's Bill.",
+          "start": 21.0,
+          "end": 22.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response contains several inaccuracies and omissions. It incorrectly identifies 'Chary' as moving to the right side instead of upward, and it mentions a helicopter that does not appear in the video. Additionally, it fails to mention the presence of other characters like 'Wisefin,' 'Gardener,' and 'Narcissa' as per the reference annotations. The response also lacks details about the specific movements and interactions between characters, which are crucial according to the user instruction."
+  }
+}

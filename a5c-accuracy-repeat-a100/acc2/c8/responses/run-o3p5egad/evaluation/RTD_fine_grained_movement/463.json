@@ -1,0 +1,188 @@
+{
+  "id": "463",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "463",
+    "split": "RTD_fine_grained_movement",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "It's a white pickup truck, driving on the dirt road.",
+        "start": 4.0,
+        "end": 5.0,
+        "sentence_start": 4.0,
+        "sentence_end": 5.0,
+        "sentence_duration": 1.0,
+        "window_start": 2.0,
+        "window_end": 3.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response does not mention any movement of the white pickup truck, which is the main focus of the user's instruction.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". The vehicle is kicking up dust as it moves forward.",
+        "start": 5.0,
+        "end": 8.0,
+        "sentence_start": 5.0,
+        "sentence_end": 8.0,
+        "sentence_duration": 3.0,
+        "window_start": 3.0,
+        "window_end": 6.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment where the white pickup truck is kicking up dust as it moves forward.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "This car seems to be quite powerful, able to climb such a high slope with ease.",
+        "start": 14.0,
+        "end": 18.0,
+        "sentence_start": 14.0,
+        "sentence_end": 18.0,
+        "sentence_duration": 4.0,
+        "window_start": 12.0,
+        "window_end": 16.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe any action of the white pickup truck.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Now, it's going downhill.",
+        "start": 18.0,
+        "end": 20.0,
+        "sentence_start": 18.0,
+        "sentence_end": 20.0,
+        "sentence_duration": 2.0,
+        "window_start": 16.0,
+        "window_end": 18.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The model response sentence \"Now, it's going downhill.\" is not aligned with the current video segment. The white pickup truck is still on the slope, not yet going downhill.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Look, the car is honking its horn while descending.",
+        "start": 21.0,
+        "end": 23.0,
+        "sentence_start": 21.0,
+        "sentence_end": 23.0,
+        "sentence_duration": 2.0,
+        "window_start": 19.0,
+        "window_end": 21.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe the white pickup truck going up and down the slope. Instead, it mentions the car honking its horn while descending.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Oh no, the front left tire seems to have popped.",
+        "start": 23.0,
+        "end": 27.48,
+        "sentence_start": 23.0,
+        "sentence_end": 27.48,
+        "sentence_duration": 4.48,
+        "window_start": 21.0,
+        "window_end": 25.48,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe any action of the white pickup truck.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "I'm worried about the safety of the driver.",
+        "start": 27.48,
+        "end": 29.48,
+        "sentence_start": 27.48,
+        "sentence_end": 29.48,
+        "sentence_duration": 2.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 7,
+      "evaluated_sentences": 6,
+      "error_count": 1,
+      "relevant_sentences_count": 1,
+      "irrelevant_sentences_count": 5,
+      "score_distribution": {
+        "3_points": 1,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 5.0,
+        "total_relevant_duration": 3.0,
+        "total_irrelevant_duration": 13.48,
+        "irrelevant_duration_ratio": 0.818
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "It's a white pickup truck, driving on the dirt road.",
+          "start": 4.0,
+          "end": 5.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "This car seems to be quite powerful, able to climb such a high slope with ease.",
+          "start": 14.0,
+          "end": 18.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". Now, it's going downhill.",
+          "start": 18.0,
+          "end": 20.0,
+          "temporal_score": 1
+        },
+        {
+          "sentence": "Look, the car is honking its horn while descending.",
+          "start": 21.0,
+          "end": 23.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". Oh no, the front left tire seems to have popped.",
+          "start": 23.0,
+          "end": 27.48,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response includes several factual inaccuracies. It mentions the truck honking its horn while descending, which is not observed in the video. Additionally, the model suggests the truck has a flat tire, which is not indicated by the video. The response also incorrectly states that the truck is kicking up dust as it moves forward, whereas the video shows the truck kicking up dust as it ascends the slope. The overall description is partially accurate but contains significant errors and omissions."
+  }
+}

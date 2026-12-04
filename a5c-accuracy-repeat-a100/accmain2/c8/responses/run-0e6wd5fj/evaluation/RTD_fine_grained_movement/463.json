@@ -1,0 +1,219 @@
+{
+  "id": "463",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "463",
+    "split": "RTD_fine_grained_movement",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "It's a pickup truck driving down the road.",
+        "start": 3.0,
+        "end": 6.0,
+        "sentence_start": 3.0,
+        "sentence_end": 6.0,
+        "sentence_duration": 3.0,
+        "window_start": 1.0,
+        "window_end": 4.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe the movement of the white pickup truck on the slope.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". The vehicle is white and looks pretty old.",
+        "start": 6.0,
+        "end": 8.0,
+        "sentence_start": 6.0,
+        "sentence_end": 8.0,
+        "sentence_duration": 2.0,
+        "window_start": 4.0,
+        "window_end": 6.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not mention anything about the white pickup truck going up and down the slope.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "I think it's a Dodge.",
+        "start": 8.0,
+        "end": 9.0,
+        "sentence_start": 8.0,
+        "sentence_end": 9.0,
+        "sentence_duration": 1.0,
+        "window_start": 6.0,
+        "window_end": 7.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The model response 'I think it's a Dodge.' is not relevant to the user's instruction about describing the white pickup truck going up and down the slope. It provides no information about the truck's movement or behavior.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Yeah, look at that, the car just flew up the hill like it was nothing.",
+        "start": 16.0,
+        "end": 17.0,
+        "sentence_start": 16.0,
+        "sentence_end": 17.0,
+        "sentence_duration": 1.0,
+        "window_start": 14.0,
+        "window_end": 15.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model's response does not mention any specific action of the white pickup truck, which is the focus of the user's instruction. It instead makes a general statement about the car flying up the hill.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". It must have been really exciting to watch.",
+        "start": 17.0,
+        "end": 20.0,
+        "sentence_start": 17.0,
+        "sentence_end": 20.0,
+        "sentence_duration": 3.0,
+        "window_start": 15.0,
+        "window_end": 18.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not provide any information about the white pickup truck going up and down the slope.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Now it's going down again.",
+        "start": 20.0,
+        "end": 21.0,
+        "sentence_start": 20.0,
+        "sentence_end": 21.0,
+        "sentence_duration": 1.0,
+        "window_start": 18.0,
+        "window_end": 19.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The sentence 'Now it's going down again.' suggests that the white pickup truck has just descended from the slope, which aligns with the current segment where the truck appears to be at the top of the slope.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "Hey, did you hear that horn?",
+        "start": 26.0,
+        "end": 27.0,
+        "sentence_start": 26.0,
+        "sentence_end": 27.0,
+        "sentence_duration": 1.0,
+        "window_start": 24.0,
+        "window_end": 25.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'Hey, did you hear that horn?' does not align with the video segment showing a white pickup truck going up and down a slope. It is unrelated to the task of describing the truck's movement.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "? That's probably Dave honking his horn in celebration.",
+        "start": 27.0,
+        "end": 30.48,
+        "sentence_start": 27.0,
+        "sentence_end": 30.48,
+        "sentence_duration": 3.4800000000000004,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Look how much dust it kicked up as he drove through the puddle.",
+        "start": 30.48,
+        "end": 32.48,
+        "sentence_start": 30.48,
+        "sentence_end": 32.48,
+        "sentence_duration": 1.9999999999999964,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 1.0,
+      "total_sentences": 9,
+      "evaluated_sentences": 7,
+      "error_count": 2,
+      "relevant_sentences_count": 1,
+      "irrelevant_sentences_count": 6,
+      "score_distribution": {
+        "3_points": 0,
+        "2_points": 0,
+        "1_point": 1,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 20.0,
+        "total_relevant_duration": 1.0,
+        "total_irrelevant_duration": 11.0,
+        "irrelevant_duration_ratio": 0.9167
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "It's a pickup truck driving down the road.",
+          "start": 3.0,
+          "end": 6.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". The vehicle is white and looks pretty old.",
+          "start": 6.0,
+          "end": 8.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "I think it's a Dodge.",
+          "start": 8.0,
+          "end": 9.0,
+          "temporal_score": 1
+        },
+        {
+          "sentence": "Yeah, look at that, the car just flew up the hill like it was nothing.",
+          "start": 16.0,
+          "end": 17.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". It must have been really exciting to watch.",
+          "start": 17.0,
+          "end": 20.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "Hey, did you hear that horn?",
+          "start": 26.0,
+          "end": 27.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 1.5,
+    "content_reasoning": "The model response contains several inaccuracies and hallucinations. It incorrectly states that the truck 'just flew up the hill,' which contradicts the video where the truck is shown climbing the slope at a steady pace. Additionally, the response mentions a person named Dave honking a horn in celebration, which is not present in the video. The response also includes irrelevant details such as the truck kicking up dust as it drives through a puddle, which is not mentioned in the reference annotations. The overall content is partially aligned but contains significant errors and hallucinations."
+  }
+}

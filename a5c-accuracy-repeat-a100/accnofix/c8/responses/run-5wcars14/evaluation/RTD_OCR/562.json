@@ -1,0 +1,143 @@
+{
+  "id": "562",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "562",
+    "split": "RTD_OCR",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "Sure, right now Chary is moving to the right side.",
+        "start": 7.0,
+        "end": 11.0,
+        "sentence_start": 7.0,
+        "sentence_end": 11.0,
+        "sentence_duration": 4.0,
+        "window_start": 5.0,
+        "window_end": 9.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model's response does not align with the current video segment. It mentions 'Chary' moving to the right side, but there is no character named 'Chary' in the current frame.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Look, there's someone passing by Chary.",
+        "start": 11.0,
+        "end": 14.0,
+        "sentence_start": 11.0,
+        "sentence_end": 14.0,
+        "sentence_duration": 3.0,
+        "window_start": 9.0,
+        "window_end": 12.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence \"Look, there's someone passing by Chary.\" does not provide any relevant information about the current video segment. It seems to be a filler phrase.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Now Chary is moving upwards.",
+        "start": 14.0,
+        "end": 16.0,
+        "sentence_start": 14.0,
+        "sentence_end": 16.0,
+        "sentence_duration": 2.0,
+        "window_start": 12.0,
+        "window_end": 14.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The model response 'Now Chary is moving upwards.' is not temporally aligned with the video segment. The character Chary is not moving upwards in the provided frames.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ".",
+        "start": 16.0,
+        "end": 16.0,
+        "sentence_start": 16.0,
+        "sentence_end": 16.0,
+        "sentence_duration": 0.0,
+        "window_start": 14.0,
+        "window_end": 14.5,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model's response sentence is empty, indicating no meaningful alignment with the current video segment.",
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 0.0,
+      "total_sentences": 4,
+      "evaluated_sentences": 4,
+      "error_count": 0,
+      "relevant_sentences_count": 0,
+      "irrelevant_sentences_count": 4,
+      "score_distribution": {
+        "3_points": 0,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": null,
+        "total_relevant_duration": 0,
+        "total_irrelevant_duration": 9.0,
+        "irrelevant_duration_ratio": 1.0
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "Sure, right now Chary is moving to the right side.",
+          "start": 7.0,
+          "end": 11.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". Look, there's someone passing by Chary.",
+          "start": 11.0,
+          "end": 14.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "Now Chary is moving upwards.",
+          "start": 14.0,
+          "end": 16.0,
+          "temporal_score": 1
+        },
+        {
+          "sentence": ".",
+          "start": 16.0,
+          "end": 16.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.0,
+    "content_reasoning": "The model response incorrectly states that Chary is moving to the right side and then upwards, which does not match the video where Chary is seen moving horizontally across different rooms. Additionally, the mention of a sharp right-angle turn and the presence of other characters like Bill and Narcissa is not reflected in the video. The response also lacks details about the helicopter and the enclosed space mentioned in the reference annotations."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "run_id": "a5c-accuracy-repeat-a100",
+  "started": "2026-11-17T07:26:27.199304+00:00",
+  "finished": "2026-11-17T08:34:17.707370+00:00",
+  "image": "vllm/vllm-openai:v0.33.0",
+  "trees": [
+    [
+      "main",
+      "main 0781f0f9a"
+    ],
+    [
+      "br",
+      "perf/minicpmo-duplex-kstep-graph at 53ba0a311"
+    ],
+    [
+      "nofix",
+      "53ba0a311 without 3633a4595"
+    ]
+  ],
+  "gpu": "A100-80GB:2",
+  "src": "perf/minicpmo-duplex-kstep-graph at 53ba0a311",
+  "script": "audit.py",
+  "args": "--phases accnofix@8:66,accmain2@8:66,acc2@8:66"
+}

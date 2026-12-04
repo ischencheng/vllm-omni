@@ -1,0 +1,125 @@
+{
+  "id": "560",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "560",
+    "split": "RTD_OCR",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "This is soy sauce.",
+        "start": 4.0,
+        "end": 6.0,
+        "sentence_start": 4.0,
+        "sentence_end": 6.0,
+        "sentence_duration": 2.0,
+        "window_start": 2.0,
+        "window_end": 4.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence 'This is soy sauce.' accurately describes the current segment, which shows a bottle labeled 'soy sauce' on a grassy field.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Then this one says, this is ginger.",
+        "start": 6.0,
+        "end": 11.0,
+        "sentence_start": 6.0,
+        "sentence_end": 11.0,
+        "sentence_duration": 5.0,
+        "window_start": 4.0,
+        "window_end": 9.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment and follows the instruction.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "Next, it's oil.",
+        "start": 14.0,
+        "end": 15.0,
+        "sentence_start": 14.0,
+        "sentence_end": 15.0,
+        "sentence_duration": 1.0,
+        "window_start": 12.0,
+        "window_end": 13.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The model correctly identifies the text 'oil' as appearing on the screen during the specified segment.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". That's right, vinegar.",
+        "start": 15.0,
+        "end": 22.833,
+        "sentence_start": 15.0,
+        "sentence_end": 22.833,
+        "sentence_duration": 7.832999999999998,
+        "window_start": 13.0,
+        "window_end": 20.833,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response \"That's right, vinegar.\" does not align with the current video segment, which shows a bottle labeled 'vinegar' but does not contain any text at the top of the screen.",
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 4,
+      "evaluated_sentences": 4,
+      "error_count": 0,
+      "relevant_sentences_count": 3,
+      "irrelevant_sentences_count": 1,
+      "score_distribution": {
+        "3_points": 3,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 4.0,
+        "total_relevant_duration": 8.0,
+        "total_irrelevant_duration": 7.833,
+        "irrelevant_duration_ratio": 0.4947
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": ". That's right, vinegar.",
+          "start": 15.0,
+          "end": 22.833,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.0,
+    "content_reasoning": "The model response includes a hallucination by mentioning 'This is garlic.' before 'This is ginger.' It should be 'This is ginger.' before 'This is oil.' Additionally, the model response incorrectly states 'That's right, vinegar.' instead of 'This is vinegar.'"
+  }
+}

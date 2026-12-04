@@ -1,0 +1,139 @@
+{
+  "id": "513",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "513",
+    "split": "RTD_interaction_relation",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "He holds her hand and looks at her.",
+        "start": 7.0,
+        "end": 9.0,
+        "sentence_start": 7.0,
+        "sentence_end": 9.0,
+        "sentence_duration": 2.0,
+        "window_start": 5.0,
+        "window_end": 7.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment where the man is holding the woman's hand and looking at her.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". She bends down to pick up something, then stands up again.",
+        "start": 9.0,
+        "end": 12.0,
+        "sentence_start": 9.0,
+        "sentence_end": 12.0,
+        "sentence_duration": 3.0,
+        "window_start": 7.0,
+        "window_end": 10.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe any action performed by the man in the white short-sleeved shirt towards the woman with long hair.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "They look at each other closely.",
+        "start": 12.0,
+        "end": 14.0,
+        "sentence_start": 12.0,
+        "sentence_end": 14.0,
+        "sentence_duration": 2.0,
+        "window_start": 10.0,
+        "window_end": 12.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment where the man is holding the woman's hand while looking at her closely.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "Look, she's so excited that she covers her mouth with both hands.",
+        "start": 18.0,
+        "end": 21.0,
+        "sentence_start": 18.0,
+        "sentence_end": 21.0,
+        "sentence_duration": 3.0,
+        "window_start": 16.0,
+        "window_end": 19.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The model response sentence accurately describes the current segment where the woman is covering her mouth with both hands, indicating excitement.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Then she leans forward and kisses him.",
+        "start": 21.0,
+        "end": 26.0,
+        "sentence_start": 21.0,
+        "sentence_end": 26.0,
+        "sentence_duration": 5.0,
+        "window_start": 19.0,
+        "window_end": 24.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment where the woman leans forward and kisses the man.",
+        "is_relevant": 1
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 5,
+      "evaluated_sentences": 5,
+      "error_count": 0,
+      "relevant_sentences_count": 4,
+      "irrelevant_sentences_count": 1,
+      "score_distribution": {
+        "3_points": 4,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 7.0,
+        "total_relevant_duration": 12.0,
+        "total_irrelevant_duration": 3.0,
+        "irrelevant_duration_ratio": 0.2
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": ". She bends down to pick up something, then stands up again.",
+          "start": 9.0,
+          "end": 12.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response includes several inaccuracies and omissions. It mentions actions like 'She bends down to pick up something,' which is not observed in the video. The response also incorrectly states that the woman covers her mouth with both hands, which is not shown. Additionally, the model response omits details such as the man getting down on one knee and opening a box with a ring, which are present in the video. The response also incorrectly describes the woman leaning forward and kissing him, which is not depicted in the video. The overall sequence of events is also not accurately captured by the model response."
+  }
+}

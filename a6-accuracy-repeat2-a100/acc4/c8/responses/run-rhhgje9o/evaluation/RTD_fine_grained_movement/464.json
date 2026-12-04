@@ -1,0 +1,131 @@
+{
+  "id": "464",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "464",
+    "split": "RTD_fine_grained_movement",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "He's taking the pizza off the pan and placing it on a wooden board.",
+        "start": 5.0,
+        "end": 8.0,
+        "sentence_start": 5.0,
+        "sentence_end": 8.0,
+        "sentence_duration": 3.0,
+        "window_start": 3.0,
+        "window_end": 6.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the action of taking the pizza off the pan and placing it on a wooden board, which matches the current video segment.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Now he is cutting the pizza with this unique tool, which looks like a giant scissor.",
+        "start": 8.0,
+        "end": 17.0,
+        "sentence_start": 8.0,
+        "sentence_end": 17.0,
+        "sentence_duration": 9.0,
+        "window_start": 6.0,
+        "window_end": 15.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment and follows the instruction.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "Then he put down the scissors and took out a spatula to move the board.",
+        "start": 23.0,
+        "end": 25.0,
+        "sentence_start": 23.0,
+        "sentence_end": 25.0,
+        "sentence_duration": 2.0,
+        "window_start": 21.0,
+        "window_end": 23.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The person is holding a spatula and a pizza board, which suggests they are about to cut the pizza.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ".",
+        "start": 25.0,
+        "end": 25.0,
+        "sentence_start": 25.0,
+        "sentence_end": 25.0,
+        "sentence_duration": 0.0,
+        "window_start": 23.0,
+        "window_end": 23.5,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response sentence is empty, which means there is no substantive content related to the current video segment.",
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 4,
+      "evaluated_sentences": 4,
+      "error_count": 0,
+      "relevant_sentences_count": 2,
+      "irrelevant_sentences_count": 2,
+      "score_distribution": {
+        "3_points": 2,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 5.0,
+        "total_relevant_duration": 12.0,
+        "total_irrelevant_duration": 2.0,
+        "irrelevant_duration_ratio": 0.1429
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "Then he put down the scissors and took out a spatula to move the board.",
+          "start": 23.0,
+          "end": 25.0,
+          "temporal_score": 1
+        },
+        {
+          "sentence": ".",
+          "start": 25.0,
+          "end": 25.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response includes some factual inaccuracies. It mentions a 'unique tool' that looks like a giant scissor, but the video shows a standard pizza cutter. Additionally, the response states that the person uses a spatula to move the board, whereas the video does not show any use of a spatula. The model also incorrectly describes the pizza as being placed on a wooden board instead of a metal tray. These discrepancies reduce the accuracy of the response."
+  }
+}

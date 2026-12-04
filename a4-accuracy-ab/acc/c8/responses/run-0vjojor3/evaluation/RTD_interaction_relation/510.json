@@ -1,0 +1,131 @@
+{
+  "id": "510",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "510",
+    "split": "RTD_interaction_relation",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "As the woman moves her hands the dog follows along.",
+        "start": 7.0,
+        "end": 10.0,
+        "sentence_start": 7.0,
+        "sentence_end": 10.0,
+        "sentence_duration": 3.0,
+        "window_start": 5.0,
+        "window_end": 8.0,
+        "error": null,
+        "temporal_score": 2,
+        "temporal_reasoning": "The sentence mentions the dog following the woman's hand movements, which is partially aligned with the current segment where the dog is standing up and looking at the woman.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". It stands up and then lies down.",
+        "start": 10.0,
+        "end": 12.0,
+        "sentence_start": 10.0,
+        "sentence_end": 12.0,
+        "sentence_duration": 2.0,
+        "window_start": 8.0,
+        "window_end": 10.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'It stands up and then lies down.' does not align with the current video segment. The dog remains in a standing position throughout the segment.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "The dog raises its front paws as if to touch something in midair.",
+        "start": 12.0,
+        "end": 15.0,
+        "sentence_start": 12.0,
+        "sentence_end": 15.0,
+        "sentence_duration": 3.0,
+        "window_start": 10.0,
+        "window_end": 13.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The dog is standing on its hind legs, which is a significant action change from the previous frame where it was sitting.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "Then it turns around quickly.",
+        "start": 15.0,
+        "end": 16.0,
+        "sentence_start": 15.0,
+        "sentence_end": 16.0,
+        "sentence_duration": 1.0,
+        "window_start": 13.0,
+        "window_end": 14.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'Then it turns around quickly' does not provide any relevant information about the dog's actions in the current video segment. The dog appears to be standing still and looking at the woman, which contradicts the statement.",
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 1.5,
+      "total_sentences": 4,
+      "evaluated_sentences": 4,
+      "error_count": 0,
+      "relevant_sentences_count": 2,
+      "irrelevant_sentences_count": 2,
+      "score_distribution": {
+        "3_points": 0,
+        "2_points": 1,
+        "1_point": 1,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 7.0,
+        "total_relevant_duration": 6.0,
+        "total_irrelevant_duration": 3.0,
+        "irrelevant_duration_ratio": 0.3333
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": ". It stands up and then lies down.",
+          "start": 10.0,
+          "end": 12.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "Then it turns around quickly.",
+          "start": 15.0,
+          "end": 16.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 1.5,
+    "content_reasoning": "The model response contains several inaccuracies and omissions. The dog does not follow the woman's hand movements in a specific sequence as described. Instead, the dog appears to be more reactive to the woman's body movements and overall dance-like actions. The dog does not stand up, lie down, or raise its front paws as mentioned. Additionally, the dog does not turn around quickly or perform any complex maneuvers like spinning or weaving through the woman's legs. The response also includes irrelevant content about the dog rolling and flipping, which are not observed in the video. Therefore, the score is reduced due to these inaccuracies and omissions."
+  }
+}

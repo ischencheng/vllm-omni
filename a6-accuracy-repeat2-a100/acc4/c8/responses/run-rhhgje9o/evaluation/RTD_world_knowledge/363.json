@@ -1,0 +1,165 @@
+{
+  "id": "363",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "363",
+    "split": "RTD_world_knowledge",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "Okay, blue, yellow, blue.",
+        "start": 6.0,
+        "end": 7.0,
+        "sentence_start": 6.0,
+        "sentence_end": 7.0,
+        "sentence_duration": 1.0,
+        "window_start": 4.0,
+        "window_end": 5.0,
+        "error": null,
+        "temporal_score": 2,
+        "temporal_reasoning": "The model mentions 'blue' and 'yellow', which are the colors of the shapes present in the current segment. However, the mention of 'blue' again after 'yellow' suggests a minor repetition, which slightly reduces the temporal alignment score.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Now it's purple.",
+        "start": 7.0,
+        "end": 11.0,
+        "sentence_start": 7.0,
+        "sentence_end": 11.0,
+        "sentence_duration": 4.0,
+        "window_start": 5.0,
+        "window_end": 9.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment by mentioning the color of the shape that appears (purple), which aligns with the user's instruction.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "And now there's orange.",
+        "start": 14.0,
+        "end": 15.0,
+        "sentence_start": 14.0,
+        "sentence_end": 15.0,
+        "sentence_duration": 1.0,
+        "window_start": 12.0,
+        "window_end": 13.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response 'And now there's orange' does not align with the current video segment. There is no orange shape present in the current frame.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Then green appears.",
+        "start": 15.0,
+        "end": 20.0,
+        "sentence_start": 15.0,
+        "sentence_end": 20.0,
+        "sentence_duration": 5.0,
+        "window_start": 13.0,
+        "window_end": 18.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence \"Then green appears.\" does not align with the current video segment, which shows no new shapes appearing.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Followed by yellow.",
+        "start": 25.0,
+        "end": 25.0,
+        "sentence_start": 25.0,
+        "sentence_end": 25.0,
+        "sentence_duration": 0.0,
+        "window_start": 23.0,
+        "window_end": 23.5,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The model's response 'Followed by yellow' is not aligned with the current segment, which shows a mix of colors including yellow but does not specify the sequence of colors. This response seems to be a filler or a polite phrase rather than a substantive response.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ".",
+        "start": 25.0,
+        "end": 25.0,
+        "sentence_start": 25.0,
+        "sentence_end": 25.0,
+        "sentence_duration": 0.0,
+        "window_start": 23.0,
+        "window_end": 23.5,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The model correctly identifies the colors of the shapes in the current segment (purple, yellow, green, blue) and follows the user's instruction.",
+        "is_relevant": 1
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 2.6667,
+      "total_sentences": 6,
+      "evaluated_sentences": 6,
+      "error_count": 0,
+      "relevant_sentences_count": 3,
+      "irrelevant_sentences_count": 3,
+      "score_distribution": {
+        "3_points": 2,
+        "2_points": 1,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 6.0,
+        "total_relevant_duration": 5.0,
+        "total_irrelevant_duration": 6.0,
+        "irrelevant_duration_ratio": 0.5455
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "And now there's orange.",
+          "start": 14.0,
+          "end": 15.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". Then green appears.",
+          "start": 15.0,
+          "end": 20.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "Followed by yellow.",
+          "start": 25.0,
+          "end": 25.0,
+          "temporal_score": 1
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response includes some factual errors. The sequence of colors mentioned does not match the actual sequence of shapes appearing in the video. The video shows the following sequence of shapes: blue, yellow, blue, purple, orange, green, and yellow. However, the model mentions 'blue, yellow, blue. . Now it's purple. And now there's orange. . Then green appears. Followed by yellow.' This indicates a mismatch between the expected and actual sequence."
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "id": "513",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "513",
+    "split": "RTD_interaction_relation",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "He holds her hand and they are standing in front of the words, marry me.",
+        "start": 7.0,
+        "end": 11.0,
+        "sentence_start": 7.0,
+        "sentence_end": 11.0,
+        "sentence_duration": 4.0,
+        "window_start": 5.0,
+        "window_end": 9.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment where the man is holding the woman's hand and they are standing in front of the 'MARRY ME' sign.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Now he is kneeling down to give her a ring.",
+        "start": 11.0,
+        "end": 14.0,
+        "sentence_start": 11.0,
+        "sentence_end": 14.0,
+        "sentence_duration": 3.0,
+        "window_start": 9.0,
+        "window_end": 12.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The model response sentence accurately describes the current segment where the man kneels down to give the woman a ring.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "She accepts it happily.",
+        "start": 18.0,
+        "end": 18.0,
+        "sentence_start": 18.0,
+        "sentence_end": 18.0,
+        "sentence_duration": 0.0,
+        "window_start": 16.0,
+        "window_end": 16.5,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model's response 'She accepts it happily' does not align with the current video segment, which shows a hand holding an engagement ring box. There is no indication of acceptance or any interaction between the man and the woman in the frame.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Oh, she's so excited.",
+        "start": 18.0,
+        "end": 21.0,
+        "sentence_start": 18.0,
+        "sentence_end": 21.0,
+        "sentence_duration": 3.0,
+        "window_start": 16.0,
+        "window_end": 19.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe any action taken by the man towards the woman.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Look at her face, her hands are covering her mouth as if she can't believe what just happened.",
+        "start": 21.0,
+        "end": 25.0,
+        "sentence_start": 21.0,
+        "sentence_end": 25.0,
+        "sentence_duration": 4.0,
+        "window_start": 19.0,
+        "window_end": 23.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment where the woman covers her mouth in disbelief after the man proposes.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "And then they embrace each other tightly.",
+        "start": 25.0,
+        "end": 27.775,
+        "sentence_start": 25.0,
+        "sentence_end": 27.775,
+        "sentence_duration": 2.7749999999999986,
+        "window_start": 23.0,
+        "window_end": 25.775,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment where the man and woman are embracing each other tightly.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "It looks like such a romantic moment.",
+        "start": 28.775,
+        "end": 28.775,
+        "sentence_start": 28.775,
+        "sentence_end": 28.775,
+        "sentence_duration": 0.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": ".",
+        "start": 28.775,
+        "end": 28.775,
+        "sentence_start": 28.775,
+        "sentence_end": 28.775,
+        "sentence_duration": 0.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 8,
+      "evaluated_sentences": 6,
+      "error_count": 2,
+      "relevant_sentences_count": 4,
+      "irrelevant_sentences_count": 2,
+      "score_distribution": {
+        "3_points": 4,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 7.0,
+        "total_relevant_duration": 13.775,
+        "total_irrelevant_duration": 3.0,
+        "irrelevant_duration_ratio": 0.1788
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "She accepts it happily.",
+          "start": 18.0,
+          "end": 18.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". Oh, she's so excited.",
+          "start": 18.0,
+          "end": 21.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response includes several inaccuracies and omissions. The man does not hold the woman's hand throughout the entire sequence; instead, he holds her hand during the initial handshake and then kneels down to propose. The woman does not cover her mouth with her hands; rather, she covers her face with both hands. Additionally, the model response mentions 'MARRY ME' letters, which are not present in the video. The response also omits the details about the ring being placed in a red box and the couple sharing a kiss after the proposal."
+  }
+}

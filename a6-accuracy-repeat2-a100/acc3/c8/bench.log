@@ -1,0 +1,119 @@
+/opt/trees/br/vllm_omni/__init__.py:22: RuntimeWarning: Failed to import version from _version.py: No module named 'vllm_omni._version'
+This typically happens in development mode before building.
+Using fallback version 'dev'.
+  from .version import __version__, __version_tuple__  # isort:skip # noqa: F401
+W1119 04:13:52.774000 52356 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1119 04:13:52.774000 52356 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1119 04:13:52.775000 52356 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+Namespace(subparser='bench', bench_type='serve', dispatch_function=<function OmniBenchmarkServingSubcommand.cmd at 0x2b61e7977380>, omni=True, trust_remote_code=True, seed=0, num_prompts=66, dataset_name='omni-duplex-eval', no_stream=False, dataset_path='Hothan/Omni-DuplexEval', no_oversample=False, skip_chat_template=False, enable_multimodal_chat=False, disable_shuffle=True, custom_output_len=256, custom_ensure_client_side_data=False, spec_bench_output_len=256, spec_bench_category=None, sharegpt_output_len=None, timed_trace_chunk_hash_size=16, timed_trace_sec_multiplier=1, timed_trace_label_timestamp='timestamp', timed_trace_label_input_length='input_length', timed_trace_label_output_length='output_length', timed_trace_label_hash_ids='hash_ids', blazedit_min_distance=0.0, blazedit_max_distance=1.0, asr_max_audio_len_sec=inf, asr_min_audio_len_sec=0.0, random_input_len=1024, random_output_len=128, random_range_ratio='0.0', random_prefix_len=0, random_batch_size=1, no_reranker=False, random_mm_base_items_per_request=1, random_mm_num_mm_items_range_ratio=0.0, random_mm_limit_mm_per_prompt={'image': 255, 'video': 1}, random_mm_bucket_config={(256, 256, 1): 0.5, (720, 1280, 1): 0.5, (720, 1280, 16): 0.0}, hf_subset=None, hf_split=None, hf_name=None, hf_output_len=None, bfcl_categories=None, prefix_repetition_prefix_len=256, prefix_repetition_suffix_len=256, prefix_repetition_num_prefixes=10, prefix_repetition_output_len=128, speed_bench_dataset_subset='qualitative', speed_bench_output_len=4096, speed_bench_category=None, label=None, backend='openai-realtime-duplex', base_url='http://127.0.0.1:8091', host='127.0.0.1', port=8000, endpoint='/v1/realtime', header=None, max_concurrency=8, model='openbmb/MiniCPM-o-4_5', input_len=None, output_len=None, tokenizer=None, tokenizer_mode='auto', use_beam_search=False, logprobs=None, request_rate=inf, burstiness=1.0, probe_request_rate=0.0, disable_tqdm=False, num_warmups=0, profile=False, save_result=True, save_detailed=True, append_result=False, metadata=None, result_dir='/work/out/acc3/c8', result_filename=None, ignore_eos=False, self_timed=None, percentile_metrics=None, metric_percentiles='99', goodput=None, request_id_prefix='bench-cf393735-', top_p=None, top_k=None, min_p=None, temperature=None, frequency_penalty=None, presence_penalty=None, repetition_penalty=None, served_model_name=None, lora_modules=None, lora_assignment='random', ramp_up_strategy=None, ramp_up_start_rps=None, ramp_up_end_rps=None, ready_check_timeout_sec=0, chat_template_kwargs=None, extra_body={}, skip_tokenizer_init=False, insecure=False, plot_timeline=False, timeline_itl_thresholds='25,50', plot_dataset_stats=False, daily_omni_qa_json=None, daily_omni_video_dir=None, daily_omni_inline_local_video=False, daily_omni_input_mode='all', daily_omni_pack_mode='qwen', daily_omni_save_eval_items=False, videomme_parquet=None, videomme_video_dir=None, videomme_subtitle_dir=None, videomme_pack_mode='minicpm-frames', videomme_max_frames=None, videomme_duration='all', videomme_use_subtitle=False, videomme_inline_local_video=False, videomme_save_eval_items=False, omniinteract_subsets=['1q1a', '1q1a_math', '1qna'], omniinteract_scenario_tags=None, omniinteract_scenario_focus=False, omniinteract_video_list=None, omniinteract_timeout_s=900.0, omniinteract_media_timeout_s=600.0, omniinteract_max_video_duration_s=3600.0, omniinteract_ref_audio=None, omniinteract_turn_detection='none', omniinteract_instructions=None, omniinteract_require_response=False, omniinteract_output_dir=PosixPath('omniinteract-output'), omniinteract_evaluate=False, omniinteract_judge_base_url='http://127.0.0.1:8000', omniinteract_judge_model=None, omniinteract_judge_api_key='EMPTY', omniinteract_judge_timeout_s=60.0, omniinteract_judge_max_tokens=512, omniinteract_eval_workers=8, omniinteract_eval_output_dir=None, omniinteract_eval_skip_existing=False, duplex_eval_split='all', duplex_eval_family='all', duplex_eval_ids=['0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '133', '134', '135', '136', '137', '138', '139', '140', '141', '142', '143', '144', '145', '261', '262', '263', '264', '265', '266', '267', '268', '269', '270', '360', '361', '362', '363', '364', '410', '411', '412', '413', '414', '460', '461', '462', '463', '464', '510', '511', '512', '513', '514', '560', '561', '562', '563', '564', '610', '611', '612', '613', '614'], duplex_eval_media_root=None, duplex_eval_ref_audio=None, duplex_eval_turn_detection='none', duplex_eval_instructions=None, duplex_eval_fps=1.0, duplex_eval_mix='soundtrack', duplex_eval_response_root=PosixPath('/work/out/acc3/c8/responses'), duplex_eval_evaluate=True, duplex_eval_judge_base_url='http://127.0.0.1:8092/v1', duplex_eval_judge_model='Qwen/Qwen2.5-VL-7B-Instruct', duplex_eval_judge_api_key='EMPTY', duplex_eval_judge_timeout_s=600.0, duplex_eval_judge_video_mode='video_url', duplex_eval_judge_fps=2, duplex_eval_window_size=10.0, duplex_eval_eval_workers=4, duplex_metric_aggregation='response', duplex_sample_pool_size=None, seed_tts_reference_as_input=False, seed_tts_locale='en', seed_tts_turns_per_session=1, seed_tts_root=None, seed_tts_file_ref_audio=False, seed_tts_inline_ref_audio=False, seed_tts_system_prompt=None, seed_tts_wer_eval=False, seed_tts_wer_save_items=False, print_stage=False, omni_request_timeout_s=None, omni_fail_fast_on_timeout=False, bot_task='think', log_config_file=None, logging_config=LoggingConfig(log_level='INFO', formatter='text', configure_logging=True, pylogging_config_file=None))
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 1508.72it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0;36m(MainProcess pid=52356)[0;0m [32mINFO[0m [90m11-19 04:14:18[0m [90m[omni_duplex_eval_serving.py:97][0m Omni-DuplexEval response directory: /work/out/acc3/c8/responses/run-1mnzv_db
+WARNING: vllm bench serve no longer sets temperature==0 (greedy) in requests by default. The default will be determined on the server side and can be model/API specific. For the old behavior, include --temperature=0.
+Per-request timeout: 900s
+Starting initial single prompt test run...
+Skipping endpoint ready check.
+Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 8
+  0%|          | 0/66 [00:00<?, ?it/s]  2%|▏         | 1/66 [00:35<38:17, 35.34s/it]  3%|▎         | 2/66 [00:35<15:39, 14.68s/it]  5%|▍         | 3/66 [00:37<09:06,  8.68s/it]  6%|▌         | 4/66 [00:40<06:53,  6.67s/it]  8%|▊         | 5/66 [00:41<04:32,  4.47s/it]  9%|▉         | 6/66 [00:45<04:22,  4.38s/it] 11%|█         | 7/66 [00:46<03:05,  3.14s/it] 12%|█▏        | 8/66 [00:58<05:47,  6.00s/it] 14%|█▎        | 9/66 [01:10<07:33,  7.96s/it] 15%|█▌        | 10/66 [01:13<06:06,  6.54s/it] 17%|█▋        | 11/66 [01:25<07:23,  8.07s/it] 18%|█▊        | 12/66 [01:29<06:05,  6.77s/it] 20%|█▉        | 13/66 [01:30<04:26,  5.04s/it] 21%|██        | 14/66 [01:31<03:24,  3.94s/it] 23%|██▎       | 15/66 [01:43<05:18,  6.25s/it] 24%|██▍       | 16/66 [01:51<05:37,  6.74s/it] 26%|██▌       | 17/66 [01:57<05:20,  6.54s/it] 27%|██▋       | 18/66 [02:04<05:23,  6.73s/it] 29%|██▉       | 19/66 [02:22<07:57, 10.17s/it] 30%|███       | 20/66 [02:22<05:29,  7.16s/it] 32%|███▏      | 21/66 [02:22<03:46,  5.04s/it] 33%|███▎      | 22/66 [02:25<03:09,  4.31s/it] 35%|███▍      | 23/66 [02:29<03:00,  4.20s/it] 36%|███▋      | 24/66 [02:38<03:56,  5.63s/it] 38%|███▊      | 25/66 [02:39<02:56,  4.30s/it] 39%|███▉      | 26/66 [02:40<02:15,  3.38s/it] 41%|████      | 27/66 [02:57<04:53,  7.53s/it] 42%|████▏     | 28/66 [02:58<03:26,  5.43s/it] 44%|████▍     | 29/66 [03:03<03:17,  5.34s/it] 45%|████▌     | 30/66 [03:09<03:15,  5.43s/it] 47%|████▋     | 31/66 [03:11<02:34,  4.42s/it] 48%|████▊     | 32/66 [03:23<03:44,  6.61s/it] 50%|█████     | 33/66 [03:28<03:24,  6.19s/it] 52%|█████▏    | 34/66 [03:29<02:26,  4.58s/it] 53%|█████▎    | 35/66 [03:40<03:23,  6.58s/it] 56%|█████▌    | 37/66 [03:54<03:17,  6.80s/it] 58%|█████▊    | 38/66 [04:00<03:03,  6.54s/it] 59%|█████▉    | 39/66 [04:03<02:36,  5.81s/it] 61%|██████    | 40/66 [04:06<02:08,  4.93s/it] 62%|██████▏   | 41/66 [04:08<01:39,  4.00s/it] 64%|██████▎   | 42/66 [04:13<01:43,  4.32s/it] 65%|██████▌   | 43/66 [04:17<01:37,  4.23s/it] 67%|██████▋   | 44/66 [04:23<01:44,  4.75s/it] 68%|██████▊   | 45/66 [04:31<01:58,  5.66s/it] 70%|██████▉   | 46/66 [04:44<02:37,  7.86s/it] 71%|███████   | 47/66 [04:51<02:24,  7.63s/it] 73%|███████▎  | 48/66 [04:58<02:17,  7.65s/it] 74%|███████▍  | 49/66 [05:00<01:38,  5.81s/it] 76%|███████▌  | 50/66 [05:03<01:18,  4.92s/it] 77%|███████▋  | 51/66 [05:06<01:07,  4.49s/it] 79%|███████▉  | 52/66 [05:17<01:27,  6.23s/it] 80%|████████  | 53/66 [05:22<01:16,  5.87s/it] 82%|████████▏ | 54/66 [05:23<00:54,  4.58s/it] 83%|████████▎ | 55/66 [05:25<00:41,  3.74s/it] 85%|████████▍ | 56/66 [05:35<00:56,  5.69s/it] 86%|████████▋ | 57/66 [05:37<00:39,  4.41s/it] 88%|████████▊ | 58/66 [05:40<00:33,  4.16s/it] 89%|████████▉ | 59/66 [05:53<00:46,  6.69s/it] 91%|█████████ | 60/66 [05:56<00:33,  5.59s/it] 92%|█████████▏| 61/66 [06:01<00:27,  5.47s/it] 94%|█████████▍| 62/66 [06:06<00:20,  5.21s/it] 95%|█████████▌| 63/66 [06:10<00:14,  4.91s/it] 97%|█████████▋| 64/66 [06:11<00:07,  3.75s/it] 98%|█████████▊| 65/66 [06:14<00:03,  3.52s/it]100%|██████████| 66/66 [06:28<00:00,  6.69s/it]100%|██████████| 66/66 [06:28<00:00,  5.88s/it]
+tip: install termplotlib and gnuplot to plot the metrics
+============ Serving Benchmark Result ============
+Successful requests:                     66        
+Failed requests:                         0         
+Maximum request concurrency:             8         
+Benchmark duration (s):                  388.37    
+Request throughput (req/s):              0.17      
+Peak concurrent requests:                8.00      
+================== Text Result ===================
+Total input tokens:                      0         
+Total generated tokens:                  5120      
+Output token throughput (tok/s):         13.18     
+Peak output token throughput (tok/s):    nan       
+Peak concurrent requests:                8.00      
+Total Token throughput (tok/s):          13.18     
+---------------Time to First Token----------------
+Mean TTFT (ms):                          429.64    
+Median TTFT (ms):                        400.69    
+P99 TTFT (ms):                           787.31    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          26.73     
+Median TPOT (ms):                        25.07     
+P99 TPOT (ms):                           44.17     
+================== Audio Result ==================
+Total audio duration generated(s):       936.60    
+Total audio frames generated:            22478400  
+Audio throughput(audio duration/s):      2.41      
+Streaming continuity OK rate:            100.00%   
+==================================================
+========== Duplex Per-Response Latency ===========
+Mean server TTFT (ms):                   429.64    
+Median server TTFT (ms):                 400.69    
+P99 server TTFT (ms):                    791.15    
+Mean server TTFP (ms):                   429.64    
+Median server TTFP (ms):                 400.69    
+P99 server TTFP (ms):                    791.15    
+Mean client TTFT (ms):                   3.45      
+Median client TTFT (ms):                 3.85      
+P99 client TTFT (ms):                    7.41      
+Mean client append TTFP (ms):            439.55    
+Median client append TTFP (ms):          408.92    
+P99 client append TTFP (ms):             802.68    
+Mean client append RTF:                  0.835951  
+Median client append RTF:                0.834544  
+P99 client append RTF:                   1.523069  
+==================================================
+
+Omni-DuplexEval accuracy:
+{
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "samples": 66,
+  "rtd": {
+    "mean_content_score": 2.0266666666666664,
+    "mean_avg_temporal_score": 1.7833333333333334,
+    "by_task": {
+      "RTD_OCR": {
+        "mean_content_score": 2.3600000000000003,
+        "mean_avg_temporal_score": 1.73334
+      },
+      "RTD_Omni": {
+        "mean_content_score": 1.6,
+        "mean_avg_temporal_score": 1.0
+      },
+      "RTD_counting": {
+        "mean_content_score": 1.7,
+        "mean_avg_temporal_score": 1.2
+      },
+      "RTD_fine_grained_movement": {
+        "mean_content_score": 2.1,
+        "mean_avg_temporal_score": 2.1
+      },
+      "RTD_interaction_relation": {
+        "mean_content_score": 2.1,
+        "mean_avg_temporal_score": 2.6
+      },
+      "RTD_world_knowledge": {
+        "mean_content_score": 2.3,
+        "mean_avg_temporal_score": 2.0666599999999997
+      }
+    }
+  },
+  "pr": {
+    "samples": 36,
+    "mean_all_success": 0.25,
+    "by_task": {
+      "correction": 0.38461538461538464,
+      "proactive_reminder": 0.15384615384615385,
+      "post_event_reminder": 0.2
+    }
+  },
+  "status": "completed",
+  "total": 66,
+  "evaluated": 66,
+  "skipped": 0,
+  "failed": 0,
+  "errors": [],
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "score_root": "/work/out/acc3/c8/responses/run-1mnzv_db/evaluation"
+}

@@ -1,0 +1,152 @@
+Thu Nov 19 03:50:37 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.57.04              KMD Version: 610.57.04     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-80GB          On  |   00000000:9D:00.0 Off |                    0 |
+| N/A   32C    P0             65W /  500W |       4MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA A100-SXM4-80GB          On  |   00000000:BD:00.0 Off |                    0 |
+| N/A   31C    P0             62W /  500W |       5MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+[accmain3] ready=True after 402s
+[accmain3] judge ready after 0s more
+[accmain3] c8: {"rc": 0, "t0": 1795060640.2013988, "wall_s": 690, "sessions": 66, "stats_files": 66, "prof": []}
+  > tip: install termplotlib and gnuplot to plot the metrics
+  > Successful requests:                     66        
+  > Mean server TTFP (ms):                   559.45    
+  > Median server TTFP (ms):                 562.51    
+  > P99 server TTFP (ms):                    910.98    
+  > Mean client append TTFP (ms):            569.71    
+  > Median client append TTFP (ms):          570.22    
+  > P99 client append TTFP (ms):             920.59    
+  >     "mean_all_success": 0.3888888888888889,
+  >   "errors": [],
+[acc3] ready=True after 288s
+[acc3] judge ready after 0s more
+[acc3] c8: {"rc": 0, "t0": 1795061629.1469903, "wall_s": 667, "sessions": 66, "stats_files": 66, "prof": []}
+  > tip: install termplotlib and gnuplot to plot the metrics
+  > Successful requests:                     66        
+  > Mean server TTFP (ms):                   429.64    
+  > Median server TTFP (ms):                 400.69    
+  > P99 server TTFP (ms):                    791.15    
+  > Mean client append TTFP (ms):            439.55    
+  > Median client append TTFP (ms):          408.92    
+  > P99 client append TTFP (ms):             802.68    
+  >     "mean_all_success": 0.25,
+  >   "errors": [],
+[accmain4] ready=True after 276s
+[accmain4] judge ready after 0s more
+[accmain4] c8: {"rc": 0, "t0": 1795062582.631538, "wall_s": 681, "sessions": 66, "stats_files": 66, "prof": []}
+  > tip: install termplotlib and gnuplot to plot the metrics
+  > Successful requests:                     66        
+  > Mean server TTFP (ms):                   565.92    
+  > Median server TTFP (ms):                 553.91    
+  > P99 server TTFP (ms):                    956.00    
+  > Mean client append TTFP (ms):            570.04    
+  > Median client append TTFP (ms):          564.11    
+  > P99 client append TTFP (ms):             944.02    
+  >     "mean_all_success": 0.19444444444444445,
+  >   "errors": [],
+[acc4] ready=True after 285s
+[acc4] judge ready after 0s more
+[acc4] c8: {"rc": 0, "t0": 1795063559.3429344, "wall_s": 668, "sessions": 66, "stats_files": 66, "prof": []}
+  > tip: install termplotlib and gnuplot to plot the metrics
+  > Successful requests:                     66        
+  > Mean server TTFP (ms):                   440.88    
+  > Median server TTFP (ms):                 413.21    
+  > P99 server TTFP (ms):                    875.76    
+  > Mean client append TTFP (ms):            450.89    
+  > Median client append TTFP (ms):          422.53    
+  > P99 client append TTFP (ms):             885.51    
+  >     "mean_all_success": 0.25,
+  >   "errors": [],
+{
+ "phases": [
+  {
+   "phase": "accmain3",
+   "tree": "main",
+   "levels": {
+    "c8": {
+     "rc": 0,
+     "t0": 1795060640.2013988,
+     "wall_s": 690,
+     "sessions": 66,
+     "stats_files": 66,
+     "prof": []
+    }
+   },
+   "t_launch": 1795060237.9308352,
+   "ready": true,
+   "startup_s": 402,
+   "t_ready": 1795060640.1624537
+  },
+  {
+   "phase": "acc3",
+   "tree": "br",
+   "levels": {
+    "c8": {
+     "rc": 0,
+     "t0": 1795061629.1469903,
+     "wall_s": 667,
+     "sessions": 66,
+     "stats_files": 66,
+     "prof": []
+    }
+   },
+   "t_launch": 1795061340.942274,
+   "ready": true,
+   "startup_s": 288,
+   "t_ready": 1795061629.1116462
+  },
+  {
+   "phase": "accmain4",
+   "tree": "main",
+   "levels": {
+    "c8": {
+     "rc": 0,
+     "t0": 1795062582.631538,
+     "wall_s": 681,
+     "sessions": 66,
+     "stats_files": 66,
+     "prof": []
+    }
+   },
+   "t_launch": 1795062306.435169,
+   "ready": true,
+   "startup_s": 276,
+   "t_ready": 1795062582.5953865
+  },
+  {
+   "phase": "acc4",
+   "tree": "br",
+   "levels": {
+    "c8": {
+     "rc": 0,
+     "t0": 1795063559.3429344,
+     "wall_s": 668,
+     "sessions": 66,
+     "stats_files": 66,
+     "prof": []
+    }
+   },
+   "t_launch": 1795063274.1321864,
+   "ready": true,
+   "startup_s": 285,
+   "t_ready": 1795063559.3039696
+  }
+ ]
+}

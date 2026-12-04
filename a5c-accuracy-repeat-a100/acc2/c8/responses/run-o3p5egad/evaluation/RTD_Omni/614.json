@@ -1,0 +1,194 @@
+{
+  "id": "614",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "614",
+    "split": "RTD_Omni",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "Yes, the voice is guiding the movement of that black round faced note.",
+        "start": 7.0,
+        "end": 11.0,
+        "sentence_start": 7.0,
+        "sentence_end": 11.0,
+        "sentence_duration": 4.0,
+        "window_start": 5.0,
+        "window_end": 9.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model's response does not align with the current video segment. The user asked about the voice affecting the movement of the black, round-faced note, but the model's response is a general statement about the voice guiding the movement, which is not specific to the current segment.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". The character has fallen off.",
+        "start": 11.0,
+        "end": 12.0,
+        "sentence_start": 11.0,
+        "sentence_end": 12.0,
+        "sentence_duration": 1.0,
+        "window_start": 9.0,
+        "window_end": 10.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model's response 'The character has fallen off.' does not align with the current video segment where the black, round-faced note is still present and appears to be moving. There is no indication of the note falling off.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Oh no, it looks like the character just fell off the platform.",
+        "start": 13.0,
+        "end": 17.0,
+        "sentence_start": 13.0,
+        "sentence_end": 17.0,
+        "sentence_duration": 4.0,
+        "window_start": 11.0,
+        "window_end": 15.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model's response does not align with the user's instruction or the current video segment. It mentions a character falling off a platform, which is not relevant to the black, round-faced note.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". I guess they lost their balance and couldn't jump to the next platform.",
+        "start": 17.0,
+        "end": 20.0,
+        "sentence_start": 17.0,
+        "sentence_end": 20.0,
+        "sentence_duration": 3.0,
+        "window_start": 15.0,
+        "window_end": 18.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The response does not align with the current segment as there is no mention of a voice altering the movement of any object.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Now the character is trying again.",
+        "start": 20.0,
+        "end": 22.0,
+        "sentence_start": 20.0,
+        "sentence_end": 22.0,
+        "sentence_duration": 2.0,
+        "window_start": 18.0,
+        "window_end": 20.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model's response 'Now the character is trying again.' does not align with the user's instruction about the voice in the background altering the movement of the black, round-faced note. The response seems unrelated to the current segment.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "It looks like the character successfully landed on the platform below after jumping from the tall one.",
+        "start": 43.0,
+        "end": 48.0,
+        "sentence_start": 43.0,
+        "sentence_end": 48.0,
+        "sentence_duration": 5.0,
+        "window_start": 41.0,
+        "window_end": 46.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model's response is not aligned with the current segment. It mentions a character landing on a platform, which is not visible in the provided frames.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". The character jumped high into the air, but missed the platform above, landing on the platform below instead.",
+        "start": 48.0,
+        "end": 56.133,
+        "sentence_start": 48.0,
+        "sentence_end": 56.133,
+        "sentence_duration": 8.133000000000003,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 0.0,
+      "total_sentences": 7,
+      "evaluated_sentences": 6,
+      "error_count": 1,
+      "relevant_sentences_count": 0,
+      "irrelevant_sentences_count": 6,
+      "score_distribution": {
+        "3_points": 0,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": null,
+        "total_relevant_duration": 0,
+        "total_irrelevant_duration": 19.0,
+        "irrelevant_duration_ratio": 1.0
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "Yes, the voice is guiding the movement of that black round faced note.",
+          "start": 7.0,
+          "end": 11.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". The character has fallen off.",
+          "start": 11.0,
+          "end": 12.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "Oh no, it looks like the character just fell off the platform.",
+          "start": 13.0,
+          "end": 17.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". I guess they lost their balance and couldn't jump to the next platform.",
+          "start": 17.0,
+          "end": 20.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "Now the character is trying again.",
+          "start": 20.0,
+          "end": 22.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "It looks like the character successfully landed on the platform below after jumping from the tall one.",
+          "start": 43.0,
+          "end": 48.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 1.0,
+    "content_reasoning": "The model response does not align with the video content. The video shows a character controlled by voice commands, but the response describes a different scenario involving a character falling off a platform and landing on another. There are no elements of a 'black, round-faced note' or a 'voice-controlled game' as described in the user instruction. Therefore, the response is factually inaccurate and irrelevant to the video content."
+  }
+}

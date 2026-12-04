@@ -1,0 +1,97 @@
+{
+  "id": "562",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "562",
+    "split": "RTD_OCR",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "Sure, right now Chary is moving to the left.",
+        "start": 7.0,
+        "end": 10.0,
+        "sentence_start": 7.0,
+        "sentence_end": 10.0,
+        "sentence_duration": 3.0,
+        "window_start": 5.0,
+        "window_end": 8.0,
+        "error": null,
+        "temporal_score": 2,
+        "temporal_reasoning": "The model correctly identifies that Chary is moving to the left, but it does not mention the name of the person passing by.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Look, a red character just passed by Chary and now Chary is moving to the right.",
+        "start": 10.0,
+        "end": 18.0,
+        "sentence_start": 10.0,
+        "sentence_end": 18.0,
+        "sentence_duration": 8.0,
+        "window_start": 8.0,
+        "window_end": 16.0,
+        "error": null,
+        "temporal_score": 2,
+        "temporal_reasoning": "The model mentions a red character passing by Chary, but the video segment shows Bill passing by instead.",
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 2.0,
+      "total_sentences": 2,
+      "evaluated_sentences": 2,
+      "error_count": 0,
+      "relevant_sentences_count": 1,
+      "irrelevant_sentences_count": 1,
+      "score_distribution": {
+        "3_points": 0,
+        "2_points": 1,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 7.0,
+        "total_relevant_duration": 3.0,
+        "total_irrelevant_duration": 8.0,
+        "irrelevant_duration_ratio": 0.7273
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": ". Look, a red character just passed by Chary and now Chary is moving to the right.",
+          "start": 10.0,
+          "end": 18.0,
+          "temporal_score": 2
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.0,
+    "content_reasoning": "The model response incorrectly states that 'Chary' is moving to the right after a red character passes by, whereas the video shows 'Chary' moving to the left. Additionally, the response does not mention any other characters passing by 'Chary' or the helicopter sound, which were present in the reference annotations. The response also fails to describe the movement of 'Chary' as it transitions from the locker room to the balcony, which was part of the reference annotations."
+  }
+}

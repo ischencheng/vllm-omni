@@ -1,0 +1,137 @@
+{
+  "id": "563",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "563",
+    "split": "RTD_OCR",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "The text is one page profits.",
+        "start": 5.0,
+        "end": 6.0,
+        "sentence_start": 5.0,
+        "sentence_end": 6.0,
+        "sentence_duration": 1.0,
+        "window_start": 3.0,
+        "window_end": 4.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence 'The text is one page profits' accurately describes the text displayed on the screen in the current video segment.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Now we can see built-in traffic source.",
+        "start": 6.0,
+        "end": 14.0,
+        "sentence_start": 6.0,
+        "sentence_end": 14.0,
+        "sentence_duration": 8.0,
+        "window_start": 4.0,
+        "window_end": 12.0,
+        "error": null,
+        "temporal_score": 2,
+        "temporal_reasoning": "The sentence \"Now we can see built-in traffic source.\" is relevant but slightly delayed as the video segment ends with the word \"built-in\" appearing on screen.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "Oh, the man in red appeared.",
+        "start": 40.026,
+        "end": 40.026,
+        "sentence_start": 40.026,
+        "sentence_end": 40.026,
+        "sentence_duration": 0.0,
+        "window_start": 38.026,
+        "window_end": 38.526,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The model's response 'Oh, the man in red appeared.' accurately describes the current video segment where a man in a red shirt is present. The sentence is relevant to the task of describing the text in the video.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". He's smiling and gesturing with his hands.",
+        "start": 40.026,
+        "end": 42.026,
+        "sentence_start": 40.026,
+        "sentence_end": 42.026,
+        "sentence_duration": 2.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": "It seems he's explaining something enthusiastically.",
+        "start": 42.026,
+        "end": 44.026,
+        "sentence_start": 42.026,
+        "sentence_end": 44.026,
+        "sentence_duration": 2.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": ".",
+        "start": 44.026,
+        "end": 44.026,
+        "sentence_start": 44.026,
+        "sentence_end": 44.026,
+        "sentence_duration": 0.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 2.6667,
+      "total_sentences": 6,
+      "evaluated_sentences": 3,
+      "error_count": 3,
+      "relevant_sentences_count": 3,
+      "irrelevant_sentences_count": 0,
+      "score_distribution": {
+        "3_points": 2,
+        "2_points": 1,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 5.0,
+        "total_relevant_duration": 9.0,
+        "total_irrelevant_duration": 0,
+        "irrelevant_duration_ratio": 0.0
+      },
+      "excluded_irrelevant_sentences": []
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response includes some factual inaccuracies and omissions. It mentions a man in a red shirt appearing, which is correct, but it incorrectly states that he is smiling and gesturing with his hands, while the reference annotations do not mention any such details. Additionally, the model response omits the steps 'Plug in your affiliate ID' and 'Activate the built-in traffic,' which are present in the reference annotations. The response also incorrectly states that there is no step 3, whereas the reference annotations indicate that there is indeed a step 3."
+  }
+}

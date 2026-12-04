@@ -1,0 +1,183 @@
+{
+  "id": "612",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "612",
+    "split": "RTD_Omni",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "The cat is walking towards the camera.",
+        "start": 15.0,
+        "end": 16.0,
+        "sentence_start": 15.0,
+        "sentence_end": 16.0,
+        "sentence_duration": 1.0,
+        "window_start": 13.0,
+        "window_end": 14.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The sentence 'The cat is walking towards the camera.' is not temporally aligned with the current video segment. The cat is already facing the camera and appears to be looking up at something, which suggests it has already walked towards the camera.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". It looks like a Bengal cat with a beautiful spotted coat.",
+        "start": 16.0,
+        "end": 29.0,
+        "sentence_start": 16.0,
+        "sentence_end": 29.0,
+        "sentence_duration": 13.0,
+        "window_start": 14.0,
+        "window_end": 27.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The sentence \"It looks like a Bengal cat with a beautiful spotted coat.\" is not relevant to the current video segment. The user's instruction was to provide real-time instructions from the woman and the actions of the cat, but the model's response is about the cat's appearance.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Now, it's standing on its hind legs and looking up at you.",
+        "start": 30.0,
+        "end": 31.72,
+        "sentence_start": 30.0,
+        "sentence_end": 31.72,
+        "sentence_duration": 1.7199999999999989,
+        "window_start": 28.0,
+        "window_end": 29.72,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The sentence describes the cat standing on its hind legs and looking up, which aligns with the cat's position in the third frame.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Oh, look!",
+        "start": 31.72,
+        "end": 32.72,
+        "sentence_start": 31.72,
+        "sentence_end": 32.72,
+        "sentence_duration": 1.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": "It's spinning around so playfully.",
+        "start": 32.72,
+        "end": 33.72,
+        "sentence_start": 32.72,
+        "sentence_end": 33.72,
+        "sentence_duration": 1.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": "And now, it's sitting down attentively waiting for your command.",
+        "start": 34.72,
+        "end": 35.72,
+        "sentence_start": 34.72,
+        "sentence_end": 35.72,
+        "sentence_duration": 1.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Wow, what a smart cat.",
+        "start": 35.72,
+        "end": 37.72,
+        "sentence_start": 35.72,
+        "sentence_end": 37.72,
+        "sentence_duration": 2.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": "This cat seems very well-trained.",
+        "start": 38.72,
+        "end": 39.72,
+        "sentence_start": 38.72,
+        "sentence_end": 39.72,
+        "sentence_duration": 1.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": ".",
+        "start": 39.72,
+        "end": 39.72,
+        "sentence_start": 39.72,
+        "sentence_end": 39.72,
+        "sentence_duration": 0.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 1.0,
+      "total_sentences": 9,
+      "evaluated_sentences": 3,
+      "error_count": 6,
+      "relevant_sentences_count": 1,
+      "irrelevant_sentences_count": 2,
+      "score_distribution": {
+        "3_points": 0,
+        "2_points": 0,
+        "1_point": 1,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 30.0,
+        "total_relevant_duration": 1.72,
+        "total_irrelevant_duration": 14.0,
+        "irrelevant_duration_ratio": 0.8906
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "The cat is walking towards the camera.",
+          "start": 15.0,
+          "end": 16.0,
+          "temporal_score": 1
+        },
+        {
+          "sentence": ". It looks like a Bengal cat with a beautiful spotted coat.",
+          "start": 16.0,
+          "end": 29.0,
+          "temporal_score": 1
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response includes several inaccuracies and hallucinations. It mentions the cat standing on its hind legs and looking up, spinning around, and sitting down attentively, which are not observed in the video. The cat does not perform these actions as described. Additionally, the model response suggests the presence of a woman giving commands, which is not evident in the video. The cat is seen interacting with a person's hand, but the commands and the woman's presence are not confirmed by the video."
+  }
+}

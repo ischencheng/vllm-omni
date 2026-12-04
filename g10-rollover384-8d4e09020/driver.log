@@ -1,0 +1,73 @@
+Fri Dec  4 09:32:39 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 620.70.06              KMD Version: 620.70.06     CUDA UMD Version: 13.5     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H100 80GB HBM3          On  |   00000000:0C:00.0 Off |                    0 |
+| N/A   33C    P0             69W /  700W |       4MiB /  81559MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+[rollbr] ready=True after 366s
+[rollbr] c1: {"rc": 0, "t0": 1796377125.7417495, "wall_s": 328, "sessions": 8, "stats_files": 0, "prof": []}
+  > P99 server TTFP (ms):                    845.95    
+  > Mean client append TTFP (ms):            353.18    
+  > Median client append TTFP (ms):          297.73    
+  > P99 client append TTFP (ms):             852.64    
+  > Mean busy RTF:                           0.675035  
+  > Median busy RTF:                         0.431221  
+  > P99 busy RTF:                            2.268493  
+  > Mean stall ratio:                        0.022892  
+  > Median stall ratio:                      0.018923  
+  > P99 stall ratio:                         0.040438  
+[rollbr] c4: {"rc": 0, "t0": 1796377453.3138878, "wall_s": 126, "sessions": 8, "stats_files": 0, "prof": []}
+  > P99 server TTFP (ms):                    860.74    
+  > Mean client append TTFP (ms):            408.39    
+  > Median client append TTFP (ms):          352.57    
+  > P99 client append TTFP (ms):             870.45    
+  > Mean busy RTF:                           0.670555  
+  > Median busy RTF:                         0.488103  
+  > P99 busy RTF:                            1.780334  
+  > Mean stall ratio:                        0.066841  
+  > Median stall ratio:                      0.028165  
+  > P99 stall ratio:                         0.366344  
+{
+ "phases": [
+  {
+   "phase": "rollbr",
+   "tree": "rollbr",
+   "levels": {
+    "c1": {
+     "rc": 0,
+     "t0": 1796377125.7417495,
+     "wall_s": 328,
+     "sessions": 8,
+     "stats_files": 0,
+     "prof": []
+    },
+    "c4": {
+     "rc": 0,
+     "t0": 1796377453.3138878,
+     "wall_s": 126,
+     "sessions": 8,
+     "stats_files": 0,
+     "prof": []
+    }
+   },
+   "t_launch": 1796376759.4729753,
+   "ready": true,
+   "startup_s": 366,
+   "t_ready": 1796377125.7074451
+  }
+ ]
+}

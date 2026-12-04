@@ -1,0 +1,154 @@
+{
+  "id": "563",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "563",
+    "split": "RTD_OCR",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "The text is one page profits.",
+        "start": 5.0,
+        "end": 6.0,
+        "sentence_start": 5.0,
+        "sentence_end": 6.0,
+        "sentence_duration": 1.0,
+        "window_start": 3.0,
+        "window_end": 4.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence 'The text is one page profits' accurately describes the text displayed in the current video segment, which shows the words '1 PAGE PROFITS'. The response is timely and relevant.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Now we can see built-in traffic source, which means that the program includes a built-in traffic source.",
+        "start": 6.0,
+        "end": 17.0,
+        "sentence_start": 6.0,
+        "sentence_end": 17.0,
+        "sentence_duration": 11.0,
+        "window_start": 4.0,
+        "window_end": 15.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence \"Now we can see built-in traffic source, which means that the program includes a built-in traffic source.\" accurately describes the current segment where the text 'BUILT IN TRAFFIC SOURCE' appears on screen.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "We can see money page written on screen.",
+        "start": 25.0,
+        "end": 27.0,
+        "sentence_start": 25.0,
+        "sentence_end": 27.0,
+        "sentence_duration": 2.0,
+        "window_start": 23.0,
+        "window_end": 25.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence 'We can see money page written on screen' accurately describes the text displayed in the current video segment, which shows the words 'MONEY PAGE'.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Step 1 plug in your affiliate ID.",
+        "start": 27.0,
+        "end": 30.0,
+        "sentence_start": 27.0,
+        "sentence_end": 30.0,
+        "sentence_duration": 3.0,
+        "window_start": 25.0,
+        "window_end": 28.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The model response sentence \"Step 1 plug in your affiliate ID\" accurately describes the current video segment, which shows the text \"PLUG IN YOUR AFFILIATE ID\" and the step number \"STEP 1\". The sentence is relevant and provides substantive information related to the video content.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "Activate the built-in traffic.",
+        "start": 34.0,
+        "end": 36.0,
+        "sentence_start": 34.0,
+        "sentence_end": 36.0,
+        "sentence_duration": 2.0,
+        "window_start": 32.0,
+        "window_end": 34.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence \"Activate the built-in traffic\" accurately describes the text shown in the video segment, which is Step 2 of activating the built-in traffic. The temporal alignment is excellent as the sentence directly corresponds to the current video content.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". This man seems to be explaining something, making it clear that there is no step 3 required.",
+        "start": 36.0,
+        "end": 42.026,
+        "sentence_start": 36.0,
+        "sentence_end": 42.026,
+        "sentence_duration": 6.026000000000003,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": "It's really that easy.",
+        "start": 42.026,
+        "end": 43.026,
+        "sentence_start": 42.026,
+        "sentence_end": 43.026,
+        "sentence_duration": 1.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 7,
+      "evaluated_sentences": 5,
+      "error_count": 2,
+      "relevant_sentences_count": 5,
+      "irrelevant_sentences_count": 0,
+      "score_distribution": {
+        "3_points": 5,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 5.0,
+        "total_relevant_duration": 19.0,
+        "total_irrelevant_duration": 0,
+        "irrelevant_duration_ratio": 0.0
+      },
+      "excluded_irrelevant_sentences": []
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response accurately describes the presence of '1 PAGE PROFITS' and mentions the concept of a 'built-in traffic source'. However, it incorrectly states that there is no step 3, while the reference annotations clearly indicate that there is indeed a step 3. Additionally, the model response omits the mention of the 'money page', which is present in the reference annotations but not mentioned in the response. The response also incorrectly refers to 'BUILT IN FREE TRAFFIC' instead of just 'BUILT IN TRAFFIC SOURCE'. These discrepancies reduce the overall accuracy of the response."
+  }
+}

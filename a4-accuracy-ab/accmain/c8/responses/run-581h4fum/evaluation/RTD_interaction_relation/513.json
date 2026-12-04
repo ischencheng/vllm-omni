@@ -1,0 +1,126 @@
+{
+  "id": "513",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "513",
+    "split": "RTD_interaction_relation",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "He holds her hand and they stand facing each other.",
+        "start": 7.0,
+        "end": 10.0,
+        "sentence_start": 7.0,
+        "sentence_end": 10.0,
+        "sentence_duration": 3.0,
+        "window_start": 5.0,
+        "window_end": 8.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment where the man is holding the woman's hand and they are standing facing each other.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Then he takes out a ring box from his pocket, opens it and presents the ring to her.",
+        "start": 10.0,
+        "end": 16.0,
+        "sentence_start": 10.0,
+        "sentence_end": 16.0,
+        "sentence_duration": 6.0,
+        "window_start": 8.0,
+        "window_end": 14.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment where the man is proposing to the woman by presenting a ring.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "She is so surprised.",
+        "start": 16.0,
+        "end": 17.0,
+        "sentence_start": 16.0,
+        "sentence_end": 17.0,
+        "sentence_duration": 1.0,
+        "window_start": 14.0,
+        "window_end": 15.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The model response 'She is so surprised.' accurately describes the current segment where the woman appears to be reacting to the man's proposal. The sentence is relevant to the video content and aligns well with the user's instruction.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "Look, she's crying with joy, and then she accepts his proposal.",
+        "start": 27.775,
+        "end": 29.775,
+        "sentence_start": 27.775,
+        "sentence_end": 29.775,
+        "sentence_duration": 2.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". They kiss each other tenderly and embrace tightly.",
+        "start": 29.775,
+        "end": 31.775,
+        "sentence_start": 29.775,
+        "sentence_end": 31.775,
+        "sentence_duration": 2.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 5,
+      "evaluated_sentences": 3,
+      "error_count": 2,
+      "relevant_sentences_count": 3,
+      "irrelevant_sentences_count": 0,
+      "score_distribution": {
+        "3_points": 3,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 7.0,
+        "total_relevant_duration": 10.0,
+        "total_irrelevant_duration": 0,
+        "irrelevant_duration_ratio": 0.0
+      },
+      "excluded_irrelevant_sentences": []
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response includes several inaccuracies. The man does not take out a ring box from his pocket; instead, he kneels down and opens a red box to propose. The woman does not cry with joy; she covers her face in surprise. Additionally, the model response mentions that the couple kisses tenderly and embraces tightly, which is not depicted in the video. The video shows the couple embracing tightly but does not depict them kissing tenderly."
+  }
+}

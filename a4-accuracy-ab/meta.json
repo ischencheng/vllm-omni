@@ -1,0 +1,20 @@
+{
+  "run_id": "a4-accuracy-ab",
+  "started": "2026-11-17T05:53:58.819797+00:00",
+  "finished": "2026-11-17T06:31:59.661689+00:00",
+  "image": "vllm/vllm-openai:v0.33.0",
+  "trees": [
+    [
+      "main",
+      "main 0781f0f9a"
+    ],
+    [
+      "br",
+      "perf/minicpmo-duplex-kstep-graph at 53ba0a311"
+    ]
+  ],
+  "gpu": "H100:2",
+  "src": "perf/minicpmo-duplex-kstep-graph at 53ba0a311",
+  "script": "audit.py",
+  "args": "--phases accmain@8:66,acc@8:66"
+}

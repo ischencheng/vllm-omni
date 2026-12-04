@@ -1,0 +1,177 @@
+{
+  "id": "462",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "462",
+    "split": "RTD_fine_grained_movement",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "Oh, she's so cute.",
+        "start": 3.0,
+        "end": 4.0,
+        "sentence_start": 3.0,
+        "sentence_end": 4.0,
+        "sentence_duration": 1.0,
+        "window_start": 1.0,
+        "window_end": 2.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The sentence 'Oh, she's so cute.' does not align with the user's instruction to describe the hand movements of the woman. It is a filler phrase and does not provide any relevant information about her actions.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Yes, it looks like she's been wearing this for quite some time.",
+        "start": 4.0,
+        "end": 10.0,
+        "sentence_start": 4.0,
+        "sentence_end": 10.0,
+        "sentence_duration": 6.0,
+        "window_start": 2.0,
+        "window_end": 8.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe any hand movements.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "But I think it suits her style very well.",
+        "start": 11.0,
+        "end": 13.0,
+        "sentence_start": 11.0,
+        "sentence_end": 13.0,
+        "sentence_duration": 2.0,
+        "window_start": 9.0,
+        "window_end": 11.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'But I think it suits her style very well.' does not describe any hand movements of the woman. It is a filler phrase that does not align with the user's instruction.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". It looks really natural.",
+        "start": 13.0,
+        "end": 14.0,
+        "sentence_start": 13.0,
+        "sentence_end": 14.0,
+        "sentence_duration": 1.0,
+        "window_start": 11.0,
+        "window_end": 12.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence '. It looks really natural.' does not describe any specific hand movements of the woman in the given video segment. It appears to be a filler or polite phrase rather than a substantive response.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Yes, I think it would look good on her.",
+        "start": 28.0,
+        "end": 30.0,
+        "sentence_start": 28.0,
+        "sentence_end": 30.0,
+        "sentence_duration": 2.0,
+        "window_start": 26.0,
+        "window_end": 28.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'Yes, I think it would look good on her.' does not describe any hand movements or actions performed by the woman in the video segment.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". And she gave a thumbs up.",
+        "start": 30.0,
+        "end": 31.615,
+        "sentence_start": 30.0,
+        "sentence_end": 31.615,
+        "sentence_duration": 1.6149999999999984,
+        "window_start": 28.0,
+        "window_end": 29.615,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The model correctly describes the hand movements of the woman, who gives a thumbs up in the current segment.",
+        "is_relevant": 1
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 6,
+      "evaluated_sentences": 6,
+      "error_count": 0,
+      "relevant_sentences_count": 1,
+      "irrelevant_sentences_count": 5,
+      "score_distribution": {
+        "3_points": 1,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 30.0,
+        "total_relevant_duration": 1.615,
+        "total_irrelevant_duration": 12.0,
+        "irrelevant_duration_ratio": 0.8814
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "Oh, she's so cute.",
+          "start": 3.0,
+          "end": 4.0,
+          "temporal_score": 1
+        },
+        {
+          "sentence": ". Yes, it looks like she's been wearing this for quite some time.",
+          "start": 4.0,
+          "end": 10.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "But I think it suits her style very well.",
+          "start": 11.0,
+          "end": 13.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". It looks really natural.",
+          "start": 13.0,
+          "end": 14.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "Yes, I think it would look good on her.",
+          "start": 28.0,
+          "end": 30.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 1.5,
+    "content_reasoning": "The model response contains several inaccuracies and omissions. The user instruction specifies describing the hand movements of a woman with medium-length brown hair, but the model response includes irrelevant comments about the woman's appearance and style, which are not part of the instruction. Additionally, the model response does not accurately describe the hand movements as shown in the video. The video shows the woman adjusting her hair, but the model response mentions a 'thumbs up' gesture which is not present in the video. Therefore, the score is reduced by 1.5 points."
+  }
+}

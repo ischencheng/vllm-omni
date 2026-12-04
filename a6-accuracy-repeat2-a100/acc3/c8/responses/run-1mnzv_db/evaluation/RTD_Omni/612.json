@@ -1,0 +1,159 @@
+{
+  "id": "612",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "612",
+    "split": "RTD_Omni",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "Yeah, it's a cat.",
+        "start": 4.0,
+        "end": 4.0,
+        "sentence_start": 4.0,
+        "sentence_end": 4.0,
+        "sentence_duration": 0.0,
+        "window_start": 2.0,
+        "window_end": 2.5,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model's response 'Yeah, it's a cat.' does not provide any information about the instructions given by the woman or the actions of the cat. It is a filler phrase and does not align with the user's request.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". It seems to be walking towards the camera and meowing at someone.",
+        "start": 4.0,
+        "end": 8.0,
+        "sentence_start": 4.0,
+        "sentence_end": 8.0,
+        "sentence_duration": 4.0,
+        "window_start": 2.0,
+        "window_end": 6.0,
+        "error": null,
+        "temporal_score": 2,
+        "temporal_reasoning": "The cat is walking towards the camera and meowing, which aligns with the user's instruction.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "Look, now, it stands up on its hind legs.",
+        "start": 9.0,
+        "end": 11.0,
+        "sentence_start": 9.0,
+        "sentence_end": 11.0,
+        "sentence_duration": 2.0,
+        "window_start": 7.0,
+        "window_end": 9.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe any action taken by the cat during the given time frame.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". I see that the person is feeding it.",
+        "start": 11.0,
+        "end": 31.72,
+        "sentence_start": 11.0,
+        "sentence_end": 31.72,
+        "sentence_duration": 20.72,
+        "window_start": 9.0,
+        "window_end": 29.72,
+        "error": null,
+        "temporal_score": 2,
+        "temporal_reasoning": "The sentence \"I see that the person is feeding it.\" is not aligned with the current video segment, which shows the cat looking at the camera. It seems to be a response to an earlier segment where the person was feeding the cat.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "The cat looks very well-behaved.",
+        "start": 32.72,
+        "end": 33.72,
+        "sentence_start": 32.72,
+        "sentence_end": 33.72,
+        "sentence_duration": 1.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". It's following commands nicely.",
+        "start": 33.72,
+        "end": 34.72,
+        "sentence_start": 33.72,
+        "sentence_end": 34.72,
+        "sentence_duration": 1.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 2.0,
+      "total_sentences": 6,
+      "evaluated_sentences": 4,
+      "error_count": 2,
+      "relevant_sentences_count": 1,
+      "irrelevant_sentences_count": 3,
+      "score_distribution": {
+        "3_points": 0,
+        "2_points": 1,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 4.0,
+        "total_relevant_duration": 4.0,
+        "total_irrelevant_duration": 22.72,
+        "irrelevant_duration_ratio": 0.8503
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "Yeah, it's a cat.",
+          "start": 4.0,
+          "end": 4.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "Look, now, it stands up on its hind legs.",
+          "start": 9.0,
+          "end": 11.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". I see that the person is feeding it.",
+          "start": 11.0,
+          "end": 31.72,
+          "temporal_score": 2
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.0,
+    "content_reasoning": "The model response includes several inaccuracies and omissions. The woman does not provide any commands, and the cat does not follow any commands. Instead, the cat is seen walking towards the camera, meowing, standing up on its hind legs, and giving a high-five. There is no mention of the woman feeding the cat or praising it. The response also includes irrelevant content about the cat looking well-behaved and following commands nicely, which are not present in the video."
+  }
+}

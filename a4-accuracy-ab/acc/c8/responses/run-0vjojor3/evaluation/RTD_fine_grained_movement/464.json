@@ -1,0 +1,137 @@
+{
+  "id": "464",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "464",
+    "split": "RTD_fine_grained_movement",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "He's using a metal spatula to transfer the pizza from the tray to a wooden board.",
+        "start": 5.0,
+        "end": 9.0,
+        "sentence_start": 5.0,
+        "sentence_end": 9.0,
+        "sentence_duration": 4.0,
+        "window_start": 3.0,
+        "window_end": 7.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe any action related to the pizza in the current segment.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Then he picked up another tool and cut the pizza into pieces.",
+        "start": 9.0,
+        "end": 12.0,
+        "sentence_start": 9.0,
+        "sentence_end": 12.0,
+        "sentence_duration": 3.0,
+        "window_start": 7.0,
+        "window_end": 10.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment and follows the instruction.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "Now, he's picking up the wooden board with the pizza on it.",
+        "start": 24.0,
+        "end": 26.0,
+        "sentence_start": 24.0,
+        "sentence_end": 26.0,
+        "sentence_duration": 2.0,
+        "window_start": 22.0,
+        "window_end": 24.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The sentence is not temporally aligned with the current segment as the person is already holding the pizza on the wooden board.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ".",
+        "start": 26.0,
+        "end": 26.0,
+        "sentence_start": 26.0,
+        "sentence_end": 26.0,
+        "sentence_duration": 0.0,
+        "window_start": 24.0,
+        "window_end": 24.5,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response sentence is empty, indicating no meaningful alignment with the current segment.",
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 4,
+      "evaluated_sentences": 4,
+      "error_count": 0,
+      "relevant_sentences_count": 1,
+      "irrelevant_sentences_count": 3,
+      "score_distribution": {
+        "3_points": 1,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 9.0,
+        "total_relevant_duration": 3.0,
+        "total_irrelevant_duration": 6.0,
+        "irrelevant_duration_ratio": 0.6667
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "He's using a metal spatula to transfer the pizza from the tray to a wooden board.",
+          "start": 5.0,
+          "end": 9.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "Now, he's picking up the wooden board with the pizza on it.",
+          "start": 24.0,
+          "end": 26.0,
+          "temporal_score": 1
+        },
+        {
+          "sentence": ".",
+          "start": 26.0,
+          "end": 26.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response includes some factual inaccuracies. It mentions that the person uses a metal spatula to transfer the pizza, but the video shows a pizza peel being used instead. Additionally, the model states that the person picks up another tool to cut the pizza, which is not supported by the video. The video shows the person using a pizza cutter to cut the pizza. The response also omits the action of sliding the pizza onto the tray."
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "564",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "564",
+    "split": "RTD_OCR",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "Okay, he s calling a supervisor.",
+        "start": 4.0,
+        "end": 6.0,
+        "sentence_start": 4.0,
+        "sentence_end": 6.0,
+        "sentence_duration": 2.0,
+        "window_start": 2.0,
+        "window_end": 4.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence \"Okay, he's calling a supervisor.\" does not align with the current video segment. There is no supervisor being called in the video.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Now they re Meanwhile everyone has to wait.",
+        "start": 6.0,
+        "end": 14.0,
+        "sentence_start": 6.0,
+        "sentence_end": 14.0,
+        "sentence_duration": 8.0,
+        "window_start": 4.0,
+        "window_end": 12.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The sentence is relevant to the current segment as it describes the ongoing situation where people have to wait.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "It takes about four minutes for the officer to arrive.",
+        "start": 15.0,
+        "end": 19.0,
+        "sentence_start": 15.0,
+        "sentence_end": 19.0,
+        "sentence_duration": 4.0,
+        "window_start": 13.0,
+        "window_end": 17.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence is not relevant to the current video segment as it talks about the time taken for an officer to arrive, which is not visible in the current segment.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Now they search her bag.",
+        "start": 19.0,
+        "end": 33.637,
+        "sentence_start": 19.0,
+        "sentence_end": 33.637,
+        "sentence_duration": 14.637,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": "She's taking out items from her bag one by one They found the firearm and they will escort her out.",
+        "start": 33.637,
+        "end": 45.637,
+        "sentence_start": 33.637,
+        "sentence_end": 45.637,
+        "sentence_duration": 12.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 1.0,
+      "total_sentences": 5,
+      "evaluated_sentences": 3,
+      "error_count": 2,
+      "relevant_sentences_count": 1,
+      "irrelevant_sentences_count": 2,
+      "score_distribution": {
+        "3_points": 0,
+        "2_points": 0,
+        "1_point": 1,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 6.0,
+        "total_relevant_duration": 8.0,
+        "total_irrelevant_duration": 6.0,
+        "irrelevant_duration_ratio": 0.4286
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "Okay, he s calling a supervisor.",
+          "start": 4.0,
+          "end": 6.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "It takes about four minutes for the officer to arrive.",
+          "start": 15.0,
+          "end": 19.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.8,
+    "content_reasoning": "The model response includes several factual inaccuracies and omissions. It incorrectly states that 'He's calling a supervisor' instead of 'Now they're calling the police', which is shown in the reference annotations. Additionally, it mentions 'Meanwhile everyone has to wait' without specifying who 'everyone' refers to, which is not clear in the video. The response also omits the mention of the firearm being found and the woman being escorted out, which are present in the reference annotations but not included in the model response. The timing details are also incorrect as the model response does not align with the timestamps provided in the reference annotations."
+  }
+}

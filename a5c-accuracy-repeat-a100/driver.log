@@ -1,0 +1,121 @@
+Tue Nov 17 07:26:33 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.57.04              KMD Version: 610.57.04     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-80GB          On  |   00000004:00:00.0 Off |                    0 |
+| N/A   34C    P0             65W /  400W |       4MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA A100-SXM4-80GB          On  |   0000000C:00:00.0 Off |                    0 |
+| N/A   31C    P0             60W /  400W |       4MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+[accnofix] ready=True after 600s
+[accnofix] judge ready after 0s more
+[accnofix] c8: {"rc": 0, "t0": 1794900994.9258654, "wall_s": 743, "sessions": 66, "stats_files": 66, "prof": []}
+  > tip: install termplotlib and gnuplot to plot the metrics
+  > Successful requests:                     66        
+  > Mean server TTFP (ms):                   587.80    
+  > Median server TTFP (ms):                 643.64    
+  > P99 server TTFP (ms):                    976.48    
+  > Mean client append TTFP (ms):            598.85    
+  > Median client append TTFP (ms):          657.71    
+  > P99 client append TTFP (ms):             988.15    
+  >     "mean_all_success": 0.3333333333333333,
+  >   "errors": [],
+[accmain2] ready=True after 420s
+[accmain2] judge ready after 0s more
+[accmain2] c8: {"rc": 0, "t0": 1794902170.3404057, "wall_s": 725, "sessions": 66, "stats_files": 66, "prof": []}
+  > tip: install termplotlib and gnuplot to plot the metrics
+  > Successful requests:                     66        
+  > Mean server TTFP (ms):                   490.84    
+  > Median server TTFP (ms):                 478.60    
+  > P99 server TTFP (ms):                    993.87    
+  > Mean client append TTFP (ms):            472.49    
+  > Median client append TTFP (ms):          474.63    
+  > P99 client append TTFP (ms):             987.56    
+  >     "mean_all_success": 0.3333333333333333,
+  >   "errors": [],
+[acc2] ready=True after 429s
+[acc2] judge ready after 0s more
+[acc2] c8: {"rc": 0, "t0": 1794903336.1136832, "wall_s": 723, "sessions": 66, "stats_files": 66, "prof": []}
+  > tip: install termplotlib and gnuplot to plot the metrics
+  > Successful requests:                     66        
+  > Mean server TTFP (ms):                   647.37    
+  > Median server TTFP (ms):                 684.31    
+  > P99 server TTFP (ms):                    1010.19   
+  > Mean client append TTFP (ms):            627.96    
+  > Median client append TTFP (ms):          672.68    
+  > P99 client append TTFP (ms):             980.20    
+  >     "mean_all_success": 0.2222222222222222,
+  >   "errors": [],
+{
+ "phases": [
+  {
+   "phase": "accnofix",
+   "tree": "brnofix",
+   "levels": {
+    "c8": {
+     "rc": 0,
+     "t0": 1794900994.9258654,
+     "wall_s": 743,
+     "sessions": 66,
+     "stats_files": 66,
+     "prof": []
+    }
+   },
+   "t_launch": 1794900394.4206793,
+   "ready": true,
+   "startup_s": 600,
+   "t_ready": 1794900994.867423
+  },
+  {
+   "phase": "accmain2",
+   "tree": "main",
+   "levels": {
+    "c8": {
+     "rc": 0,
+     "t0": 1794902170.3404057,
+     "wall_s": 725,
+     "sessions": 66,
+     "stats_files": 66,
+     "prof": []
+    }
+   },
+   "t_launch": 1794901749.9715738,
+   "ready": true,
+   "startup_s": 420,
+   "t_ready": 1794902170.2901967
+  },
+  {
+   "phase": "acc2",
+   "tree": "br",
+   "levels": {
+    "c8": {
+     "rc": 0,
+     "t0": 1794903336.1136832,
+     "wall_s": 723,
+     "sessions": 66,
+     "stats_files": 66,
+     "prof": []
+    }
+   },
+   "t_launch": 1794902906.6987355,
+   "ready": true,
+   "startup_s": 429,
+   "t_ready": 1794903336.0520864
+  }
+ ]
+}

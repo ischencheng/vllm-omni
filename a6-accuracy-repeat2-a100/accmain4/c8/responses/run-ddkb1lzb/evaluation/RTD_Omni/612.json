@@ -1,0 +1,119 @@
+{
+  "id": "612",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "612",
+    "split": "RTD_Omni",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "This is a kitchen.",
+        "start": 4.0,
+        "end": 4.0,
+        "sentence_start": 4.0,
+        "sentence_end": 4.0,
+        "sentence_duration": 0.0,
+        "window_start": 2.0,
+        "window_end": 2.5,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model's response 'This is a kitchen.' does not align with the current video segment, which shows a cat walking on a tiled floor. There is no mention of a kitchen or any relevant information about the woman's instructions.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". There is a cat walking towards the camera now.",
+        "start": 4.0,
+        "end": 6.0,
+        "sentence_start": 4.0,
+        "sentence_end": 6.0,
+        "sentence_duration": 2.0,
+        "window_start": 2.0,
+        "window_end": 4.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the cat walking towards the camera, which aligns well with the current video segment.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "The person is playing with the cat right now, and the cat looks really cute.",
+        "start": 31.72,
+        "end": 34.72,
+        "sentence_start": 31.72,
+        "sentence_end": 34.72,
+        "sentence_duration": 3.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": ".",
+        "start": 34.72,
+        "end": 34.72,
+        "sentence_start": 34.72,
+        "sentence_end": 34.72,
+        "sentence_duration": 0.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 4,
+      "evaluated_sentences": 2,
+      "error_count": 2,
+      "relevant_sentences_count": 1,
+      "irrelevant_sentences_count": 1,
+      "score_distribution": {
+        "3_points": 1,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 4.0,
+        "total_relevant_duration": 2.0,
+        "total_irrelevant_duration": 0.0,
+        "irrelevant_duration_ratio": 0.0
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "This is a kitchen.",
+          "start": 4.0,
+          "end": 4.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response mentions a woman playing with the cat, which is not supported by the video. The video shows a cat approaching the camera and interacting with a human hand, but there is no indication of a woman present. Additionally, the cat's actions do not align with the reference annotations, as the cat does not sit, rear up, or spin. The cat is seen sitting and standing on its hind legs, but these actions are not described in the reference annotations. The response also includes irrelevant content about the cat looking cute."
+  }
+}

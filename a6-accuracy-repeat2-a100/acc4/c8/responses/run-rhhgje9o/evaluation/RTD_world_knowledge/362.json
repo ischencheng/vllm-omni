@@ -1,0 +1,115 @@
+{
+  "id": "362",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "362",
+    "split": "RTD_world_knowledge",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "She is holding a spatula in her right hand.",
+        "start": 6.0,
+        "end": 8.0,
+        "sentence_start": 6.0,
+        "sentence_end": 8.0,
+        "sentence_duration": 2.0,
+        "window_start": 4.0,
+        "window_end": 6.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment and follows the instruction.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Now she's stirring the onions, then she starts to cut garlic with a knife.",
+        "start": 8.0,
+        "end": 16.0,
+        "sentence_start": 8.0,
+        "sentence_end": 16.0,
+        "sentence_duration": 8.0,
+        "window_start": 6.0,
+        "window_end": 14.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The response mentions cutting garlic, which is relevant to the current segment.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "She is peeling off the skin of the garlic now.",
+        "start": 23.0,
+        "end": 24.0,
+        "sentence_start": 23.0,
+        "sentence_end": 24.0,
+        "sentence_duration": 1.0,
+        "window_start": 21.0,
+        "window_end": 22.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence 'She is peeling off the skin of the garlic now.' accurately describes the action being performed by the lady in the current video segment, which shows her peeling garlic.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". She squeezes out the minced garlic into the pan where onions are being sauteed.",
+        "start": 24.0,
+        "end": 33.929,
+        "sentence_start": 24.0,
+        "sentence_end": 33.929,
+        "sentence_duration": 9.929000000000002,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 2.3333,
+      "total_sentences": 4,
+      "evaluated_sentences": 3,
+      "error_count": 1,
+      "relevant_sentences_count": 3,
+      "irrelevant_sentences_count": 0,
+      "score_distribution": {
+        "3_points": 2,
+        "2_points": 0,
+        "1_point": 1,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 6.0,
+        "total_relevant_duration": 11.0,
+        "total_irrelevant_duration": 0,
+        "irrelevant_duration_ratio": 0.0
+      },
+      "excluded_irrelevant_sentences": []
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response incorrectly states that the lady is holding a spatula in her right hand throughout the video. In reality, she is seen using a spatula to stir onions, but at other times, she is using a knife to cut garlic. The response also mentions a garlic press, which is not shown in the video. The overall sequence of actions and objects handled by the lady is accurately described, but the specific tool in her right hand is incorrect."
+  }
+}

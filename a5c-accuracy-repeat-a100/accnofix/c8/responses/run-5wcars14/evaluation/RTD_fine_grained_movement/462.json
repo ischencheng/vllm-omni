@@ -1,0 +1,197 @@
+{
+  "id": "462",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "462",
+    "split": "RTD_fine_grained_movement",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "Oh, she's so cute.",
+        "start": 3.0,
+        "end": 4.0,
+        "sentence_start": 3.0,
+        "sentence_end": 4.0,
+        "sentence_duration": 1.0,
+        "window_start": 1.0,
+        "window_end": 2.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'Oh, she's so cute.' does not describe any specific hand movements or actions performed by the woman in the video segment. It is a filler phrase that does not provide relevant information about the task or video content.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Yes, it looks like a wig.",
+        "start": 4.0,
+        "end": 9.0,
+        "sentence_start": 4.0,
+        "sentence_end": 9.0,
+        "sentence_duration": 5.0,
+        "window_start": 2.0,
+        "window_end": 7.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe any hand movement.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "She's trying to make the hairline look more natural.",
+        "start": 9.0,
+        "end": 11.0,
+        "sentence_start": 9.0,
+        "sentence_end": 11.0,
+        "sentence_duration": 2.0,
+        "window_start": 7.0,
+        "window_end": 9.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe any hand movements of the woman.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "I guess she wants to change her hairstyle.",
+        "start": 12.0,
+        "end": 14.0,
+        "sentence_start": 12.0,
+        "sentence_end": 14.0,
+        "sentence_duration": 2.0,
+        "window_start": 10.0,
+        "window_end": 12.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The model response sentence \"I guess she wants to change her hairstyle.\" accurately describes the current segment where the woman is seen brushing her hair and then holding it up with both hands, indicating an intention to change her hairstyle.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". But do you think that would be comfortable wearing this every day?",
+        "start": 14.0,
+        "end": 17.0,
+        "sentence_start": 14.0,
+        "sentence_end": 17.0,
+        "sentence_duration": 3.0,
+        "window_start": 12.0,
+        "window_end": 15.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe any hand movements of the woman.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Yeah, maybe just for special occasions and then take it off when you're done.",
+        "start": 27.0,
+        "end": 30.0,
+        "sentence_start": 27.0,
+        "sentence_end": 30.0,
+        "sentence_duration": 3.0,
+        "window_start": 25.0,
+        "window_end": 28.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The response does not describe any hand movements.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ".",
+        "start": 30.0,
+        "end": 30.0,
+        "sentence_start": 30.0,
+        "sentence_end": 30.0,
+        "sentence_duration": 0.0,
+        "window_start": 28.0,
+        "window_end": 28.5,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response sentence is empty, indicating no meaningful alignment with the current segment.",
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 7,
+      "evaluated_sentences": 7,
+      "error_count": 0,
+      "relevant_sentences_count": 1,
+      "irrelevant_sentences_count": 6,
+      "score_distribution": {
+        "3_points": 1,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 12.0,
+        "total_relevant_duration": 2.0,
+        "total_irrelevant_duration": 14.0,
+        "irrelevant_duration_ratio": 0.875
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "Oh, she's so cute.",
+          "start": 3.0,
+          "end": 4.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". Yes, it looks like a wig.",
+          "start": 4.0,
+          "end": 9.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "She's trying to make the hairline look more natural.",
+          "start": 9.0,
+          "end": 11.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". But do you think that would be comfortable wearing this every day?",
+          "start": 14.0,
+          "end": 17.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "Yeah, maybe just for special occasions and then take it off when you're done.",
+          "start": 27.0,
+          "end": 30.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ".",
+          "start": 30.0,
+          "end": 30.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 1.5,
+    "content_reasoning": "The model response contains several inaccuracies and irrelevant content. It mentions a wig and questions about comfort, which are not present in the video. The video shows a woman adjusting her hair, but there is no mention of a wig or any discussion about comfort. The response also includes a thumbs-up gesture at the end, which is not described in the video. The main action in the video involves the woman adjusting her hair, which is accurately described."
+  }
+}

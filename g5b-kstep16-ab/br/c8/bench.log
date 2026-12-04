@@ -1,0 +1,66 @@
+/opt/trees/br/vllm_omni/__init__.py:22: RuntimeWarning: Failed to import version from _version.py: No module named 'vllm_omni._version'
+This typically happens in development mode before building.
+Using fallback version 'dev'.
+  from .version import __version__, __version_tuple__  # isort:skip # noqa: F401
+W1117 04:33:56.036000 29192 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1117 04:33:56.037000 29192 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1117 04:33:56.038000 29192 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+Namespace(subparser='bench', bench_type='serve', dispatch_function=<function OmniBenchmarkServingSubcommand.cmd at 0x2abce05c32e0>, omni=True, trust_remote_code=True, seed=0, num_prompts=8, dataset_name='omni-duplex-eval', no_stream=False, dataset_path='Hothan/Omni-DuplexEval', no_oversample=False, skip_chat_template=False, enable_multimodal_chat=False, disable_shuffle=True, custom_output_len=256, custom_ensure_client_side_data=False, spec_bench_output_len=256, spec_bench_category=None, sharegpt_output_len=None, timed_trace_chunk_hash_size=16, timed_trace_sec_multiplier=1, timed_trace_label_timestamp='timestamp', timed_trace_label_input_length='input_length', timed_trace_label_output_length='output_length', timed_trace_label_hash_ids='hash_ids', blazedit_min_distance=0.0, blazedit_max_distance=1.0, asr_max_audio_len_sec=inf, asr_min_audio_len_sec=0.0, random_input_len=1024, random_output_len=128, random_range_ratio='0.0', random_prefix_len=0, random_batch_size=1, no_reranker=False, random_mm_base_items_per_request=1, random_mm_num_mm_items_range_ratio=0.0, random_mm_limit_mm_per_prompt={'image': 255, 'video': 1}, random_mm_bucket_config={(256, 256, 1): 0.5, (720, 1280, 1): 0.5, (720, 1280, 16): 0.0}, hf_subset=None, hf_split=None, hf_name=None, hf_output_len=None, bfcl_categories=None, prefix_repetition_prefix_len=256, prefix_repetition_suffix_len=256, prefix_repetition_num_prefixes=10, prefix_repetition_output_len=128, speed_bench_dataset_subset='qualitative', speed_bench_output_len=4096, speed_bench_category=None, label=None, backend='openai-realtime-duplex', base_url='http://127.0.0.1:8091', host='127.0.0.1', port=8000, endpoint='/v1/realtime', header=None, max_concurrency=8, model='openbmb/MiniCPM-o-4_5', input_len=None, output_len=None, tokenizer=None, tokenizer_mode='auto', use_beam_search=False, logprobs=None, request_rate=inf, burstiness=1.0, probe_request_rate=0.0, disable_tqdm=False, num_warmups=0, profile=False, save_result=True, save_detailed=True, append_result=False, metadata=None, result_dir='/work/out/br/c8', result_filename=None, ignore_eos=False, self_timed=None, percentile_metrics=None, metric_percentiles='99', goodput=None, request_id_prefix='bench-97478cd0-', top_p=None, top_k=None, min_p=None, temperature=None, frequency_penalty=None, presence_penalty=None, repetition_penalty=None, served_model_name=None, lora_modules=None, lora_assignment='random', ramp_up_strategy=None, ramp_up_start_rps=None, ramp_up_end_rps=None, ready_check_timeout_sec=0, chat_template_kwargs=None, extra_body={}, skip_tokenizer_init=False, insecure=False, plot_timeline=False, timeline_itl_thresholds='25,50', plot_dataset_stats=False, daily_omni_qa_json=None, daily_omni_video_dir=None, daily_omni_inline_local_video=False, daily_omni_input_mode='all', daily_omni_pack_mode='qwen', daily_omni_save_eval_items=False, videomme_parquet=None, videomme_video_dir=None, videomme_subtitle_dir=None, videomme_pack_mode='minicpm-frames', videomme_max_frames=None, videomme_duration='all', videomme_use_subtitle=False, videomme_inline_local_video=False, videomme_save_eval_items=False, omniinteract_subsets=['1q1a', '1q1a_math', '1qna'], omniinteract_scenario_tags=None, omniinteract_scenario_focus=False, omniinteract_video_list=None, omniinteract_timeout_s=900.0, omniinteract_media_timeout_s=600.0, omniinteract_max_video_duration_s=3600.0, omniinteract_ref_audio=None, omniinteract_turn_detection='none', omniinteract_instructions=None, omniinteract_require_response=False, omniinteract_output_dir=PosixPath('omniinteract-output'), omniinteract_evaluate=False, omniinteract_judge_base_url='http://127.0.0.1:8000', omniinteract_judge_model=None, omniinteract_judge_api_key='EMPTY', omniinteract_judge_timeout_s=60.0, omniinteract_judge_max_tokens=512, omniinteract_eval_workers=8, omniinteract_eval_output_dir=None, omniinteract_eval_skip_existing=False, duplex_eval_split='all', duplex_eval_family='all', duplex_eval_ids=['0', '1', '2', '3', '4', '5', '6', '7'], duplex_eval_media_root=None, duplex_eval_ref_audio=None, duplex_eval_turn_detection='none', duplex_eval_instructions=None, duplex_eval_fps=1.0, duplex_eval_mix='soundtrack', duplex_eval_response_root=PosixPath('/work/out/br/c8/responses'), duplex_eval_evaluate=False, duplex_eval_judge_base_url='http://127.0.0.1:8001/v1', duplex_eval_judge_model=None, duplex_eval_judge_api_key='EMPTY', duplex_eval_judge_timeout_s=600.0, duplex_eval_judge_video_mode='video_url', duplex_eval_judge_fps=2, duplex_eval_window_size=10.0, duplex_eval_eval_workers=1, duplex_metric_aggregation='session', duplex_sample_pool_size=None, seed_tts_reference_as_input=False, seed_tts_locale='en', seed_tts_turns_per_session=1, seed_tts_root=None, seed_tts_file_ref_audio=False, seed_tts_inline_ref_audio=False, seed_tts_system_prompt=None, seed_tts_wer_eval=False, seed_tts_wer_save_items=False, print_stage=False, omni_request_timeout_s=None, omni_fail_fast_on_timeout=False, bot_task='think', log_config_file=None, logging_config=LoggingConfig(log_level='INFO', formatter='text', configure_logging=True, pylogging_config_file=None))
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 1462.47it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0;36m(MainProcess pid=29192)[0;0m [32mINFO[0m [90m11-17 04:34:21[0m [90m[omni_duplex_eval_serving.py:97][0m Omni-DuplexEval response directory: /work/out/br/c8/responses/run-a9t5s2nx
+WARNING: vllm bench serve no longer sets temperature==0 (greedy) in requests by default. The default will be determined on the server side and can be model/API specific. For the old behavior, include --temperature=0.
+Per-request timeout: 900s
+Starting initial single prompt test run...
+Skipping endpoint ready check.
+Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 8
+  0%|          | 0/8 [00:00<?, ?it/s] 12%|█▎        | 1/8 [00:28<03:19, 28.49s/it] 25%|██▌       | 2/8 [00:35<01:36, 16.10s/it] 38%|███▊      | 3/8 [00:38<00:49,  9.90s/it] 50%|█████     | 4/8 [00:40<00:27,  6.90s/it] 62%|██████▎   | 5/8 [00:41<00:14,  4.71s/it] 88%|████████▊ | 7/8 [00:54<00:05,  5.54s/it]100%|██████████| 8/8 [01:04<00:00,  6.82s/it]100%|██████████| 8/8 [01:04<00:00,  8.07s/it]
+tip: install termplotlib and gnuplot to plot the metrics
+============ Serving Benchmark Result ============
+Successful requests:                     8         
+Failed requests:                         0         
+Maximum request concurrency:             8         
+Benchmark duration (s):                  64.59     
+Request throughput (req/s):              0.12      
+Peak concurrent requests:                8.00      
+================== Text Result ===================
+Total input tokens:                      0         
+Total generated tokens:                  474       
+Output token throughput (tok/s):         7.34      
+Peak output token throughput (tok/s):    nan       
+Peak concurrent requests:                8.00      
+Total Token throughput (tok/s):          7.34      
+---------------Time to First Token----------------
+Mean TTFT (ms):                          390.63    
+Median TTFT (ms):                        324.19    
+P99 TTFT (ms):                           688.78    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          27.39     
+Median TPOT (ms):                        27.03     
+P99 TPOT (ms):                           38.68     
+================== Audio Result ==================
+Total audio duration generated(s):       86.92     
+Total audio frames generated:            2086080   
+Audio throughput(audio duration/s):      1.35      
+Streaming continuity OK rate:            100.00%   
+==================================================
+========== Duplex Per-Response Latency ===========
+Mean server TTFT (ms):                   403.85    
+Median server TTFT (ms):                 341.37    
+P99 server TTFT (ms):                    938.29    
+Mean server TTFP (ms):                   403.85    
+Median server TTFP (ms):                 341.37    
+P99 server TTFP (ms):                    938.29    
+Mean client TTFT (ms):                   2.79      
+Median client TTFT (ms):                 2.54      
+P99 client TTFT (ms):                    4.87      
+Mean client append TTFP (ms):            413.12    
+Median client append TTFP (ms):          352.94    
+P99 client append TTFP (ms):             945.42    
+Mean client append RTF:                  0.797695  
+Median client append RTF:                0.828848  
+P99 client append RTF:                   1.144625  
+==================================================

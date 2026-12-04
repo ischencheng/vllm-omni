@@ -1,0 +1,131 @@
+{
+  "id": "560",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "560",
+    "split": "RTD_OCR",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "This is soy sauce.",
+        "start": 11.0,
+        "end": 12.0,
+        "sentence_start": 11.0,
+        "sentence_end": 12.0,
+        "sentence_duration": 1.0,
+        "window_start": 9.0,
+        "window_end": 10.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The model correctly identifies the text 'This is ginger.' which appears at the top of the screen during the specified segment.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Then this one says, this is ginger.",
+        "start": 12.0,
+        "end": 14.0,
+        "sentence_start": 12.0,
+        "sentence_end": 14.0,
+        "sentence_duration": 2.0,
+        "window_start": 10.0,
+        "window_end": 12.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence \"Then this one says, this is ginger.\" accurately describes the current segment, which shows an image of ginger with the text \"This is ginger.\"",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "Next, it's oil.",
+        "start": 15.0,
+        "end": 16.0,
+        "sentence_start": 15.0,
+        "sentence_end": 16.0,
+        "sentence_duration": 1.0,
+        "window_start": 13.0,
+        "window_end": 14.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The model response 'Next, it's oil.' is not temporally aligned with the current video segment, which shows a bottle labeled 'oil' but does not indicate that it is the next item being described.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". That's right, vinegar.",
+        "start": 16.0,
+        "end": 22.833,
+        "sentence_start": 16.0,
+        "sentence_end": 22.833,
+        "sentence_duration": 6.832999999999998,
+        "window_start": 14.0,
+        "window_end": 20.833,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'That's right, vinegar.' does not align with the current video segment, which shows a bottle labeled 'vinegar' but does not contain any text at the top of the screen.",
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 4,
+      "evaluated_sentences": 4,
+      "error_count": 0,
+      "relevant_sentences_count": 2,
+      "irrelevant_sentences_count": 2,
+      "score_distribution": {
+        "3_points": 2,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 11.0,
+        "total_relevant_duration": 3.0,
+        "total_irrelevant_duration": 7.833,
+        "irrelevant_duration_ratio": 0.7231
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "Next, it's oil.",
+          "start": 15.0,
+          "end": 16.0,
+          "temporal_score": 1
+        },
+        {
+          "sentence": ". That's right, vinegar.",
+          "start": 16.0,
+          "end": 22.833,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.0,
+    "content_reasoning": "The model response incorrectly identifies 'oil' as 'vinegar' in the last frame. The reference annotations correctly identify 'oil' and 'vinegar', but the model's response does not match the video content. The rest of the responses are accurate according to the video."
+  }
+}

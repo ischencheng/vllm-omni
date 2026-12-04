@@ -1,0 +1,217 @@
+{
+  "id": "613",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "613",
+    "split": "RTD_Omni",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "She is wearing a checkered dress and brown sandals.",
+        "start": 7.0,
+        "end": 10.0,
+        "sentence_start": 7.0,
+        "sentence_end": 10.0,
+        "sentence_duration": 3.0,
+        "window_start": 5.0,
+        "window_end": 8.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe the girl in the blue dress or her actions.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Now she picks up the puppy and lets it down.",
+        "start": 10.0,
+        "end": 12.0,
+        "sentence_start": 10.0,
+        "sentence_end": 12.0,
+        "sentence_duration": 2.0,
+        "window_start": 8.0,
+        "window_end": 10.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe any action or speech of the girl in the blue dress.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Then she sits on the sofa holding the puppy in her arms.",
+        "start": 13.0,
+        "end": 16.0,
+        "sentence_start": 13.0,
+        "sentence_end": 16.0,
+        "sentence_duration": 3.0,
+        "window_start": 11.0,
+        "window_end": 14.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The model correctly describes the girl in the blue dress holding the puppy in her arms while saying something.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". The big dog stands beside her sniffing them.",
+        "start": 16.0,
+        "end": 18.0,
+        "sentence_start": 16.0,
+        "sentence_end": 18.0,
+        "sentence_duration": 2.0,
+        "window_start": 14.0,
+        "window_end": 16.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe the girl's actions or speech. It mentions a dog standing beside her, which is not relevant to the current segment.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Look, the puppy is running around now.",
+        "start": 23.0,
+        "end": 24.0,
+        "sentence_start": 23.0,
+        "sentence_end": 24.0,
+        "sentence_duration": 1.0,
+        "window_start": 21.0,
+        "window_end": 22.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model's response 'Look, the puppy is running around now.' does not align with the user's instruction to describe what the girl in the blue dress is saying and doing. The response is about a puppy, which is not relevant to the girl in the blue dress.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Oh, they are playing together.",
+        "start": 24.0,
+        "end": 26.0,
+        "sentence_start": 24.0,
+        "sentence_end": 26.0,
+        "sentence_duration": 2.0,
+        "window_start": 22.0,
+        "window_end": 24.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The sentence is not temporally aligned as it mentions 'they' which refers to multiple people, but the video shows two dogs playing.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "They look so cute.",
+        "start": 27.0,
+        "end": 27.0,
+        "sentence_start": 27.0,
+        "sentence_end": 27.0,
+        "sentence_duration": 0.0,
+        "window_start": 25.0,
+        "window_end": 25.5,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model's response 'They look so cute.' does not align with the user's instruction to describe what the girl in the blue dress said and what she is doing while speaking. There is no mention of a girl or any speech in the current video segment.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ".",
+        "start": 27.0,
+        "end": 27.0,
+        "sentence_start": 27.0,
+        "sentence_end": 27.0,
+        "sentence_duration": 0.0,
+        "window_start": 25.0,
+        "window_end": 25.5,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model's response sentence is empty, indicating no meaningful alignment with the current video segment.",
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 8,
+      "evaluated_sentences": 8,
+      "error_count": 0,
+      "relevant_sentences_count": 1,
+      "irrelevant_sentences_count": 7,
+      "score_distribution": {
+        "3_points": 1,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 13.0,
+        "total_relevant_duration": 3.0,
+        "total_irrelevant_duration": 10.0,
+        "irrelevant_duration_ratio": 0.7692
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "She is wearing a checkered dress and brown sandals.",
+          "start": 7.0,
+          "end": 10.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". Now she picks up the puppy and lets it down.",
+          "start": 10.0,
+          "end": 12.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". The big dog stands beside her sniffing them.",
+          "start": 16.0,
+          "end": 18.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "Look, the puppy is running around now.",
+          "start": 23.0,
+          "end": 24.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". Oh, they are playing together.",
+          "start": 24.0,
+          "end": 26.0,
+          "temporal_score": 1
+        },
+        {
+          "sentence": "They look so cute.",
+          "start": 27.0,
+          "end": 27.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ".",
+          "start": 27.0,
+          "end": 27.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 1.5,
+    "content_reasoning": "The model response contains several inaccuracies. The girl is not wearing a blue dress but a checkered dress. She does not pick up the puppy from the basket; instead, she picks it up from the floor. The text 'HIM TODD' and 'henlo dad' appear unexpectedly and do not match the actual dialogue. The girl does not sit on the sofa holding the puppy in her arms; she sits on the floor. The text 'sniffs like me' and 'henlo son' also do not align with the actual dialogue. The overall content is partially accurate but contains significant errors."
+  }
+}

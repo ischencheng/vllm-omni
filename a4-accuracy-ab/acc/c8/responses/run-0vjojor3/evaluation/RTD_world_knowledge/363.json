@@ -1,0 +1,171 @@
+{
+  "id": "363",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "363",
+    "split": "RTD_world_knowledge",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "Okay, the first one is yellow.",
+        "start": 6.0,
+        "end": 7.0,
+        "sentence_start": 6.0,
+        "sentence_end": 7.0,
+        "sentence_duration": 1.0,
+        "window_start": 4.0,
+        "window_end": 5.0,
+        "error": null,
+        "temporal_score": 2,
+        "temporal_reasoning": "The model's response 'Okay, the first one is yellow.' is relevant to the current segment as it mentions the color of the shape (yellow) that appears first on the board. However, it does not provide the color of the second shape, which is blue.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Then comes cyan, followed by blue, and then purple.",
+        "start": 7.0,
+        "end": 10.0,
+        "sentence_start": 7.0,
+        "sentence_end": 10.0,
+        "sentence_duration": 3.0,
+        "window_start": 5.0,
+        "window_end": 8.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response does not describe any shapes appearing in the current video segment. It mentions colors that do not correspond to the shapes present.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Now it's brown.",
+        "start": 14.0,
+        "end": 14.0,
+        "sentence_start": 14.0,
+        "sentence_end": 14.0,
+        "sentence_duration": 0.0,
+        "window_start": 12.0,
+        "window_end": 12.5,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response 'Now it's brown.' does not align with the current video segment, which shows various colored shapes (purple, yellow, blue) but does not mention brown.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". And now there's orange.",
+        "start": 14.0,
+        "end": 16.0,
+        "sentence_start": 14.0,
+        "sentence_end": 16.0,
+        "sentence_duration": 2.0,
+        "window_start": 12.0,
+        "window_end": 14.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence \"And now there's orange.\" does not provide any relevant information about the colors of the shapes appearing in the current segment. It seems to be a filler phrase.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Next is green.",
+        "start": 20.0,
+        "end": 20.0,
+        "sentence_start": 20.0,
+        "sentence_end": 20.0,
+        "sentence_duration": 0.0,
+        "window_start": 18.0,
+        "window_end": 18.5,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The model's response 'Next is green' does not align with the current segment, which shows various colored shapes but does not specify the color of the next shape. This response seems to be from a previous segment.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Another yellow block appears.",
+        "start": 20.0,
+        "end": 26.775,
+        "sentence_start": 20.0,
+        "sentence_end": 26.775,
+        "sentence_duration": 6.774999999999999,
+        "window_start": 18.0,
+        "window_end": 24.775,
+        "error": null,
+        "temporal_score": 2,
+        "temporal_reasoning": "The model mentions a yellow block appearing, which is relevant but not entirely accurate as there are multiple yellow blocks already present.",
+        "is_relevant": 1
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 2.0,
+      "total_sentences": 6,
+      "evaluated_sentences": 6,
+      "error_count": 0,
+      "relevant_sentences_count": 2,
+      "irrelevant_sentences_count": 4,
+      "score_distribution": {
+        "3_points": 0,
+        "2_points": 2,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 6.0,
+        "total_relevant_duration": 7.775,
+        "total_irrelevant_duration": 5.0,
+        "irrelevant_duration_ratio": 0.3914
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": ". Then comes cyan, followed by blue, and then purple.",
+          "start": 7.0,
+          "end": 10.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "Now it's brown.",
+          "start": 14.0,
+          "end": 14.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". And now there's orange.",
+          "start": 14.0,
+          "end": 16.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "Next is green.",
+          "start": 20.0,
+          "end": 20.0,
+          "temporal_score": 1
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response includes some factual errors and omissions. The sequence of colors mentioned does not match the actual sequence of shapes appearing in the video. The model also mentions 'brown' and 'orange', which are not present in the video. Additionally, the model repeats 'yellow' twice, which is incorrect as the yellow shape appears only once. The response is partially correct but contains inaccuracies and omissions."
+  }
+}

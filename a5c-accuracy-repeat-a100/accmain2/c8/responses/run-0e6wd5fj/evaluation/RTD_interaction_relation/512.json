@@ -1,0 +1,139 @@
+{
+  "id": "512",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "512",
+    "split": "RTD_interaction_relation",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "Sure, he's cutting off the top of the pineapple and then peeling it.",
+        "start": 7.0,
+        "end": 9.0,
+        "sentence_start": 7.0,
+        "sentence_end": 9.0,
+        "sentence_duration": 2.0,
+        "window_start": 5.0,
+        "window_end": 7.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment, where the person in white gloves is cutting off the top of the pineapple.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". He is very skilled with the knife.",
+        "start": 9.0,
+        "end": 11.0,
+        "sentence_start": 9.0,
+        "sentence_end": 11.0,
+        "sentence_duration": 2.0,
+        "window_start": 7.0,
+        "window_end": 9.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not provide any information about the person's skill level with the knife.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Look at that precision.",
+        "start": 13.0,
+        "end": 13.0,
+        "sentence_start": 13.0,
+        "sentence_end": 13.0,
+        "sentence_duration": 0.0,
+        "window_start": 11.0,
+        "window_end": 11.5,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The sentence 'Look at that precision.' is somewhat relevant as it acknowledges the skillful handling of the knife by the person in white gloves, which is implied by the context of cutting a pineapple. However, it does not directly describe the action being performed in the current segment.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Now he's scooping out the pineapple flesh into a cup.",
+        "start": 13.0,
+        "end": 34.328,
+        "sentence_start": 13.0,
+        "sentence_end": 34.328,
+        "sentence_duration": 21.328000000000003,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": "The sound of the knife scraping against the cutting board makes me hungry.",
+        "start": 34.328,
+        "end": 37.328,
+        "sentence_start": 34.328,
+        "sentence_end": 37.328,
+        "sentence_duration": 3.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 5,
+      "evaluated_sentences": 3,
+      "error_count": 2,
+      "relevant_sentences_count": 1,
+      "irrelevant_sentences_count": 2,
+      "score_distribution": {
+        "3_points": 1,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 7.0,
+        "total_relevant_duration": 2.0,
+        "total_irrelevant_duration": 2.0,
+        "irrelevant_duration_ratio": 0.5
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": ". He is very skilled with the knife.",
+          "start": 9.0,
+          "end": 11.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "Look at that precision.",
+          "start": 13.0,
+          "end": 13.0,
+          "temporal_score": 1
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response includes some factual inaccuracies. It mentions peeling the pineapple and scooping out the flesh, which are not shown in the video. Instead, the video shows the person slicing the pineapple vertically and removing the core. The response also includes irrelevant content about the sound of the knife scraping against the cutting board, which is not present in the video. The person is indeed wearing white gloves and handling the pineapple with a knife, but the specific actions described in the response do not match the video content."
+  }
+}

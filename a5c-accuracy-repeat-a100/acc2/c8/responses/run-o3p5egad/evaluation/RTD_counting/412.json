@@ -1,0 +1,134 @@
+{
+  "id": "412",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "412",
+    "split": "RTD_counting",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "Yeah, there are three dogs.",
+        "start": 2.0,
+        "end": 4.0,
+        "sentence_start": 2.0,
+        "sentence_end": 4.0,
+        "sentence_duration": 2.0,
+        "window_start": 0.0,
+        "window_end": 2.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The response \"Yeah, there are three dogs.\" does not align with the video content. There are no toy dogs present in the scene.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". But there is a yellow dog that looks different from the other ones.",
+        "start": 4.0,
+        "end": 9.0,
+        "sentence_start": 4.0,
+        "sentence_end": 9.0,
+        "sentence_duration": 5.0,
+        "window_start": 2.0,
+        "window_end": 7.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe any toy dogs present in the current video segment.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Oh, look at this.",
+        "start": 30.988,
+        "end": 30.988,
+        "sentence_start": 30.988,
+        "sentence_end": 30.988,
+        "sentence_duration": 0.0,
+        "window_start": 28.988,
+        "window_end": 29.488,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model's response 'Oh, look at this.' does not provide any substantive information about the number of toy dogs present in the current video segment. It lacks relevance to the task of counting toy dogs.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". The pups got some new flight badges.",
+        "start": 30.988,
+        "end": 32.988,
+        "sentence_start": 30.988,
+        "sentence_end": 32.988,
+        "sentence_duration": 2.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 0.0,
+      "total_sentences": 4,
+      "evaluated_sentences": 3,
+      "error_count": 1,
+      "relevant_sentences_count": 0,
+      "irrelevant_sentences_count": 3,
+      "score_distribution": {
+        "3_points": 0,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": null,
+        "total_relevant_duration": 0,
+        "total_irrelevant_duration": 7.0,
+        "irrelevant_duration_ratio": 1.0
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "Yeah, there are three dogs.",
+          "start": 2.0,
+          "end": 4.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". But there is a yellow dog that looks different from the other ones.",
+          "start": 4.0,
+          "end": 9.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "Oh, look at this.",
+          "start": 30.988,
+          "end": 30.988,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.0,
+    "content_reasoning": "The model response incorrectly counts the number of toy dogs throughout the video. It mentions 'three dogs' but the video shows more than three dogs at various points. Additionally, the model response includes irrelevant details such as 'The pups got some new flight badges,' which is not mentioned in the video. The count of dogs is off by at least one in several frames, leading to an inaccurate overall count."
+  }
+}

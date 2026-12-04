@@ -1,0 +1,131 @@
+{
+  "id": "362",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "362",
+    "split": "RTD_world_knowledge",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "She is holding a spatula in her right hand.",
+        "start": 6.0,
+        "end": 8.0,
+        "sentence_start": 6.0,
+        "sentence_end": 8.0,
+        "sentence_duration": 2.0,
+        "window_start": 4.0,
+        "window_end": 6.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment and follows the instruction.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Now she's holding a knife in her right hand.",
+        "start": 8.0,
+        "end": 15.0,
+        "sentence_start": 8.0,
+        "sentence_end": 15.0,
+        "sentence_duration": 7.0,
+        "window_start": 6.0,
+        "window_end": 13.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The model correctly identifies the cookware as a knife, which is being used to cut garlic.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "She has now put down the knife and picked up a garlic press.",
+        "start": 24.0,
+        "end": 26.0,
+        "sentence_start": 24.0,
+        "sentence_end": 26.0,
+        "sentence_duration": 2.0,
+        "window_start": 22.0,
+        "window_end": 24.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response sentence is not aligned with the current video segment. It mentions a garlic press, which is not present in the current segment.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ".",
+        "start": 26.0,
+        "end": 26.0,
+        "sentence_start": 26.0,
+        "sentence_end": 26.0,
+        "sentence_duration": 0.0,
+        "window_start": 24.0,
+        "window_end": 24.5,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response sentence is empty, indicating no meaningful alignment with the current segment.",
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 4,
+      "evaluated_sentences": 4,
+      "error_count": 0,
+      "relevant_sentences_count": 2,
+      "irrelevant_sentences_count": 2,
+      "score_distribution": {
+        "3_points": 2,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 6.0,
+        "total_relevant_duration": 9.0,
+        "total_irrelevant_duration": 2.0,
+        "irrelevant_duration_ratio": 0.1818
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "She has now put down the knife and picked up a garlic press.",
+          "start": 24.0,
+          "end": 26.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ".",
+          "start": 26.0,
+          "end": 26.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response contains several inaccuracies and omissions. It incorrectly states that the lady is holding a spatula, a knife, and a garlic press at different times, which does not align with the actual sequence of events shown in the video. The video shows the lady using a spatula to stir onions, then cutting garlic, and finally using a garlic press. The model also mentions a 'white spatula' which is not explicitly mentioned in the reference annotations. Additionally, the model response includes irrelevant content such as the 'SUBSCRIBE' button, which is not part of the cooking process."
+  }
+}

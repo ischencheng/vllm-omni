@@ -1,0 +1,139 @@
+{
+  "id": "611",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "611",
+    "split": "RTD_Omni",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "Yes, there is a female voice in the video.",
+        "start": 7.0,
+        "end": 8.0,
+        "sentence_start": 7.0,
+        "sentence_end": 8.0,
+        "sentence_duration": 1.0,
+        "window_start": 5.0,
+        "window_end": 6.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The response 'Yes, there is a female voice in the video' does not provide any substantive information about the content of the female voice in the current video segment. It is a filler phrase and does not align with the user's instruction.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". It seems that this person is singing Happy Birthday.",
+        "start": 8.0,
+        "end": 11.0,
+        "sentence_start": 8.0,
+        "sentence_end": 11.0,
+        "sentence_duration": 3.0,
+        "window_start": 6.0,
+        "window_end": 9.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The model correctly identifies the boy's actions as singing, which aligns with the context of a birthday celebration.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "There are many children gathered here to celebrate someone's birthday.",
+        "start": 11.0,
+        "end": 15.0,
+        "sentence_start": 11.0,
+        "sentence_end": 15.0,
+        "sentence_duration": 4.0,
+        "window_start": 9.0,
+        "window_end": 13.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The sentence \"There are many children gathered here to celebrate someone's birthday\" is not relevant to the current video segment, which shows a single child blowing out candles on a cake.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Look, the little boy has finished blowing out the candles on the birthday cake now.",
+        "start": 22.368,
+        "end": 26.368,
+        "sentence_start": 22.368,
+        "sentence_end": 26.368,
+        "sentence_duration": 4.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". The surrounding people seem very happy and excited.",
+        "start": 26.368,
+        "end": 27.368,
+        "sentence_start": 26.368,
+        "sentence_end": 27.368,
+        "sentence_duration": 1.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 5,
+      "evaluated_sentences": 3,
+      "error_count": 2,
+      "relevant_sentences_count": 1,
+      "irrelevant_sentences_count": 2,
+      "score_distribution": {
+        "3_points": 1,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 8.0,
+        "total_relevant_duration": 3.0,
+        "total_irrelevant_duration": 5.0,
+        "irrelevant_duration_ratio": 0.625
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "Yes, there is a female voice in the video.",
+          "start": 7.0,
+          "end": 8.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "There are many children gathered here to celebrate someone's birthday.",
+          "start": 11.0,
+          "end": 15.0,
+          "temporal_score": 1
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response incorrectly states that the female voice is singing 'Happy Birthday' and that there are many children gathered to celebrate someone's birthday. However, the video does not show a group of children singing together. Instead, it shows a single child being celebrated by an adult, and the focus is on the child blowing out the candles on the cake. The model response also mentions a woman's laughter, which is not present in the video. The content score is reduced due to these inaccuracies."
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "id": "363",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "363",
+    "split": "RTD_world_knowledge",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "Okay, the first one is yellow.",
+        "start": 7.0,
+        "end": 8.0,
+        "sentence_start": 7.0,
+        "sentence_end": 8.0,
+        "sentence_duration": 1.0,
+        "window_start": 5.0,
+        "window_end": 6.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The model's response 'Okay, the first one is yellow.' is relevant but incomplete as it only mentions the color of the first shape, which is yellow. It does not provide the color of the second shape, which is blue.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Then comes cyan and blue.",
+        "start": 8.0,
+        "end": 10.0,
+        "sentence_start": 8.0,
+        "sentence_end": 10.0,
+        "sentence_duration": 2.0,
+        "window_start": 6.0,
+        "window_end": 8.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response does not mention any shapes or colors present in the current video segment.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Now it's purple.",
+        "start": 10.0,
+        "end": 11.0,
+        "sentence_start": 10.0,
+        "sentence_end": 11.0,
+        "sentence_duration": 1.0,
+        "window_start": 8.0,
+        "window_end": 9.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The model response 'Now it's purple' refers to the color of the newly appearing shape (purple) in the current segment, but it does not follow the instruction to list all colors in chronological order.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "And still purple.",
+        "start": 11.0,
+        "end": 12.0,
+        "sentence_start": 11.0,
+        "sentence_end": 12.0,
+        "sentence_duration": 1.0,
+        "window_start": 9.0,
+        "window_end": 10.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The response mentions 'purple', which is one of the colors of the shapes present in the current segment. However, it does not provide the colors of all shapes in chronological order.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "Next is green.",
+        "start": 21.0,
+        "end": 21.0,
+        "sentence_start": 21.0,
+        "sentence_end": 21.0,
+        "sentence_duration": 0.0,
+        "window_start": 19.0,
+        "window_end": 19.5,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The model's response 'Next is green' is relevant but slightly delayed as the green shape has already appeared in the previous segment. However, it still provides the correct color information.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Another yellow shape.",
+        "start": 21.0,
+        "end": 25.0,
+        "sentence_start": 21.0,
+        "sentence_end": 25.0,
+        "sentence_duration": 4.0,
+        "window_start": 19.0,
+        "window_end": 23.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model's response does not align with the current video segment. It mentions 'Another yellow shape,' which is not relevant to the shapes currently visible on the board.",
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 1.0,
+      "total_sentences": 6,
+      "evaluated_sentences": 6,
+      "error_count": 0,
+      "relevant_sentences_count": 3,
+      "irrelevant_sentences_count": 3,
+      "score_distribution": {
+        "3_points": 0,
+        "2_points": 0,
+        "1_point": 3,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 7.0,
+        "total_relevant_duration": 2.0,
+        "total_irrelevant_duration": 7.0,
+        "irrelevant_duration_ratio": 0.7778
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": ". Then comes cyan and blue.",
+          "start": 8.0,
+          "end": 10.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "Now it's purple.",
+          "start": 10.0,
+          "end": 11.0,
+          "temporal_score": 1
+        },
+        {
+          "sentence": ". Another yellow shape.",
+          "start": 21.0,
+          "end": 25.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response includes some factual errors. The sequence of colors mentioned does not match the actual sequence of shapes appearing in the video. The video shows the following sequence of shapes: yellow, blue, purple, brown, green, and another yellow. The model incorrectly mentions cyan and blue before purple, and it also repeats purple. Additionally, the model omits the brown and green shapes. Therefore, the score is reduced by 0.5 for each error."
+  }
+}

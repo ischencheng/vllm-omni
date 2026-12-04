@@ -1,0 +1,163 @@
+{
+  "id": "613",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "613",
+    "split": "RTD_Omni",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "She is wearing a checkered dress and brown sandals.",
+        "start": 7.0,
+        "end": 10.0,
+        "sentence_start": 7.0,
+        "sentence_end": 10.0,
+        "sentence_duration": 3.0,
+        "window_start": 5.0,
+        "window_end": 8.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe the girl in the blue dress or her actions.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Now she picks up the puppy and lets it play with the adult dog.",
+        "start": 10.0,
+        "end": 13.0,
+        "sentence_start": 10.0,
+        "sentence_end": 13.0,
+        "sentence_duration": 3.0,
+        "window_start": 8.0,
+        "window_end": 11.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response does not describe any actions of the girl in the blue dress.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "The woman introduces the puppy to its father, then places it on the ground for them to play together.",
+        "start": 21.0,
+        "end": 24.0,
+        "sentence_start": 21.0,
+        "sentence_end": 24.0,
+        "sentence_duration": 3.0,
+        "window_start": 19.0,
+        "window_end": 22.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response does not describe the current video segment. It refers to an earlier segment where the woman introduced the puppy to its father.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". The two dogs are rolling around happily in the living room.",
+        "start": 24.0,
+        "end": 28.0,
+        "sentence_start": 24.0,
+        "sentence_end": 28.0,
+        "sentence_duration": 4.0,
+        "window_start": 22.0,
+        "window_end": 26.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe any actions of the girl in the blue dress.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "The puppy seems very excited.",
+        "start": 28.0,
+        "end": 30.466,
+        "sentence_start": 28.0,
+        "sentence_end": 30.466,
+        "sentence_duration": 2.466000000000001,
+        "window_start": 26.0,
+        "window_end": 28.466,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe any actions of the girl in the blue dress or what she said.",
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 0.0,
+      "total_sentences": 5,
+      "evaluated_sentences": 5,
+      "error_count": 0,
+      "relevant_sentences_count": 0,
+      "irrelevant_sentences_count": 5,
+      "score_distribution": {
+        "3_points": 0,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": null,
+        "total_relevant_duration": 0,
+        "total_irrelevant_duration": 15.466,
+        "irrelevant_duration_ratio": 1.0
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "She is wearing a checkered dress and brown sandals.",
+          "start": 7.0,
+          "end": 10.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". Now she picks up the puppy and lets it play with the adult dog.",
+          "start": 10.0,
+          "end": 13.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "The woman introduces the puppy to its father, then places it on the ground for them to play together.",
+          "start": 21.0,
+          "end": 24.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". The two dogs are rolling around happily in the living room.",
+          "start": 24.0,
+          "end": 28.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "The puppy seems very excited.",
+          "start": 28.0,
+          "end": 30.466,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.0,
+    "content_reasoning": "The model response incorrectly states that the girl is wearing a checkered dress and brown sandals, which contradicts the reference annotations that mention a blue dress. Additionally, the model response omits the girl's dialogue and actions as described in the reference annotations, such as saying 'That's your daddy!' and 'Is it you papa?'. The model also incorrectly identifies the puppy as a golden retriever, which is not mentioned in the reference annotations. These errors and omissions result in a score of 2.00."
+  }
+}

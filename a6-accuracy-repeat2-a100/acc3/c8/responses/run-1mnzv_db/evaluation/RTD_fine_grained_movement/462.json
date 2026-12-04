@@ -1,0 +1,197 @@
+{
+  "id": "462",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "462",
+    "split": "RTD_fine_grained_movement",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "Oh, she's so cute.",
+        "start": 3.0,
+        "end": 4.0,
+        "sentence_start": 3.0,
+        "sentence_end": 4.0,
+        "sentence_duration": 1.0,
+        "window_start": 1.0,
+        "window_end": 2.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'Oh, she's so cute.' does not describe the hand movements of the woman as instructed. It is a filler phrase that does not contribute to the task of describing her actions.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Yes, it looks like a wig.",
+        "start": 4.0,
+        "end": 9.0,
+        "sentence_start": 4.0,
+        "sentence_end": 9.0,
+        "sentence_duration": 5.0,
+        "window_start": 2.0,
+        "window_end": 7.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe any hand movements.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "She's trying to make the hairline look more natural.",
+        "start": 9.0,
+        "end": 11.0,
+        "sentence_start": 9.0,
+        "sentence_end": 11.0,
+        "sentence_duration": 2.0,
+        "window_start": 7.0,
+        "window_end": 9.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe any hand movements and instead makes a statement about hairline, which is unrelated to the current segment.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "I guess she wants to change her hairstyle.",
+        "start": 12.0,
+        "end": 14.0,
+        "sentence_start": 12.0,
+        "sentence_end": 14.0,
+        "sentence_duration": 2.0,
+        "window_start": 10.0,
+        "window_end": 12.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The model response sentence \"I guess she wants to change her hairstyle.\" accurately describes the current segment where the woman is brushing her hair and appears to be preparing to style it.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". It's nice of her to show us how to style fake hair too.",
+        "start": 14.0,
+        "end": 18.0,
+        "sentence_start": 14.0,
+        "sentence_end": 18.0,
+        "sentence_duration": 4.0,
+        "window_start": 12.0,
+        "window_end": 16.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'It's nice of her to show us how to style fake hair too.' is not relevant to the current video segment where the woman is styling her own hair.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Yeah, she did a really good job with that fringe.",
+        "start": 28.0,
+        "end": 29.0,
+        "sentence_start": 28.0,
+        "sentence_end": 29.0,
+        "sentence_duration": 1.0,
+        "window_start": 26.0,
+        "window_end": 27.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'Yeah, she did a really good job with that fringe.' does not align with the current video segment. It seems to be a filler or acknowledgment rather than describing the hand movements.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Her bangs look so natural now.",
+        "start": 29.0,
+        "end": 31.615,
+        "sentence_start": 29.0,
+        "sentence_end": 31.615,
+        "sentence_duration": 2.6149999999999984,
+        "window_start": 27.0,
+        "window_end": 29.615,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The response does not describe any hand movements.",
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 7,
+      "evaluated_sentences": 7,
+      "error_count": 0,
+      "relevant_sentences_count": 1,
+      "irrelevant_sentences_count": 6,
+      "score_distribution": {
+        "3_points": 1,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 12.0,
+        "total_relevant_duration": 2.0,
+        "total_irrelevant_duration": 15.615,
+        "irrelevant_duration_ratio": 0.8865
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "Oh, she's so cute.",
+          "start": 3.0,
+          "end": 4.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". Yes, it looks like a wig.",
+          "start": 4.0,
+          "end": 9.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "She's trying to make the hairline look more natural.",
+          "start": 9.0,
+          "end": 11.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". It's nice of her to show us how to style fake hair too.",
+          "start": 14.0,
+          "end": 18.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "Yeah, she did a really good job with that fringe.",
+          "start": 28.0,
+          "end": 29.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". Her bangs look so natural now.",
+          "start": 29.0,
+          "end": 31.615,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 1.5,
+    "content_reasoning": "The model response contains several inaccuracies and irrelevant content. The user requested a description of a woman with medium-length brown hair, but the model describes a different woman with red hair. Additionally, the model mentions a wig and fake hair styling, which are not present in the video. The response also includes unnecessary comments about the woman being cute and showing how to style fake hair, which are not relevant to the task at hand. The model response is partially accurate regarding the woman's actions but fails to match the requested description."
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "464",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "464",
+    "split": "RTD_fine_grained_movement",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "He's taking the pizza off the pan and placing it on a wooden cutting board.",
+        "start": 5.0,
+        "end": 8.0,
+        "sentence_start": 5.0,
+        "sentence_end": 8.0,
+        "sentence_duration": 3.0,
+        "window_start": 3.0,
+        "window_end": 6.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The person is handling the pizza by placing it on a wooden cutting board.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Now he's using a hand tool to cut the pizza into pieces, I guess that's ready to be served now.",
+        "start": 8.0,
+        "end": 21.0,
+        "sentence_start": 8.0,
+        "sentence_end": 21.0,
+        "sentence_duration": 13.0,
+        "window_start": 6.0,
+        "window_end": 19.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current action of cutting the pizza.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "Look, he put the cutting board down and moved the pizza back onto the pan.",
+        "start": 26.0,
+        "end": 28.749,
+        "sentence_start": 26.0,
+        "sentence_end": 28.749,
+        "sentence_duration": 2.7489999999999988,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". The pizza looks really delicious.",
+        "start": 28.749,
+        "end": 30.749,
+        "sentence_start": 28.749,
+        "sentence_end": 30.749,
+        "sentence_duration": 2.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 4,
+      "evaluated_sentences": 2,
+      "error_count": 2,
+      "relevant_sentences_count": 2,
+      "irrelevant_sentences_count": 0,
+      "score_distribution": {
+        "3_points": 2,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 5.0,
+        "total_relevant_duration": 16.0,
+        "total_irrelevant_duration": 0,
+        "irrelevant_duration_ratio": 0.0
+      },
+      "excluded_irrelevant_sentences": []
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response contains some factual inaccuracies. It mentions a 'hand tool' being used to cut the pizza, which is not accurate as the person uses a pizza cutter. Additionally, the response states that the pizza is placed on a wooden cutting board, but the video shows the pizza being placed directly on a metal tray. The response also incorrectly suggests that the pizza is moved back onto the pan, whereas it remains on the tray throughout the process. The overall sequence of actions is mostly correct, but there are specific details that are inaccurate."
+  }
+}

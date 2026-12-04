@@ -1,0 +1,137 @@
+{
+  "id": "364",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "364",
+    "split": "RTD_world_knowledge",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "Okay, a white bird is standing on the wooden post.",
+        "start": 5.0,
+        "end": 7.0,
+        "sentence_start": 5.0,
+        "sentence_end": 7.0,
+        "sentence_duration": 2.0,
+        "window_start": 3.0,
+        "window_end": 5.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment, which shows a white bird standing on a post, and follows the instruction to provide a real-time introduction of real animals.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". That's unusual.",
+        "start": 7.0,
+        "end": 15.0,
+        "sentence_start": 7.0,
+        "sentence_end": 15.0,
+        "sentence_duration": 8.0,
+        "window_start": 5.0,
+        "window_end": 13.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'That's unusual.' does not provide any substantive information about the animals appearing in the video segment. It appears to be a filler phrase rather than a relevant response to the user's request for a real-time introduction of real animals.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "I wonder if it's safe there.",
+        "start": 16.0,
+        "end": 18.0,
+        "sentence_start": 16.0,
+        "sentence_end": 18.0,
+        "sentence_duration": 2.0,
+        "window_start": 14.0,
+        "window_end": 16.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'I wonder if it's safe there.' does not describe any real animal appearing in the current video segment. It is a filler phrase and does not align with the user's instruction.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Oh look, that's tiny shark!",
+        "start": 18.0,
+        "end": 31.0,
+        "sentence_start": 18.0,
+        "sentence_end": 31.0,
+        "sentence_duration": 13.0,
+        "window_start": 16.0,
+        "window_end": 29.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence \"Oh look, that's tiny shark!\" is not relevant to the current video segment, which shows a body of water with a small object floating on the surface. There is no indication of a shark in the scene.",
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 4,
+      "evaluated_sentences": 4,
+      "error_count": 0,
+      "relevant_sentences_count": 1,
+      "irrelevant_sentences_count": 3,
+      "score_distribution": {
+        "3_points": 1,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 5.0,
+        "total_relevant_duration": 2.0,
+        "total_irrelevant_duration": 23.0,
+        "irrelevant_duration_ratio": 0.92
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": ". That's unusual.",
+          "start": 7.0,
+          "end": 15.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "I wonder if it's safe there.",
+          "start": 16.0,
+          "end": 18.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". Oh look, that's tiny shark!",
+          "start": 18.0,
+          "end": 31.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response introduces a white bird on a wooden post, a tiny shark, and a deer. However, the presence of a tiny shark is not supported by the video content, which does not show any shark. This introduces an error in the content accuracy."
+  }
+}

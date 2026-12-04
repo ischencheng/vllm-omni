@@ -1,0 +1,115 @@
+{
+  "id": "514",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "514",
+    "split": "RTD_interaction_relation",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "She's moving her hand on the carpet, then she lifted it.",
+        "start": 6.0,
+        "end": 9.0,
+        "sentence_start": 6.0,
+        "sentence_end": 9.0,
+        "sentence_duration": 3.0,
+        "window_start": 4.0,
+        "window_end": 7.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment and follows the instruction.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Okay, now she's applying wax to her arm with a spatula.",
+        "start": 9.0,
+        "end": 16.0,
+        "sentence_start": 9.0,
+        "sentence_end": 16.0,
+        "sentence_duration": 7.0,
+        "window_start": 7.0,
+        "window_end": 14.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current action of applying wax to the arm.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "Now she's pressing the strip onto her arm.",
+        "start": 27.0,
+        "end": 29.0,
+        "sentence_start": 27.0,
+        "sentence_end": 29.0,
+        "sentence_duration": 2.0,
+        "window_start": 25.0,
+        "window_end": 27.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the action of pressing the strip onto the arm, which is the relevant activity in the current segment.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". The strip has been removed and is showing some hair stuck in it.",
+        "start": 29.0,
+        "end": 36.541,
+        "sentence_start": 29.0,
+        "sentence_end": 36.541,
+        "sentence_duration": 7.540999999999997,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 4,
+      "evaluated_sentences": 3,
+      "error_count": 1,
+      "relevant_sentences_count": 3,
+      "irrelevant_sentences_count": 0,
+      "score_distribution": {
+        "3_points": 3,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 6.0,
+        "total_relevant_duration": 12.0,
+        "total_irrelevant_duration": 0,
+        "irrelevant_duration_ratio": 0.0
+      },
+      "excluded_irrelevant_sentences": []
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response includes an error in the action sequence. It mentions 'applying wax to her arm with a spatula,' which is not shown in the video. Instead, the video shows the application of a liquid substance using a stick, likely sugar paste, rather than wax. The rest of the response aligns with the video content, but the mention of wax is incorrect."
+  }
+}

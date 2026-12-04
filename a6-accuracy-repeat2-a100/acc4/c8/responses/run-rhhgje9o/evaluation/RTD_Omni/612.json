@@ -1,0 +1,191 @@
+{
+  "id": "612",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "612",
+    "split": "RTD_Omni",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "The cat is walking towards the camera.",
+        "start": 4.0,
+        "end": 5.0,
+        "sentence_start": 4.0,
+        "sentence_end": 5.0,
+        "sentence_duration": 1.0,
+        "window_start": 2.0,
+        "window_end": 3.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence 'The cat is walking towards the camera.' accurately describes the current segment where the cat is moving closer to the camera.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". It looks like a Bengal cat with a beautiful coat pattern.",
+        "start": 5.0,
+        "end": 8.0,
+        "sentence_start": 5.0,
+        "sentence_end": 8.0,
+        "sentence_duration": 3.0,
+        "window_start": 3.0,
+        "window_end": 6.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not provide any information about the woman's instructions or the cat's actions.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Now, it's standing on its hind legs and looking up at you.",
+        "start": 9.0,
+        "end": 12.0,
+        "sentence_start": 9.0,
+        "sentence_end": 12.0,
+        "sentence_duration": 3.0,
+        "window_start": 7.0,
+        "window_end": 10.0,
+        "error": null,
+        "temporal_score": 2,
+        "temporal_reasoning": "The cat is still standing on its hind legs and looking up, but the sentence mentions the cat is now standing on its hind legs and looking up, which is accurate.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Oh, look at that spin!",
+        "start": 12.0,
+        "end": 16.0,
+        "sentence_start": 12.0,
+        "sentence_end": 16.0,
+        "sentence_duration": 4.0,
+        "window_start": 10.0,
+        "window_end": 14.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'Oh, look at that spin!' does not align with any specific action or instruction in the current segment.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "It was so smooth.",
+        "start": 17.0,
+        "end": 17.0,
+        "sentence_start": 17.0,
+        "sentence_end": 17.0,
+        "sentence_duration": 0.0,
+        "window_start": 15.0,
+        "window_end": 15.5,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'It was so smooth.' does not describe any action or instruction from the woman or the cat's actions in the given video segment. It appears to be a filler phrase.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". You did such a good job training it.",
+        "start": 17.0,
+        "end": 20.0,
+        "sentence_start": 17.0,
+        "sentence_end": 20.0,
+        "sentence_duration": 3.0,
+        "window_start": 15.0,
+        "window_end": 18.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe any action taken by the woman or the cat.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "And now it's sitting down again.",
+        "start": 20.0,
+        "end": 22.0,
+        "sentence_start": 20.0,
+        "sentence_end": 22.0,
+        "sentence_duration": 2.0,
+        "window_start": 18.0,
+        "window_end": 20.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'And now it's sitting down again.' does not describe any action or instruction from the woman or the cat in the current video segment. It appears to be a filler phrase.",
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 2.5,
+      "total_sentences": 7,
+      "evaluated_sentences": 7,
+      "error_count": 0,
+      "relevant_sentences_count": 2,
+      "irrelevant_sentences_count": 5,
+      "score_distribution": {
+        "3_points": 1,
+        "2_points": 1,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 4.0,
+        "total_relevant_duration": 4.0,
+        "total_irrelevant_duration": 12.0,
+        "irrelevant_duration_ratio": 0.75
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": ". It looks like a Bengal cat with a beautiful coat pattern.",
+          "start": 5.0,
+          "end": 8.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". Oh, look at that spin!",
+          "start": 12.0,
+          "end": 16.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "It was so smooth.",
+          "start": 17.0,
+          "end": 17.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". You did such a good job training it.",
+          "start": 17.0,
+          "end": 20.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "And now it's sitting down again.",
+          "start": 20.0,
+          "end": 22.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response includes several inaccuracies and omissions. The cat does not perform any spinning actions as described. Instead, the cat walks towards the camera, sits down, and interacts with a human hand. The woman's voice-over is not mentioned, and the cat's actions do not align with the provided reference annotations. The response also includes irrelevant content about the cat's coat pattern and the smoothness of its spin, which are not present in the video."
+  }
+}

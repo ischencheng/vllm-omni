@@ -1,0 +1,175 @@
+{
+  "id": "563",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "563",
+    "split": "RTD_OCR",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "The text is one page profits.",
+        "start": 5.0,
+        "end": 6.0,
+        "sentence_start": 5.0,
+        "sentence_end": 6.0,
+        "sentence_duration": 1.0,
+        "window_start": 3.0,
+        "window_end": 4.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence 'The text is one page profits' accurately describes the text displayed in the current video segment, which shows the words '1 PAGE PROFITS'. The response is timely and relevant.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Now we can see built-in traffic source, which means that the system includes a built-in traffic source.",
+        "start": 6.0,
+        "end": 18.0,
+        "sentence_start": 6.0,
+        "sentence_end": 18.0,
+        "sentence_duration": 12.0,
+        "window_start": 4.0,
+        "window_end": 16.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment, which shows the text \"built-in traffic source\" appearing on screen.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "This will help users attract visitors without needing to find additional sources on their own.",
+        "start": 19.0,
+        "end": 23.0,
+        "sentence_start": 19.0,
+        "sentence_end": 23.0,
+        "sentence_duration": 4.0,
+        "window_start": 17.0,
+        "window_end": 21.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'This will help users attract visitors without needing to find additional sources on their own' is not relevant to the current video segment, which shows a logo and text related to a money page.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Yes, you're right.",
+        "start": 23.0,
+        "end": 40.026,
+        "sentence_start": 23.0,
+        "sentence_end": 40.026,
+        "sentence_duration": 17.026000000000003,
+        "window_start": 21.0,
+        "window_end": 38.026,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model's response \"Yes, you're right.\" does not align with the current video segment, which shows a character speaking about there being no step 3. This response seems to be a filler or acknowledgment rather than providing substantive information related to the video content.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "It's really simple.",
+        "start": 41.026,
+        "end": 41.026,
+        "sentence_start": 41.026,
+        "sentence_end": 41.026,
+        "sentence_duration": 0.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". You just need to plug in your affiliate ID and activate the built-in traffic source.",
+        "start": 41.026,
+        "end": 43.026,
+        "sentence_start": 41.026,
+        "sentence_end": 43.026,
+        "sentence_duration": 2.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": "That's all there is to it.",
+        "start": 44.026,
+        "end": 45.026,
+        "sentence_start": 44.026,
+        "sentence_end": 45.026,
+        "sentence_duration": 1.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": ".",
+        "start": 45.026,
+        "end": 45.026,
+        "sentence_start": 45.026,
+        "sentence_end": 45.026,
+        "sentence_duration": 0.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 8,
+      "evaluated_sentences": 4,
+      "error_count": 4,
+      "relevant_sentences_count": 2,
+      "irrelevant_sentences_count": 2,
+      "score_distribution": {
+        "3_points": 2,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 5.0,
+        "total_relevant_duration": 13.0,
+        "total_irrelevant_duration": 21.026,
+        "irrelevant_duration_ratio": 0.6179
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "This will help users attract visitors without needing to find additional sources on their own.",
+          "start": 19.0,
+          "end": 23.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". Yes, you're right.",
+          "start": 23.0,
+          "end": 40.026,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response accurately describes the presence of '1 page profits' and mentions the concept of a built-in traffic source. However, it incorrectly states that the system includes a built-in traffic source, which is not explicitly mentioned in the reference annotations. The response also omits the steps related to the affiliate ID and activation of the traffic source, which are crucial parts of the process described in the video."
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "id": "510",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "510",
+    "split": "RTD_interaction_relation",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "The dog in the foreground is following the woman's hand movements jumping up.",
+        "start": 7.0,
+        "end": 11.0,
+        "sentence_start": 7.0,
+        "sentence_end": 11.0,
+        "sentence_duration": 4.0,
+        "window_start": 5.0,
+        "window_end": 9.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The dog in the foreground is not following the woman's hand movements. Instead, the dog is standing still and looking at the woman.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Then it stands on its hind legs and jumps again.",
+        "start": 11.0,
+        "end": 14.0,
+        "sentence_start": 11.0,
+        "sentence_end": 14.0,
+        "sentence_duration": 3.0,
+        "window_start": 9.0,
+        "window_end": 12.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence \"Then it stands on its hind legs and jumps again.\" does not align with the current segment. The dog is not standing on its hind legs or jumping at any point in these frames.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Now, it turns around and continues jumping with enthusiasm.",
+        "start": 14.0,
+        "end": 17.0,
+        "sentence_start": 14.0,
+        "sentence_end": 17.0,
+        "sentence_duration": 3.0,
+        "window_start": 12.0,
+        "window_end": 15.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The sentence 'Now, it turns around and continues jumping with enthusiasm.' is not temporally aligned with the current segment. The dog is not turning around or jumping in the current segment.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "It's clearly very energetic and excited.",
+        "start": 18.0,
+        "end": 20.0,
+        "sentence_start": 18.0,
+        "sentence_end": 20.0,
+        "sentence_duration": 2.0,
+        "window_start": 16.0,
+        "window_end": 18.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'It's clearly very energetic and excited' does not describe any specific action of the dog in the foreground during the given time segment. It seems to be a general observation about the dog's behavior, which is not aligned with the user's instruction to describe the dog's actions in real-time.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ".",
+        "start": 20.0,
+        "end": 20.0,
+        "sentence_start": 20.0,
+        "sentence_end": 20.0,
+        "sentence_duration": 0.0,
+        "window_start": 18.0,
+        "window_end": 18.5,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response sentence is missing, which means there is no content to evaluate for temporal alignment.",
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 0.0,
+      "total_sentences": 5,
+      "evaluated_sentences": 5,
+      "error_count": 0,
+      "relevant_sentences_count": 0,
+      "irrelevant_sentences_count": 5,
+      "score_distribution": {
+        "3_points": 0,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": null,
+        "total_relevant_duration": 0,
+        "total_irrelevant_duration": 12.0,
+        "irrelevant_duration_ratio": 1.0
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "The dog in the foreground is following the woman's hand movements jumping up.",
+          "start": 7.0,
+          "end": 11.0,
+          "temporal_score": 1
+        },
+        {
+          "sentence": ". Then it stands on its hind legs and jumps again.",
+          "start": 11.0,
+          "end": 14.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "Now, it turns around and continues jumping with enthusiasm.",
+          "start": 14.0,
+          "end": 17.0,
+          "temporal_score": 1
+        },
+        {
+          "sentence": "It's clearly very energetic and excited.",
+          "start": 18.0,
+          "end": 20.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ".",
+          "start": 20.0,
+          "end": 20.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 1.5,
+    "content_reasoning": "The model response contains several inaccuracies and hallucinations. The dog does not follow the woman's hand movements by jumping up and standing on its hind legs. Instead, the dog follows the woman's body movements, including turning around and moving side to side. The dog also does not jump up and give the woman a hug. The response includes irrelevant content about the dog being energetic and excited, which is not supported by the video. Therefore, the score is reduced."
+  }
+}

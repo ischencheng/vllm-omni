@@ -1,0 +1,157 @@
+{
+  "id": "361",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "361",
+    "split": "RTD_world_knowledge",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "Okay, the man is wearing a black and gray top.",
+        "start": 7.0,
+        "end": 10.0,
+        "sentence_start": 7.0,
+        "sentence_end": 10.0,
+        "sentence_duration": 3.0,
+        "window_start": 5.0,
+        "window_end": 8.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence does not describe the clothing types and colors worn by the people in the video.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". And then the woman appears.",
+        "start": 10.0,
+        "end": 11.0,
+        "sentence_start": 10.0,
+        "sentence_end": 11.0,
+        "sentence_duration": 1.0,
+        "window_start": 8.0,
+        "window_end": 9.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'And then the woman appears.' does not provide any relevant information about the clothing types and colors worn by the people in the video. It is a filler phrase and does not align with the user's instruction.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "She' s wearing an olive green top.",
+        "start": 11.0,
+        "end": 14.0,
+        "sentence_start": 11.0,
+        "sentence_end": 14.0,
+        "sentence_duration": 3.0,
+        "window_start": 9.0,
+        "window_end": 12.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The model correctly identifies the clothing type and color worn by the person in the current segment.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "The woman just changed into another outfit.",
+        "start": 18.0,
+        "end": 19.0,
+        "sentence_start": 18.0,
+        "sentence_end": 19.0,
+        "sentence_duration": 1.0,
+        "window_start": 16.0,
+        "window_end": 17.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence 'The woman just changed into another outfit.' does not align with the current video segment. The first frame shows a woman wearing a dark blue top with a patterned design, while the second frame shows a different person wearing a red long-sleeved shirt and blue jeans with a sunflower patch. The sentence is irrelevant to the current segment.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". She's now wearing a floral dress paired with a dark blue jacket.",
+        "start": 19.0,
+        "end": 23.0,
+        "sentence_start": 19.0,
+        "sentence_end": 23.0,
+        "sentence_duration": 4.0,
+        "window_start": 17.0,
+        "window_end": 21.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response sentence is not related to the current video segment.",
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 5,
+      "evaluated_sentences": 5,
+      "error_count": 0,
+      "relevant_sentences_count": 1,
+      "irrelevant_sentences_count": 4,
+      "score_distribution": {
+        "3_points": 1,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 11.0,
+        "total_relevant_duration": 3.0,
+        "total_irrelevant_duration": 9.0,
+        "irrelevant_duration_ratio": 0.75
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "Okay, the man is wearing a black and gray top.",
+          "start": 7.0,
+          "end": 10.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". And then the woman appears.",
+          "start": 10.0,
+          "end": 11.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "The woman just changed into another outfit.",
+          "start": 18.0,
+          "end": 19.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". She's now wearing a floral dress paired with a dark blue jacket.",
+          "start": 19.0,
+          "end": 23.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 1.5,
+    "content_reasoning": "The model response incorrectly identifies the man as wearing a black and gray top, which is not accurate based on the video. Additionally, it mentions a woman changing outfits multiple times, but the video only shows one woman who changes her top from olive green to a dark blue embellished cardigan. The model also incorrectly describes the young girl's outfit, mentioning a blue denim vest over a red long-sleeved shirt and blue jeans, which is not present in the video. The response is partially accurate but contains several errors and omissions."
+  }
+}

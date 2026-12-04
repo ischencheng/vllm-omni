@@ -1,0 +1,131 @@
+{
+  "id": "361",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "361",
+    "split": "RTD_world_knowledge",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "Okay, the man is wearing a black and gray top.",
+        "start": 8.0,
+        "end": 11.0,
+        "sentence_start": 8.0,
+        "sentence_end": 11.0,
+        "sentence_duration": 3.0,
+        "window_start": 6.0,
+        "window_end": 9.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The sentence mentions the woman's clothing, which is relevant to the video segment. However, it does not provide accurate details about the clothing types and colors.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". And then this woman is wearing a green sweater.",
+        "start": 11.0,
+        "end": 13.0,
+        "sentence_start": 11.0,
+        "sentence_end": 13.0,
+        "sentence_duration": 2.0,
+        "window_start": 9.0,
+        "window_end": 11.0,
+        "error": null,
+        "temporal_score": 2,
+        "temporal_reasoning": "The model response sentence is mostly aligned with the current segment as it describes the clothing type and color of the woman in the foreground. However, there is a minor inaccuracy as the woman's sweater appears to be olive green rather than green.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": "The girl on the sofa wears a red long-sleeved top paired with blue jeans.",
+        "start": 18.0,
+        "end": 23.0,
+        "sentence_start": 18.0,
+        "sentence_end": 23.0,
+        "sentence_duration": 5.0,
+        "window_start": 16.0,
+        "window_end": 21.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response refers to a girl on the sofa wearing a red long-sleeved top paired with blue jeans, which does not match the current video segment where a woman is speaking.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ".",
+        "start": 23.0,
+        "end": 23.0,
+        "sentence_start": 23.0,
+        "sentence_end": 23.0,
+        "sentence_duration": 0.0,
+        "window_start": 21.0,
+        "window_end": 21.5,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response sentence is empty, which means there is no content related to the current video segment. This does not align with the user's instruction to provide a real-time description of clothing types and colors.",
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 1.5,
+      "total_sentences": 4,
+      "evaluated_sentences": 4,
+      "error_count": 0,
+      "relevant_sentences_count": 2,
+      "irrelevant_sentences_count": 2,
+      "score_distribution": {
+        "3_points": 0,
+        "2_points": 1,
+        "1_point": 1,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 8.0,
+        "total_relevant_duration": 5.0,
+        "total_irrelevant_duration": 5.0,
+        "irrelevant_duration_ratio": 0.5
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "The girl on the sofa wears a red long-sleeved top paired with blue jeans.",
+          "start": 18.0,
+          "end": 23.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ".",
+          "start": 23.0,
+          "end": 23.0,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.0,
+    "content_reasoning": "The model response incorrectly identifies the man as wearing a black and gray top, which is not accurate based on the reference annotations that describe him as wearing a black, blue, and gray striped polo shirt. Additionally, the model response omits the details about the woman's attire, such as her green cardigan and pearl necklace, and the young girl's outfit, which includes a denim vest over a red long-sleeved shirt and blue jeans. The response also incorrectly mentions a girl on the sofa wearing a red long-sleeved top paired with blue jeans, which is not present in the reference annotations."
+  }
+}

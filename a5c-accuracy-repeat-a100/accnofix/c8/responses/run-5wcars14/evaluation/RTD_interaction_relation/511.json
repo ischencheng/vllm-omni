@@ -1,0 +1,187 @@
+{
+  "id": "511",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "511",
+    "split": "RTD_interaction_relation",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "The athlete in black is pushing the athlete in white towards the edge of the mat, trying to take him down.",
+        "start": 6.0,
+        "end": 10.0,
+        "sentence_start": 6.0,
+        "sentence_end": 10.0,
+        "sentence_duration": 4.0,
+        "window_start": 4.0,
+        "window_end": 8.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response sentence describes an action that occurred in a previous segment (the athlete in black taking the athlete in white down), which does not align with the current segment.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". Then he successfully took him down and pinned him to the mat.",
+        "start": 10.0,
+        "end": 14.0,
+        "sentence_start": 10.0,
+        "sentence_end": 14.0,
+        "sentence_duration": 4.0,
+        "window_start": 8.0,
+        "window_end": 12.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model's response does not align with the current segment. It mentions an action that has already occurred.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "It's a wrestling match between two athletes on the mat.",
+        "start": 19.0,
+        "end": 21.0,
+        "sentence_start": 19.0,
+        "sentence_end": 21.0,
+        "sentence_duration": 2.0,
+        "window_start": 17.0,
+        "window_end": 19.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response sentence \"It's a wrestling match between two athletes on the mat.\" is not aligned with the current video segment. The athlete in black is not performing any specific action towards the athlete in white.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". They're competing to pin each other to the ground.",
+        "start": 21.0,
+        "end": 24.0,
+        "sentence_start": 21.0,
+        "sentence_end": 24.0,
+        "sentence_duration": 3.0,
+        "window_start": 19.0,
+        "window_end": 22.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The sentence describes an action that is happening in the current segment, but it is not semantically correct as it does not describe the action of one athlete pushing the other to the ground.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "This match has ended.",
+        "start": 26.103,
+        "end": 27.103,
+        "sentence_start": 26.103,
+        "sentence_end": 27.103,
+        "sentence_duration": 1.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". The referee is standing up.",
+        "start": 27.103,
+        "end": 27.103,
+        "sentence_start": 27.103,
+        "sentence_end": 27.103,
+        "sentence_duration": 0.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": "He signaled that the match is over.",
+        "start": 28.103,
+        "end": 30.103,
+        "sentence_start": 28.103,
+        "sentence_end": 30.103,
+        "sentence_duration": 2.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": ".",
+        "start": 30.103,
+        "end": 30.103,
+        "sentence_start": 30.103,
+        "sentence_end": 30.103,
+        "sentence_duration": 0.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 0.0,
+      "total_sentences": 8,
+      "evaluated_sentences": 4,
+      "error_count": 4,
+      "relevant_sentences_count": 0,
+      "irrelevant_sentences_count": 4,
+      "score_distribution": {
+        "3_points": 0,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": null,
+        "total_relevant_duration": 0,
+        "total_irrelevant_duration": 13.0,
+        "irrelevant_duration_ratio": 1.0
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "The athlete in black is pushing the athlete in white towards the edge of the mat, trying to take him down.",
+          "start": 6.0,
+          "end": 10.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". Then he successfully took him down and pinned him to the mat.",
+          "start": 10.0,
+          "end": 14.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": "It's a wrestling match between two athletes on the mat.",
+          "start": 19.0,
+          "end": 21.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". They're competing to pin each other to the ground.",
+          "start": 21.0,
+          "end": 24.0,
+          "temporal_score": 1
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 1.5,
+    "content_reasoning": "The model response contains several inaccuracies and omissions. It incorrectly describes the athletes as 'black' and 'white,' which is not consistent with the video where the athletes are wearing different colored uniforms (one in red and one in white). Additionally, it mentions a referee signaling the end of the match, which does not align with the video where the match appears to be ongoing. The response also lacks detail about the specific moves performed by the athletes, focusing instead on general descriptions that do not match the actions shown."
+  }
+}

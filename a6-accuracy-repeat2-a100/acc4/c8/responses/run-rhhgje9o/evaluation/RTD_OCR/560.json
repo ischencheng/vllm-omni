@@ -1,0 +1,165 @@
+{
+  "id": "560",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "560",
+    "split": "RTD_OCR",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "This is soy sauce.",
+        "start": 4.0,
+        "end": 5.0,
+        "sentence_start": 4.0,
+        "sentence_end": 5.0,
+        "sentence_duration": 1.0,
+        "window_start": 2.0,
+        "window_end": 3.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The model's response 'This is soy sauce.' accurately describes the content visible on the screen during the specified video segment.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". Then this is garlic.",
+        "start": 5.0,
+        "end": 9.0,
+        "sentence_start": 5.0,
+        "sentence_end": 9.0,
+        "sentence_duration": 4.0,
+        "window_start": 3.0,
+        "window_end": 7.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The sentence \"Then this is garlic.\" does not align with the current video segment, which shows an onion, not garlic.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Now we can see that the text at the top says, this is ginger.",
+        "start": 12.0,
+        "end": 15.0,
+        "sentence_start": 12.0,
+        "sentence_end": 15.0,
+        "sentence_duration": 3.0,
+        "window_start": 10.0,
+        "window_end": 13.0,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The sentence accurately describes the current segment by mentioning the text 'This is ginger.' at the top of the screen.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". And now it's oil.",
+        "start": 15.0,
+        "end": 17.0,
+        "sentence_start": 15.0,
+        "sentence_end": 17.0,
+        "sentence_duration": 2.0,
+        "window_start": 13.0,
+        "window_end": 15.0,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model response \"And now it's oil.\" does not align with the current video segment, which shows a bottle labeled 'oil' and the text 'This is oil.'",
+        "is_relevant": 0
+      },
+      {
+        "sentence": "Right, now it's vinegar.",
+        "start": 20.0,
+        "end": 21.833,
+        "sentence_start": 20.0,
+        "sentence_end": 21.833,
+        "sentence_duration": 1.8329999999999984,
+        "window_start": 18.0,
+        "window_end": 19.833,
+        "error": null,
+        "temporal_score": 3,
+        "temporal_reasoning": "The model correctly identifies the text 'vinegar' as appearing at the top of the screen during the specified segment.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ".",
+        "start": 21.833,
+        "end": 21.833,
+        "sentence_start": 21.833,
+        "sentence_end": 21.833,
+        "sentence_duration": 0.0,
+        "window_start": 19.833,
+        "window_end": 20.333,
+        "error": null,
+        "temporal_score": 0,
+        "temporal_reasoning": "The model's response 'This is vinegar.' does not align with the current video segment, which shows a bottle labeled 'vinegar' but does not provide any text at the top of the screen.",
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 3.0,
+      "total_sentences": 6,
+      "evaluated_sentences": 6,
+      "error_count": 0,
+      "relevant_sentences_count": 3,
+      "irrelevant_sentences_count": 3,
+      "score_distribution": {
+        "3_points": 3,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 4.0,
+        "total_relevant_duration": 5.833,
+        "total_irrelevant_duration": 6.0,
+        "irrelevant_duration_ratio": 0.5071
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": ". Then this is garlic.",
+          "start": 5.0,
+          "end": 9.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ". And now it's oil.",
+          "start": 15.0,
+          "end": 17.0,
+          "temporal_score": 0
+        },
+        {
+          "sentence": ".",
+          "start": 21.833,
+          "end": 21.833,
+          "temporal_score": 0
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response includes some factual errors. It incorrectly states 'This is soy sauce' twice instead of once, and it mentions 'oil' before 'vinegar', which is not aligned with the reference annotations. Additionally, the model response omits the correct sequence of items shown in the video."
+  }
+}

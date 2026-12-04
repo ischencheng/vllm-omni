@@ -1,0 +1,90 @@
+{
+  "id": "610",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "610",
+    "split": "RTD_Omni",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "The person playing the guitar is strumming it with his right hand and pressing down on the strings.",
+        "start": 15.0,
+        "end": 18.0,
+        "sentence_start": 15.0,
+        "sentence_end": 18.0,
+        "sentence_duration": 3.0,
+        "window_start": 13.0,
+        "window_end": 16.0,
+        "error": null,
+        "temporal_score": 2,
+        "temporal_reasoning": "The response mentions the person playing the guitar, which is relevant to the current segment. However, it does not specify the hand movements as requested in the user instruction.",
+        "is_relevant": 1
+      },
+      {
+        "sentence": ". His left hand moves along the neck of the guitar changing chords as he plays.",
+        "start": 18.0,
+        "end": 22.0,
+        "sentence_start": 18.0,
+        "sentence_end": 22.0,
+        "sentence_duration": 4.0,
+        "window_start": 16.0,
+        "window_end": 20.0,
+        "error": null,
+        "temporal_score": 2,
+        "temporal_reasoning": "The sentence describes the guitarist's hand movements, which are relevant to the current segment. However, the mention of changing chords is not directly observable in the provided frames.",
+        "is_relevant": 1
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 2.0,
+      "total_sentences": 2,
+      "evaluated_sentences": 2,
+      "error_count": 0,
+      "relevant_sentences_count": 2,
+      "irrelevant_sentences_count": 0,
+      "score_distribution": {
+        "3_points": 0,
+        "2_points": 2,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": 15.0,
+        "total_relevant_duration": 7.0,
+        "total_irrelevant_duration": 0,
+        "irrelevant_duration_ratio": 0.0
+      },
+      "excluded_irrelevant_sentences": []
+    }
+  },
+  "content": {
+    "content_score": 2.5,
+    "content_reasoning": "The model response accurately describes the hand movements of the person playing the guitar, mentioning that they are strumming with their right hand and pressing down on the strings with their left hand. However, it incorrectly states that the left hand moves along the neck of the guitar, which is not consistent with typical guitar playing techniques where the left hand typically stays on the fretboard. Additionally, the response does not mention the presence of another person playing the trumpet, which is relevant to the video content."
+  }
+}

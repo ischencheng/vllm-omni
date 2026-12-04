@@ -1,0 +1,90 @@
+Tue Nov 17 05:54:05 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.57.04              KMD Version: 610.57.04     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H100 80GB HBM3          On  |   00000000:97:00.0 Off |                    0 |
+| N/A   28C    P0             69W /  700W |       4MiB /  81559MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA H100 80GB HBM3          On  |   00000000:A8:00.0 Off |                    0 |
+| N/A   28C    P0             67W /  700W |       4MiB /  81559MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+[accmain] ready=True after 507s
+[accmain] judge ready after 0s more
+[accmain] c8: {"rc": 0, "t0": 1794895352.6712308, "wall_s": 584, "sessions": 66, "stats_files": 66, "prof": []}
+  > tip: install termplotlib and gnuplot to plot the metrics
+  > Successful requests:                     66        
+  > Mean server TTFP (ms):                   515.12    
+  > Median server TTFP (ms):                 556.64    
+  > P99 server TTFP (ms):                    992.80    
+  > Mean client append TTFP (ms):            516.33    
+  > Median client append TTFP (ms):          564.24    
+  > P99 client append TTFP (ms):             995.97    
+  >     "mean_all_success": 0.3888888888888889,
+  >   "errors": [],
+[acc] ready=True after 357s
+[acc] judge ready after 0s more
+[acc] c8: {"rc": 0, "t0": 1794896306.0142891, "wall_s": 576, "sessions": 66, "stats_files": 66, "prof": []}
+  > tip: install termplotlib and gnuplot to plot the metrics
+  > Successful requests:                     66        
+  > Mean server TTFP (ms):                   548.10    
+  > Median server TTFP (ms):                 544.73    
+  > P99 server TTFP (ms):                    939.47    
+  > Mean client append TTFP (ms):            551.08    
+  > Median client append TTFP (ms):          552.67    
+  > P99 client append TTFP (ms):             931.20    
+  >     "mean_all_success": 0.19444444444444445,
+  >   "errors": [],
+{
+ "phases": [
+  {
+   "phase": "accmain",
+   "tree": "main",
+   "levels": {
+    "c8": {
+     "rc": 0,
+     "t0": 1794895352.6712308,
+     "wall_s": 584,
+     "sessions": 66,
+     "stats_files": 66,
+     "prof": []
+    }
+   },
+   "t_launch": 1794894845.245856,
+   "ready": true,
+   "startup_s": 507,
+   "t_ready": 1794895352.6151528
+  },
+  {
+   "phase": "acc",
+   "tree": "br",
+   "levels": {
+    "c8": {
+     "rc": 0,
+     "t0": 1794896306.0142891,
+     "wall_s": 576,
+     "sessions": 66,
+     "stats_files": 66,
+     "prof": []
+    }
+   },
+   "t_launch": 1794895948.7428398,
+   "ready": true,
+   "startup_s": 357,
+   "t_ready": 1794896305.973988
+  }
+ ]
+}

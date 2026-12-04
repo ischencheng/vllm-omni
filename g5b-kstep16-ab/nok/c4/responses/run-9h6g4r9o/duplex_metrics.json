@@ -1,0 +1,5732 @@
+{
+  "duplex_request_metrics": [
+    {
+      "sample_id": "0",
+      "split": "PR_correction",
+      "session_id": "0",
+      "request_index": 0,
+      "response_id": "resp-duplex-dfd475c9825b43018feb3aba7f7ecfe4-0-d73c1be0",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 377.01210200020796,
+      "ttfp_ms": 377.01210200020796,
+      "audio_generation_ms": 5058.942,
+      "audio_duration_ms": 6280.0,
+      "response_created_to_first_text_ms": 2.914,
+      "response_created_to_first_audio_ms": 2.765,
+      "tpot_ms": 19.554310961544054,
+      "client_ttfp_ms": 386.14,
+      "client_audio_generation_ms": 5442.316,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.805564,
+      "client_ttft_ms": 2.914,
+      "client_rtf": 0.866611,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 32,
+          "ttft_ms": 126.2054443359375,
+          "tpot_ms": 19.554310961544054,
+          "itls_ms": [
+            21.417430999917997,
+            20.547020000321936,
+            19.716795000022103,
+            18.895648999659898,
+            18.9636140003131,
+            16.629765999823576,
+            21.729570999923453,
+            18.920217999948363,
+            18.51565800006938,
+            19.331652999881044,
+            17.307192000316718,
+            20.450394000363303,
+            19.680986999901506,
+            19.712705000074493,
+            19.568802999856416,
+            19.94649300013407,
+            17.145184999662888,
+            20.38601899994319,
+            18.9229460002025,
+            17.111878999912733,
+            20.33668000012767,
+            20.01336800003628,
+            20.97972599995046,
+            19.84430499987866,
+            21.923839000010048,
+            20.414188999893668
+          ],
+          "inter_token_interval_ms": {
+            "count": 26,
+            "mean": 19.554,
+            "p50": 19.713,
+            "p95": 21.73,
+            "max": 21.924
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 160,
+          "ttfc_ms": 340.3923511505127,
+          "tpop_ms": 0.002986854977077908,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 32,
+        "ttft_ms": 126.2054443359375,
+        "tpot_ms": 19.554310961544054,
+        "itls_ms": [
+          21.417430999917997,
+          20.547020000321936,
+          19.716795000022103,
+          18.895648999659898,
+          18.9636140003131,
+          16.629765999823576,
+          21.729570999923453,
+          18.920217999948363,
+          18.51565800006938,
+          19.331652999881044,
+          17.307192000316718,
+          20.450394000363303,
+          19.680986999901506,
+          19.712705000074493,
+          19.568802999856416,
+          19.94649300013407,
+          17.145184999662888,
+          20.38601899994319,
+          18.9229460002025,
+          17.111878999912733,
+          20.33668000012767,
+          20.01336800003628,
+          20.97972599995046,
+          19.84430499987866,
+          21.923839000010048,
+          20.414188999893668
+        ],
+        "inter_token_interval_ms": {
+          "count": 26,
+          "mean": 19.554,
+          "p50": 19.713,
+          "p95": 21.73,
+          "max": 21.924
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "1",
+      "split": "PR_correction",
+      "session_id": "1",
+      "request_index": 0,
+      "response_id": "resp-duplex-5978083bebd14c66836453420618b6f4-0-2161d050",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 324.3192459999591,
+      "ttfp_ms": 324.3192459999591,
+      "audio_generation_ms": 6077.339,
+      "audio_duration_ms": 7920.0,
+      "response_created_to_first_text_ms": 2.379,
+      "response_created_to_first_audio_ms": 2.263,
+      "tpot_ms": 20.482008361113913,
+      "client_ttfp_ms": 332.767,
+      "client_audio_generation_ms": 6407.843,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.767341,
+      "client_ttft_ms": 2.379,
+      "client_rtf": 0.809071,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 44,
+          "ttft_ms": 91.25304222106934,
+          "tpot_ms": 20.482008361113913,
+          "itls_ms": [
+            21.014732999901753,
+            19.77232500030368,
+            20.760133999829122,
+            19.758383999942453,
+            17.398369000147795,
+            19.286554000245815,
+            18.989540999882593,
+            16.977585999939038,
+            20.610021999800665,
+            20.676939000168204,
+            20.900212000015017,
+            21.161597999707737,
+            18.771622000258503,
+            23.035027999867452,
+            21.100952999859146,
+            19.68150600032459,
+            19.898176999959105,
+            21.113474999765458,
+            20.877595000001747,
+            24.86012800000026,
+            24.411962000158383,
+            23.291000999961398,
+            22.211588000118354,
+            22.3776299999372,
+            21.39669000007416,
+            20.508335999693372,
+            17.97532399996271,
+            21.057824000308756,
+            19.965190999755578,
+            19.36268300005395,
+            17.50324200020259,
+            21.06190999984392,
+            20.607843000107096,
+            20.5373660000987,
+            21.170436999909725,
+            17.26839299999483
+          ],
+          "inter_token_interval_ms": {
+            "count": 36,
+            "mean": 20.482,
+            "p50": 20.61,
+            "p95": 24.412,
+            "max": 24.86
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 203,
+          "ttfc_ms": 288.6815071105957,
+          "tpop_ms": 0.0035680573562095904,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 44,
+        "ttft_ms": 91.25304222106934,
+        "tpot_ms": 20.482008361113913,
+        "itls_ms": [
+          21.014732999901753,
+          19.77232500030368,
+          20.760133999829122,
+          19.758383999942453,
+          17.398369000147795,
+          19.286554000245815,
+          18.989540999882593,
+          16.977585999939038,
+          20.610021999800665,
+          20.676939000168204,
+          20.900212000015017,
+          21.161597999707737,
+          18.771622000258503,
+          23.035027999867452,
+          21.100952999859146,
+          19.68150600032459,
+          19.898176999959105,
+          21.113474999765458,
+          20.877595000001747,
+          24.86012800000026,
+          24.411962000158383,
+          23.291000999961398,
+          22.211588000118354,
+          22.3776299999372,
+          21.39669000007416,
+          20.508335999693372,
+          17.97532399996271,
+          21.057824000308756,
+          19.965190999755578,
+          19.36268300005395,
+          17.50324200020259,
+          21.06190999984392,
+          20.607843000107096,
+          20.5373660000987,
+          21.170436999909725,
+          17.26839299999483
+        ],
+        "inter_token_interval_ms": {
+          "count": 36,
+          "mean": 20.482,
+          "p50": 20.61,
+          "p95": 24.412,
+          "max": 24.86
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "1",
+      "split": "PR_correction",
+      "session_id": "1",
+      "request_index": 1,
+      "response_id": "resp-duplex-5978083bebd14c66836453420618b6f4-0-fa3b79f3",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 229.66339300000982,
+      "ttfp_ms": 229.66339300000982,
+      "audio_generation_ms": 29172.563,
+      "audio_duration_ms": 36080.0,
+      "response_created_to_first_text_ms": 0.868,
+      "response_created_to_first_audio_ms": 0.811,
+      "tpot_ms": 22.127018408371736,
+      "client_ttfp_ms": 239.02,
+      "client_audio_generation_ms": 29410.773,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.808552,
+      "client_ttft_ms": 0.868,
+      "client_rtf": 0.815154,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 228,
+          "ttft_ms": 68.9077377319336,
+          "tpot_ms": 22.127018408371736,
+          "itls_ms": [
+            21.14812499985419,
+            19.958726999902865,
+            19.247527000061382,
+            17.689504999907513,
+            18.47566900005404,
+            20.516679999673215,
+            19.990993000192248,
+            17.856646999916848,
+            21.51473399999304,
+            20.395387999997183,
+            20.098359999792592,
+            20.058162000168522,
+            19.502669999837963,
+            18.96523300001718,
+            22.927830000298854,
+            21.43301599971892,
+            21.53386700001647,
+            18.535831999997754,
+            22.036316000139777,
+            21.920895000221208,
+            22.569357000065793,
+            21.18041199992149,
+            19.352754000010464,
+            28.4582459999001,
+            25.77436799992938,
+            20.853252000051725,
+            22.66407099978096,
+            24.947245000021212,
+            26.451883000390808,
+            24.87246700002288,
+            23.45193599967388,
+            20.907533999888983,
+            24.20861700011301,
+            23.193515000002662,
+            23.515569000210235,
+            26.84191899970756,
+            29.023963999861735,
+            23.447182000381872,
+            28.211254999860103,
+            22.83393400011846,
+            25.199760999839782,
+            23.676407000039035,
+            25.52329499985717,
+            26.892878000126075,
+            23.798058000011224,
+            24.83334799990189,
+            26.544590999947104,
+            25.73591700001998,
+            20.01006500040603,
+            23.28969900008815,
+            21.662291000211553,
+            23.94649699999718,
+            26.173936999839498,
+            23.080096000285266,
+            23.246043999733956,
+            28.5967940003502,
+            20.602868999958446,
+            23.833462999846233,
+            21.63280800004941,
+            25.576724000075046,
+            22.245898000164743,
+            25.277533999997104,
+            25.90629299993452,
+            24.505993999810016,
+            21.714666000207217,
+            23.85344900039854,
+            23.193957999865233,
+            23.835467000026256,
+            21.23105000009673,
+            23.050486999636632,
+            22.819130000243604,
+            21.852390999811178,
+            19.663707000290742,
+            21.970338999835803,
+            20.94122900007278,
+            18.91019499998947,
+            20.952743000179908,
+            20.601211999746738,
+            20.17840000007709,
+            20.286793000195757,
+            19.763396999678662,
+            16.466423000110808,
+            19.699385999956576,
+            19.64975200007757,
+            20.130752999648394,
+            20.810680000067805,
+            20.761786000093707,
+            19.762114000059228,
+            20.12506699975347,
+            21.174415000132285,
+            20.82947500002774,
+            18.176177999976062,
+            20.836624999901687,
+            21.433618000173738,
+            20.24761299981037,
+            24.543390000417276,
+            22.70950799993443,
+            22.855491999962396,
+            21.400117999746726,
+            23.835612000311812,
+            23.649716999898374,
+            24.016630000005534,
+            25.137934999747813,
+            22.94543000016347,
+            22.3738930003492,
+            20.648348999657173,
+            21.774010000171984,
+            20.796118999896862,
+            18.856334000247443,
+            20.12210899965794,
+            19.191293000403675,
+            16.907912999613472,
+            21.42155499996079,
+            21.694275999834645,
+            21.893172000091,
+            22.73962199978996,
+            21.43989700016391,
+            20.295500999964133,
+            22.49755999991976,
+            20.626464000088163,
+            21.97631299986824,
+            22.951591000037297,
+            20.188466000035987,
+            21.48699300005319,
+            21.442929999921034,
+            37.74191599995902,
+            24.236351000126888,
+            22.86557899969921,
+            22.032490999663423,
+            22.56510500001241,
+            20.14559500003088,
+            23.410259999764094,
+            22.024938999948063,
+            22.046652999961225,
+            20.18977800025823,
+            22.698808999848552,
+            22.835928999938915,
+            19.92767100000492,
+            20.953007999651163,
+            19.50697800020862,
+            21.279314999901544,
+            22.543602000041574,
+            21.193325000240293,
+            20.51537899978939,
+            19.66144300013184,
+            21.760940999683953,
+            21.233877000213397,
+            19.73371699978088,
+            22.171173000060662,
+            22.079240000039135,
+            22.175717999743938,
+            22.286837000137893,
+            22.148886999730166,
+            21.312750000106462,
+            21.97057200010022,
+            20.373190000100294,
+            20.71158299986564,
+            21.632138999848394,
+            21.713594000175362,
+            21.388568000020314,
+            54.21881199981726,
+            22.774586000195995,
+            21.781067000119947,
+            20.9721799997169,
+            26.02493799986405,
+            24.696466000023065,
+            22.557578000032663,
+            21.07863899982476,
+            21.939273000043613,
+            21.81812400021954,
+            21.56329299987192,
+            20.745379999880242,
+            19.211418999930174,
+            20.698111999990942,
+            21.091157000228122,
+            19.206454000141093,
+            21.010010999816586,
+            20.745981000345637,
+            20.250571999895328,
+            19.523788999777025,
+            20.14267899994593,
+            19.103088000065327,
+            20.743524999943475,
+            20.16341700027624,
+            20.992545999888534,
+            19.014179999885528,
+            20.395508000092377,
+            23.253371000009793,
+            21.941680000054475,
+            22.084805999838863,
+            19.75336600025912
+          ],
+          "inter_token_interval_ms": {
+            "count": 191,
+            "mean": 22.127,
+            "p50": 21.632,
+            "p95": 26.452,
+            "max": 54.219
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 936,
+          "ttfc_ms": 199.43523406982422,
+          "tpop_ms": 0.005245208740234375,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 228,
+        "ttft_ms": 68.9077377319336,
+        "tpot_ms": 22.127018408371736,
+        "itls_ms": [
+          21.14812499985419,
+          19.958726999902865,
+          19.247527000061382,
+          17.689504999907513,
+          18.47566900005404,
+          20.516679999673215,
+          19.990993000192248,
+          17.856646999916848,
+          21.51473399999304,
+          20.395387999997183,
+          20.098359999792592,
+          20.058162000168522,
+          19.502669999837963,
+          18.96523300001718,
+          22.927830000298854,
+          21.43301599971892,
+          21.53386700001647,
+          18.535831999997754,
+          22.036316000139777,
+          21.920895000221208,
+          22.569357000065793,
+          21.18041199992149,
+          19.352754000010464,
+          28.4582459999001,
+          25.77436799992938,
+          20.853252000051725,
+          22.66407099978096,
+          24.947245000021212,
+          26.451883000390808,
+          24.87246700002288,
+          23.45193599967388,
+          20.907533999888983,
+          24.20861700011301,
+          23.193515000002662,
+          23.515569000210235,
+          26.84191899970756,
+          29.023963999861735,
+          23.447182000381872,
+          28.211254999860103,
+          22.83393400011846,
+          25.199760999839782,
+          23.676407000039035,
+          25.52329499985717,
+          26.892878000126075,
+          23.798058000011224,
+          24.83334799990189,
+          26.544590999947104,
+          25.73591700001998,
+          20.01006500040603,
+          23.28969900008815,
+          21.662291000211553,
+          23.94649699999718,
+          26.173936999839498,
+          23.080096000285266,
+          23.246043999733956,
+          28.5967940003502,
+          20.602868999958446,
+          23.833462999846233,
+          21.63280800004941,
+          25.576724000075046,
+          22.245898000164743,
+          25.277533999997104,
+          25.90629299993452,
+          24.505993999810016,
+          21.714666000207217,
+          23.85344900039854,
+          23.193957999865233,
+          23.835467000026256,
+          21.23105000009673,
+          23.050486999636632,
+          22.819130000243604,
+          21.852390999811178,
+          19.663707000290742,
+          21.970338999835803,
+          20.94122900007278,
+          18.91019499998947,
+          20.952743000179908,
+          20.601211999746738,
+          20.17840000007709,
+          20.286793000195757,
+          19.763396999678662,
+          16.466423000110808,
+          19.699385999956576,
+          19.64975200007757,
+          20.130752999648394,
+          20.810680000067805,
+          20.761786000093707,
+          19.762114000059228,
+          20.12506699975347,
+          21.174415000132285,
+          20.82947500002774,
+          18.176177999976062,
+          20.836624999901687,
+          21.433618000173738,
+          20.24761299981037,
+          24.543390000417276,
+          22.70950799993443,
+          22.855491999962396,
+          21.400117999746726,
+          23.835612000311812,
+          23.649716999898374,
+          24.016630000005534,
+          25.137934999747813,
+          22.94543000016347,
+          22.3738930003492,
+          20.648348999657173,
+          21.774010000171984,
+          20.796118999896862,
+          18.856334000247443,
+          20.12210899965794,
+          19.191293000403675,
+          16.907912999613472,
+          21.42155499996079,
+          21.694275999834645,
+          21.893172000091,
+          22.73962199978996,
+          21.43989700016391,
+          20.295500999964133,
+          22.49755999991976,
+          20.626464000088163,
+          21.97631299986824,
+          22.951591000037297,
+          20.188466000035987,
+          21.48699300005319,
+          21.442929999921034,
+          37.74191599995902,
+          24.236351000126888,
+          22.86557899969921,
+          22.032490999663423,
+          22.56510500001241,
+          20.14559500003088,
+          23.410259999764094,
+          22.024938999948063,
+          22.046652999961225,
+          20.18977800025823,
+          22.698808999848552,
+          22.835928999938915,
+          19.92767100000492,
+          20.953007999651163,
+          19.50697800020862,
+          21.279314999901544,
+          22.543602000041574,
+          21.193325000240293,
+          20.51537899978939,
+          19.66144300013184,
+          21.760940999683953,
+          21.233877000213397,
+          19.73371699978088,
+          22.171173000060662,
+          22.079240000039135,
+          22.175717999743938,
+          22.286837000137893,
+          22.148886999730166,
+          21.312750000106462,
+          21.97057200010022,
+          20.373190000100294,
+          20.71158299986564,
+          21.632138999848394,
+          21.713594000175362,
+          21.388568000020314,
+          54.21881199981726,
+          22.774586000195995,
+          21.781067000119947,
+          20.9721799997169,
+          26.02493799986405,
+          24.696466000023065,
+          22.557578000032663,
+          21.07863899982476,
+          21.939273000043613,
+          21.81812400021954,
+          21.56329299987192,
+          20.745379999880242,
+          19.211418999930174,
+          20.698111999990942,
+          21.091157000228122,
+          19.206454000141093,
+          21.010010999816586,
+          20.745981000345637,
+          20.250571999895328,
+          19.523788999777025,
+          20.14267899994593,
+          19.103088000065327,
+          20.743524999943475,
+          20.16341700027624,
+          20.992545999888534,
+          19.014179999885528,
+          20.395508000092377,
+          23.253371000009793,
+          21.941680000054475,
+          22.084805999838863,
+          19.75336600025912
+        ],
+        "inter_token_interval_ms": {
+          "count": 191,
+          "mean": 22.127,
+          "p50": 21.632,
+          "p95": 26.452,
+          "max": 54.219
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "2",
+      "split": "PR_correction",
+      "session_id": "2",
+      "request_index": 0,
+      "response_id": "resp-duplex-21d5fdde3777418886be9e27dd2e6888-0-9d7cb33b",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 530.9154959995794,
+      "ttfp_ms": 530.9154959995794,
+      "audio_generation_ms": 8978.422,
+      "audio_duration_ms": 14080.0,
+      "response_created_to_first_text_ms": 3.675,
+      "response_created_to_first_audio_ms": 3.56,
+      "tpot_ms": 22.79525688059785,
+      "client_ttfp_ms": 541.604,
+      "client_audio_generation_ms": 9516.466,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.637672,
+      "client_ttft_ms": 3.675,
+      "client_rtf": 0.675885,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 81,
+          "ttft_ms": 143.83792877197266,
+          "tpot_ms": 22.79525688059785,
+          "itls_ms": [
+            20.150675999957457,
+            19.50549699995463,
+            20.067841000127373,
+            71.58443599973907,
+            19.58895500001745,
+            21.057824000308756,
+            19.965190999755578,
+            19.375031999970815,
+            19.803570000021864,
+            20.099827999729314,
+            20.63073700037421,
+            20.134239999606507,
+            18.807764000030147,
+            19.72149499988518,
+            19.733022999844252,
+            17.78362000004563,
+            18.365894999988086,
+            16.669289000219578,
+            20.38042200001655,
+            20.743890999710857,
+            20.136657999955787,
+            19.062926000060543,
+            20.472930000323686,
+            18.9709779997429,
+            19.87685700032671,
+            19.08970899967244,
+            16.82414900005824,
+            63.04168499991647,
+            20.649761000186118,
+            20.15696399985245,
+            20.232833000136452,
+            20.688938000148482,
+            18.371626999851287,
+            18.930125999759184,
+            18.998473999999987,
+            19.572980000248208,
+            18.588076000014553,
+            16.918583999995462,
+            23.198458000024402,
+            22.384547000001476,
+            22.0568180002374,
+            20.473175999995874,
+            71.15414700001566,
+            21.600882999791793,
+            22.9787309999665,
+            21.78220100040562,
+            20.227722999607067,
+            22.647048000180803,
+            21.41039899970565,
+            22.401489000003494,
+            22.042131000034715,
+            19.482169000184513,
+            24.339034000149695,
+            22.700913999869954,
+            19.962705000125425,
+            18.61591699980636,
+            17.80552299987903,
+            19.03097300009904,
+            60.9197580001819,
+            17.62681199988947,
+            20.284920999984024,
+            21.5794960004132,
+            18.88164699994377,
+            18.185017999712727,
+            18.514428000344196,
+            21.493044000180817,
+            18.74861999976929
+          ],
+          "inter_token_interval_ms": {
+            "count": 67,
+            "mean": 22.795,
+            "p50": 20.1,
+            "p95": 60.92,
+            "max": 71.584
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 363,
+          "ttfc_ms": 497.88546562194824,
+          "tpop_ms": 0.003804763158162435,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 81,
+        "ttft_ms": 143.83792877197266,
+        "tpot_ms": 22.79525688059785,
+        "itls_ms": [
+          20.150675999957457,
+          19.50549699995463,
+          20.067841000127373,
+          71.58443599973907,
+          19.58895500001745,
+          21.057824000308756,
+          19.965190999755578,
+          19.375031999970815,
+          19.803570000021864,
+          20.099827999729314,
+          20.63073700037421,
+          20.134239999606507,
+          18.807764000030147,
+          19.72149499988518,
+          19.733022999844252,
+          17.78362000004563,
+          18.365894999988086,
+          16.669289000219578,
+          20.38042200001655,
+          20.743890999710857,
+          20.136657999955787,
+          19.062926000060543,
+          20.472930000323686,
+          18.9709779997429,
+          19.87685700032671,
+          19.08970899967244,
+          16.82414900005824,
+          63.04168499991647,
+          20.649761000186118,
+          20.15696399985245,
+          20.232833000136452,
+          20.688938000148482,
+          18.371626999851287,
+          18.930125999759184,
+          18.998473999999987,
+          19.572980000248208,
+          18.588076000014553,
+          16.918583999995462,
+          23.198458000024402,
+          22.384547000001476,
+          22.0568180002374,
+          20.473175999995874,
+          71.15414700001566,
+          21.600882999791793,
+          22.9787309999665,
+          21.78220100040562,
+          20.227722999607067,
+          22.647048000180803,
+          21.41039899970565,
+          22.401489000003494,
+          22.042131000034715,
+          19.482169000184513,
+          24.339034000149695,
+          22.700913999869954,
+          19.962705000125425,
+          18.61591699980636,
+          17.80552299987903,
+          19.03097300009904,
+          60.9197580001819,
+          17.62681199988947,
+          20.284920999984024,
+          21.5794960004132,
+          18.88164699994377,
+          18.185017999712727,
+          18.514428000344196,
+          21.493044000180817,
+          18.74861999976929
+        ],
+        "inter_token_interval_ms": {
+          "count": 67,
+          "mean": 22.795,
+          "p50": 20.1,
+          "p95": 60.92,
+          "max": 71.584
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "3",
+      "split": "PR_correction",
+      "session_id": "3",
+      "request_index": 0,
+      "response_id": "resp-duplex-8fa35ed882874b15ba43f4e84a6f9194-0-544eed16",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 695.0957340000059,
+      "ttfp_ms": 695.0957340000059,
+      "audio_generation_ms": 751.914,
+      "audio_duration_ms": 2720.0,
+      "response_created_to_first_text_ms": 3.922,
+      "response_created_to_first_audio_ms": 3.767,
+      "tpot_ms": 19.438819099968896,
+      "client_ttfp_ms": 704.8,
+      "client_audio_generation_ms": 1452.948,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.276439,
+      "client_ttft_ms": 3.922,
+      "client_rtf": 0.534172,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 12,
+          "ttft_ms": 146.88348770141602,
+          "tpot_ms": 19.438819099968896,
+          "itls_ms": [
+            20.01336800003628,
+            20.97972599995046,
+            19.84430499987866,
+            19.42221499984953,
+            20.23519300018961,
+            19.65298499999335,
+            19.38895200009938,
+            17.070047999823146,
+            20.414188999893668,
+            17.367209999974875
+          ],
+          "inter_token_interval_ms": {
+            "count": 10,
+            "mean": 19.439,
+            "p50": 19.653,
+            "p95": 20.98,
+            "max": 20.98
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 67,
+          "ttfc_ms": 667.0973300933838,
+          "tpop_ms": 0.0021576881408691406,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 12,
+        "ttft_ms": 146.88348770141602,
+        "tpot_ms": 19.438819099968896,
+        "itls_ms": [
+          20.01336800003628,
+          20.97972599995046,
+          19.84430499987866,
+          19.42221499984953,
+          20.23519300018961,
+          19.65298499999335,
+          19.38895200009938,
+          17.070047999823146,
+          20.414188999893668,
+          17.367209999974875
+        ],
+        "inter_token_interval_ms": {
+          "count": 10,
+          "mean": 19.439,
+          "p50": 19.653,
+          "p95": 20.98,
+          "max": 20.98
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "4",
+      "split": "PR_correction",
+      "session_id": "4",
+      "request_index": 0,
+      "response_id": "resp-duplex-6db207d6720b4655873d7831acce4d09-0-488385a3",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 753.0919210003049,
+      "ttfp_ms": 753.0919210003049,
+      "audio_generation_ms": 2590.437,
+      "audio_duration_ms": 3560.0,
+      "response_created_to_first_text_ms": 1.872,
+      "response_created_to_first_audio_ms": 1.771,
+      "tpot_ms": 36.9102927646803,
+      "client_ttfp_ms": 763.577,
+      "client_audio_generation_ms": 3352.244,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.727651,
+      "client_ttft_ms": 1.872,
+      "client_rtf": 0.941642,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 21,
+          "ttft_ms": 177.89316177368164,
+          "tpot_ms": 36.9102927646803,
+          "itls_ms": [
+            47.22072799995658,
+            116.16867700013245,
+            44.195248000050924,
+            51.75449499984097,
+            70.19260000015493,
+            42.43700999995781,
+            22.039001999928587,
+            20.711398999992525,
+            42.74848899967765,
+            30.432506000124704,
+            20.706996999706462,
+            20.82067499986806,
+            20.37986400000591,
+            20.23890999998912,
+            18.32990200000495,
+            20.375778000016,
+            18.722697000157495
+          ],
+          "inter_token_interval_ms": {
+            "count": 17,
+            "mean": 36.91,
+            "p50": 22.039,
+            "p95": 116.169,
+            "max": 116.169
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 90,
+          "ttfc_ms": 708.0438137054443,
+          "tpop_ms": 0.0038909912109375,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 21,
+        "ttft_ms": 177.89316177368164,
+        "tpot_ms": 36.9102927646803,
+        "itls_ms": [
+          47.22072799995658,
+          116.16867700013245,
+          44.195248000050924,
+          51.75449499984097,
+          70.19260000015493,
+          42.43700999995781,
+          22.039001999928587,
+          20.711398999992525,
+          42.74848899967765,
+          30.432506000124704,
+          20.706996999706462,
+          20.82067499986806,
+          20.37986400000591,
+          20.23890999998912,
+          18.32990200000495,
+          20.375778000016,
+          18.722697000157495
+        ],
+        "inter_token_interval_ms": {
+          "count": 17,
+          "mean": 36.91,
+          "p50": 22.039,
+          "p95": 116.169,
+          "max": 116.169
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "5",
+      "split": "PR_correction",
+      "session_id": "5",
+      "request_index": 0,
+      "response_id": "resp-duplex-a3e6468c5b654700965e80baf0e58d28-0-432e59d6",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 449.47363099981885,
+      "ttfp_ms": 449.47363099981885,
+      "audio_generation_ms": 1806.426,
+      "audio_duration_ms": 2160.0,
+      "response_created_to_first_text_ms": 0.287,
+      "response_created_to_first_audio_ms": 0.185,
+      "tpot_ms": 27.491543076953697,
+      "client_ttfp_ms": 489.408,
+      "client_audio_generation_ms": 2295.649,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.836308,
+      "client_ttft_ms": 0.287,
+      "client_rtf": 1.0628,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 16,
+          "ttft_ms": 87.12363243103027,
+          "tpot_ms": 27.491543076953697,
+          "itls_ms": [
+            23.341439999967406,
+            28.550927999731357,
+            26.135459000215633,
+            23.306127000068955,
+            23.287466000056156,
+            21.794372999920597,
+            21.42906800008859,
+            39.07668800002284,
+            33.33547099964562,
+            27.360500000213506,
+            28.952982000191696,
+            30.85809000003792,
+            29.9614680002378
+          ],
+          "inter_token_interval_ms": {
+            "count": 13,
+            "mean": 27.491,
+            "p50": 27.361,
+            "p95": 39.077,
+            "max": 39.077
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 54,
+          "ttfc_ms": 400.00343322753906,
+          "tpop_ms": 0.01682553972516741,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 16,
+        "ttft_ms": 87.12363243103027,
+        "tpot_ms": 27.491543076953697,
+        "itls_ms": [
+          23.341439999967406,
+          28.550927999731357,
+          26.135459000215633,
+          23.306127000068955,
+          23.287466000056156,
+          21.794372999920597,
+          21.42906800008859,
+          39.07668800002284,
+          33.33547099964562,
+          27.360500000213506,
+          28.952982000191696,
+          30.85809000003792,
+          29.9614680002378
+        ],
+        "inter_token_interval_ms": {
+          "count": 13,
+          "mean": 27.491,
+          "p50": 27.361,
+          "p95": 39.077,
+          "max": 39.077
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "5",
+      "split": "PR_correction",
+      "session_id": "5",
+      "request_index": 1,
+      "response_id": "resp-duplex-a3e6468c5b654700965e80baf0e58d28-0-0750a7f7",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 416.1094950000006,
+      "ttfp_ms": 416.1094950000006,
+      "audio_generation_ms": 6960.782,
+      "audio_duration_ms": 8480.0,
+      "response_created_to_first_text_ms": 3.519,
+      "response_created_to_first_audio_ms": 3.373,
+      "tpot_ms": 31.526903064508176,
+      "client_ttfp_ms": 428.234,
+      "client_audio_generation_ms": 7385.643,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.820847,
+      "client_ttft_ms": 3.519,
+      "client_rtf": 0.870948,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 40,
+          "ttft_ms": 97.52845764160156,
+          "tpot_ms": 31.526903064508176,
+          "itls_ms": [
+            23.324293999849033,
+            24.70817800031,
+            30.242799000006926,
+            33.49077299981218,
+            21.80329500015432,
+            26.514313999996375,
+            26.17138599998725,
+            59.47671399962928,
+            22.316137000416347,
+            24.41923600008522,
+            59.42786500008879,
+            27.06397800011473,
+            23.079518000031385,
+            21.45637599960537,
+            26.071975999911956,
+            58.65212100025019,
+            27.650827999877947,
+            21.57372400006352,
+            27.221801999985473,
+            55.63591500003895,
+            20.69963799976904,
+            24.62840899988805,
+            57.53618800008553,
+            23.999252000066917,
+            22.86173799984681,
+            24.221154999850114,
+            21.15581900034158,
+            22.87242399961542,
+            32.141379000222514,
+            22.63631499999974,
+            64.28044899985252
+          ],
+          "inter_token_interval_ms": {
+            "count": 31,
+            "mean": 31.527,
+            "p50": 24.708,
+            "p95": 59.477,
+            "max": 64.28
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 218,
+          "ttfc_ms": 386.81912422180176,
+          "tpop_ms": 0.006185637580023872,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 40,
+        "ttft_ms": 97.52845764160156,
+        "tpot_ms": 31.526903064508176,
+        "itls_ms": [
+          23.324293999849033,
+          24.70817800031,
+          30.242799000006926,
+          33.49077299981218,
+          21.80329500015432,
+          26.514313999996375,
+          26.17138599998725,
+          59.47671399962928,
+          22.316137000416347,
+          24.41923600008522,
+          59.42786500008879,
+          27.06397800011473,
+          23.079518000031385,
+          21.45637599960537,
+          26.071975999911956,
+          58.65212100025019,
+          27.650827999877947,
+          21.57372400006352,
+          27.221801999985473,
+          55.63591500003895,
+          20.69963799976904,
+          24.62840899988805,
+          57.53618800008553,
+          23.999252000066917,
+          22.86173799984681,
+          24.221154999850114,
+          21.15581900034158,
+          22.87242399961542,
+          32.141379000222514,
+          22.63631499999974,
+          64.28044899985252
+        ],
+        "inter_token_interval_ms": {
+          "count": 31,
+          "mean": 31.527,
+          "p50": 24.708,
+          "p95": 59.477,
+          "max": 64.28
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "6",
+      "split": "PR_correction",
+      "session_id": "6",
+      "request_index": 0,
+      "response_id": "resp-duplex-14c0ab8e921241dbae013cf322cec221-0-eb5af6ec",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 387.5237610000113,
+      "ttfp_ms": 387.5237610000113,
+      "audio_generation_ms": 5938.768,
+      "audio_duration_ms": 7320.0,
+      "response_created_to_first_text_ms": 2.118,
+      "response_created_to_first_audio_ms": 1.939,
+      "tpot_ms": 32.511732514272545,
+      "client_ttfp_ms": 395.574,
+      "client_audio_generation_ms": 6332.402,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.811307,
+      "client_ttft_ms": 2.118,
+      "client_rtf": 0.865082,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 43,
+          "ttft_ms": 75.7143497467041,
+          "tpot_ms": 32.511732514272545,
+          "itls_ms": [
+            20.694108000043343,
+            21.156542999960948,
+            61.283997999908024,
+            21.18746199994348,
+            20.375778000016,
+            18.722697000157495,
+            23.059838999870408,
+            22.966692999943916,
+            66.99582100009138,
+            21.904787000039505,
+            20.326577000105317,
+            25.51356999993004,
+            26.48469900032069,
+            76.6439009998976,
+            25.13304700005392,
+            20.360535999770946,
+            30.315760000121372,
+            73.070185999768,
+            25.217994999820803,
+            24.399330000051123,
+            23.651107999739907,
+            74.37284100024044,
+            26.685769999858167,
+            19.15439200001856,
+            21.22905499982153,
+            24.692405000223516,
+            75.43357299982745,
+            23.518183999840403,
+            24.725840000428434,
+            48.55599799975607,
+            30.60440599983849,
+            26.892878000126075,
+            23.798058000011224,
+            25.0967019997006,
+            23.686101000294002
+          ],
+          "inter_token_interval_ms": {
+            "count": 35,
+            "mean": 32.512,
+            "p50": 24.692,
+            "p95": 75.434,
+            "max": 76.644
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 188,
+          "ttfc_ms": 343.8551425933838,
+          "tpop_ms": 0.005897722746196546,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 43,
+        "ttft_ms": 75.7143497467041,
+        "tpot_ms": 32.511732514272545,
+        "itls_ms": [
+          20.694108000043343,
+          21.156542999960948,
+          61.283997999908024,
+          21.18746199994348,
+          20.375778000016,
+          18.722697000157495,
+          23.059838999870408,
+          22.966692999943916,
+          66.99582100009138,
+          21.904787000039505,
+          20.326577000105317,
+          25.51356999993004,
+          26.48469900032069,
+          76.6439009998976,
+          25.13304700005392,
+          20.360535999770946,
+          30.315760000121372,
+          73.070185999768,
+          25.217994999820803,
+          24.399330000051123,
+          23.651107999739907,
+          74.37284100024044,
+          26.685769999858167,
+          19.15439200001856,
+          21.22905499982153,
+          24.692405000223516,
+          75.43357299982745,
+          23.518183999840403,
+          24.725840000428434,
+          48.55599799975607,
+          30.60440599983849,
+          26.892878000126075,
+          23.798058000011224,
+          25.0967019997006,
+          23.686101000294002
+        ],
+        "inter_token_interval_ms": {
+          "count": 35,
+          "mean": 32.512,
+          "p50": 24.692,
+          "p95": 75.434,
+          "max": 76.644
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "6",
+      "split": "PR_correction",
+      "session_id": "6",
+      "request_index": 1,
+      "response_id": "resp-duplex-14c0ab8e921241dbae013cf322cec221-0-d499a6fe",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 476.8916899997748,
+      "ttfp_ms": 476.8916899997748,
+      "audio_generation_ms": 873.912,
+      "audio_duration_ms": 2240.0,
+      "response_created_to_first_text_ms": 4.35,
+      "response_created_to_first_audio_ms": 4.164,
+      "tpot_ms": 27.909383909073686,
+      "client_ttfp_ms": 487.445,
+      "client_audio_generation_ms": 1357.193,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.390139,
+      "client_ttft_ms": 4.35,
+      "client_rtf": 0.60589,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 14,
+          "ttft_ms": 88.3171558380127,
+          "tpot_ms": 27.909383909073686,
+          "itls_ms": [
+            22.86173799984681,
+            24.221154999850114,
+            84.50080600005094,
+            23.819199000172375,
+            23.188842999843473,
+            21.79790399986814,
+            20.29671900027097,
+            22.38018399975772,
+            21.371322000049986,
+            22.888004000378714,
+            19.67734899972129
+          ],
+          "inter_token_interval_ms": {
+            "count": 11,
+            "mean": 27.909,
+            "p50": 22.862,
+            "p95": 84.501,
+            "max": 84.501
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 55,
+          "ttfc_ms": 453.366756439209,
+          "tpop_ms": 0.0031335013253348215,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 14,
+        "ttft_ms": 88.3171558380127,
+        "tpot_ms": 27.909383909073686,
+        "itls_ms": [
+          22.86173799984681,
+          24.221154999850114,
+          84.50080600005094,
+          23.819199000172375,
+          23.188842999843473,
+          21.79790399986814,
+          20.29671900027097,
+          22.38018399975772,
+          21.371322000049986,
+          22.888004000378714,
+          19.67734899972129
+        ],
+        "inter_token_interval_ms": {
+          "count": 11,
+          "mean": 27.909,
+          "p50": 22.862,
+          "p95": 84.501,
+          "max": 84.501
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "6",
+      "split": "PR_correction",
+      "session_id": "6",
+      "request_index": 2,
+      "response_id": "resp-duplex-14c0ab8e921241dbae013cf322cec221-0-fe138c30",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 398.490215000038,
+      "ttfp_ms": 398.490215000038,
+      "audio_generation_ms": 10239.795,
+      "audio_duration_ms": 12920.0,
+      "response_created_to_first_text_ms": 4.31,
+      "response_created_to_first_audio_ms": 4.04,
+      "tpot_ms": 23.62353877360188,
+      "client_ttfp_ms": 409.008,
+      "client_audio_generation_ms": 10644.763,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.792554,
+      "client_ttft_ms": 4.31,
+      "client_rtf": 0.823898,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 66,
+          "ttft_ms": 97.31650352478027,
+          "tpot_ms": 23.62353877360188,
+          "itls_ms": [
+            23.16196299989315,
+            22.0983460003481,
+            21.779434999643854,
+            22.16554599999654,
+            23.656938000385708,
+            19.795147999957408,
+            20.496105999882275,
+            19.38454900027864,
+            17.063309000150184,
+            20.095518000289303,
+            18.91190399965126,
+            20.772028000010323,
+            20.173240000076476,
+            17.868613000246114,
+            20.95666600007462,
+            17.339624000214826,
+            21.259936000205926,
+            20.661169000049995,
+            20.6413139999313,
+            20.888863999971363,
+            24.19811900017521,
+            17.536304999794083,
+            21.038585000042076,
+            21.48699300005319,
+            21.442929999921034,
+            22.86557899969921,
+            22.36897400007365,
+            22.637225999915245,
+            20.12814299996535,
+            38.587387000006856,
+            21.243260000119335,
+            22.032490999663423,
+            22.56510500001241,
+            43.91873700024007,
+            23.099566999917442,
+            22.698808999848552,
+            22.835928999938915,
+            46.10406100027831,
+            20.43214800005444,
+            20.953007999651163,
+            19.50697800020862,
+            45.02587400020275,
+            21.92189400011557,
+            22.171173000060662,
+            22.079240000039135,
+            44.17376899982628,
+            23.731237999982113,
+            21.010010999816586,
+            20.745981000345637,
+            20.250571999895328,
+            19.523788999777025,
+            44.598492000204715,
+            19.964971999797854
+          ],
+          "inter_token_interval_ms": {
+            "count": 53,
+            "mean": 23.624,
+            "p50": 21.26,
+            "p95": 44.598,
+            "max": 46.104
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 341,
+          "ttfc_ms": 354.3517589569092,
+          "tpop_ms": 0.005710124969482422,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 66,
+        "ttft_ms": 97.31650352478027,
+        "tpot_ms": 23.62353877360188,
+        "itls_ms": [
+          23.16196299989315,
+          22.0983460003481,
+          21.779434999643854,
+          22.16554599999654,
+          23.656938000385708,
+          19.795147999957408,
+          20.496105999882275,
+          19.38454900027864,
+          17.063309000150184,
+          20.095518000289303,
+          18.91190399965126,
+          20.772028000010323,
+          20.173240000076476,
+          17.868613000246114,
+          20.95666600007462,
+          17.339624000214826,
+          21.259936000205926,
+          20.661169000049995,
+          20.6413139999313,
+          20.888863999971363,
+          24.19811900017521,
+          17.536304999794083,
+          21.038585000042076,
+          21.48699300005319,
+          21.442929999921034,
+          22.86557899969921,
+          22.36897400007365,
+          22.637225999915245,
+          20.12814299996535,
+          38.587387000006856,
+          21.243260000119335,
+          22.032490999663423,
+          22.56510500001241,
+          43.91873700024007,
+          23.099566999917442,
+          22.698808999848552,
+          22.835928999938915,
+          46.10406100027831,
+          20.43214800005444,
+          20.953007999651163,
+          19.50697800020862,
+          45.02587400020275,
+          21.92189400011557,
+          22.171173000060662,
+          22.079240000039135,
+          44.17376899982628,
+          23.731237999982113,
+          21.010010999816586,
+          20.745981000345637,
+          20.250571999895328,
+          19.523788999777025,
+          44.598492000204715,
+          19.964971999797854
+        ],
+        "inter_token_interval_ms": {
+          "count": 53,
+          "mean": 23.624,
+          "p50": 21.26,
+          "p95": 44.598,
+          "max": 46.104
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "7",
+      "split": "PR_correction",
+      "session_id": "7",
+      "request_index": 0,
+      "response_id": "resp-duplex-7877318a30754129a68aa4a5bc20b985-0-7b9fd7b8",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 265.36452999971516,
+      "ttfp_ms": 265.36452999971516,
+      "audio_generation_ms": 4036.245,
+      "audio_duration_ms": 4320.0,
+      "response_created_to_first_text_ms": 1.436,
+      "response_created_to_first_audio_ms": 1.181,
+      "tpot_ms": 21.807775166659365,
+      "client_ttfp_ms": 272.066,
+      "client_audio_generation_ms": 4307.129,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.934316,
+      "client_ttft_ms": 1.436,
+      "client_rtf": 0.997021,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 23,
+          "ttft_ms": 73.18711280822754,
+          "tpot_ms": 21.807775166659365,
+          "itls_ms": [
+            26.163258999986283,
+            26.329257999805122,
+            23.52585900007398,
+            24.696466000023065,
+            22.557578000032663,
+            21.07863899982476,
+            21.939273000043613,
+            20.32594699994661,
+            19.708265000190295,
+            20.027174000006198,
+            17.18440600006943,
+            24.084559000129957,
+            24.75168399996619,
+            21.326395999949455,
+            21.389470000030997,
+            18.864364999899408,
+            20.380223999836744,
+            18.207131000053778
+          ],
+          "inter_token_interval_ms": {
+            "count": 18,
+            "mean": 21.808,
+            "p50": 21.326,
+            "p95": 26.329,
+            "max": 26.329
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 110,
+          "ttfc_ms": 225.33273696899414,
+          "tpop_ms": 0.0043640966000764265,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 23,
+        "ttft_ms": 73.18711280822754,
+        "tpot_ms": 21.807775166659365,
+        "itls_ms": [
+          26.163258999986283,
+          26.329257999805122,
+          23.52585900007398,
+          24.696466000023065,
+          22.557578000032663,
+          21.07863899982476,
+          21.939273000043613,
+          20.32594699994661,
+          19.708265000190295,
+          20.027174000006198,
+          17.18440600006943,
+          24.084559000129957,
+          24.75168399996619,
+          21.326395999949455,
+          21.389470000030997,
+          18.864364999899408,
+          20.380223999836744,
+          18.207131000053778
+        ],
+        "inter_token_interval_ms": {
+          "count": 18,
+          "mean": 21.808,
+          "p50": 21.326,
+          "p95": 26.329,
+          "max": 26.329
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "7",
+      "split": "PR_correction",
+      "session_id": "7",
+      "request_index": 1,
+      "response_id": "resp-duplex-7877318a30754129a68aa4a5bc20b985-0-34693621",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 361.5932940001585,
+      "ttfp_ms": 361.5932940001585,
+      "audio_generation_ms": 10861.413,
+      "audio_duration_ms": 14120.0,
+      "response_created_to_first_text_ms": 2.296,
+      "response_created_to_first_audio_ms": 2.19,
+      "tpot_ms": 21.225059079370112,
+      "client_ttfp_ms": 373.406,
+      "client_audio_generation_ms": 11232.628,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.769222,
+      "client_ttft_ms": 2.296,
+      "client_rtf": 0.795512,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 78,
+          "ttft_ms": 111.7868423461914,
+          "tpot_ms": 21.225059079370112,
+          "itls_ms": [
+            23.49088799974197,
+            20.19911100023819,
+            19.52939000011611,
+            20.219010999880993,
+            19.73877199998242,
+            18.543839999892953,
+            20.66261099980693,
+            21.379413999966346,
+            20.06696800026475,
+            22.040307999759534,
+            18.580376000045362,
+            21.491393000360404,
+            20.547992999581766,
+            20.614370000203053,
+            20.720795999750408,
+            19.882553000115877,
+            19.327575000261277,
+            19.221514000037132,
+            17.558087999987038,
+            21.7766250002569,
+            43.568336999669555,
+            21.667600000000675,
+            21.015836000060517,
+            18.79260300029273,
+            20.742069999869273,
+            20.1933610001106,
+            19.9246850002055,
+            18.62795199986067,
+            20.253017999948497,
+            16.888659999949596,
+            32.635872999890125,
+            21.78998599993065,
+            20.654653000292456,
+            19.38073400015128,
+            20.787291000033292,
+            20.80479899996135,
+            19.523369000125967,
+            18.17934900009277,
+            21.34077300024728,
+            20.580073000019183,
+            19.814127999779885,
+            20.74672600019767,
+            19.016933999864705,
+            43.22367499980828,
+            20.179279999865685,
+            20.47909900011291,
+            18.53002200004994,
+            20.626343000003544,
+            18.422283000290918,
+            33.332368999708706,
+            21.797236000111297,
+            20.772128999851702,
+            19.587872000101925,
+            21.84393800007456,
+            20.929329999944457,
+            20.123063000028196,
+            17.79496899962396,
+            20.13881399989259,
+            19.62943799981076,
+            19.608680000146705,
+            16.596419000052265,
+            22.31539200010957,
+            18.72796499992546
+          ],
+          "inter_token_interval_ms": {
+            "count": 63,
+            "mean": 21.225,
+            "p50": 20.219,
+            "p95": 32.636,
+            "max": 43.568
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 365,
+          "ttfc_ms": 331.5165042877197,
+          "tpop_ms": 0.007987022399902344,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 78,
+        "ttft_ms": 111.7868423461914,
+        "tpot_ms": 21.225059079370112,
+        "itls_ms": [
+          23.49088799974197,
+          20.19911100023819,
+          19.52939000011611,
+          20.219010999880993,
+          19.73877199998242,
+          18.543839999892953,
+          20.66261099980693,
+          21.379413999966346,
+          20.06696800026475,
+          22.040307999759534,
+          18.580376000045362,
+          21.491393000360404,
+          20.547992999581766,
+          20.614370000203053,
+          20.720795999750408,
+          19.882553000115877,
+          19.327575000261277,
+          19.221514000037132,
+          17.558087999987038,
+          21.7766250002569,
+          43.568336999669555,
+          21.667600000000675,
+          21.015836000060517,
+          18.79260300029273,
+          20.742069999869273,
+          20.1933610001106,
+          19.9246850002055,
+          18.62795199986067,
+          20.253017999948497,
+          16.888659999949596,
+          32.635872999890125,
+          21.78998599993065,
+          20.654653000292456,
+          19.38073400015128,
+          20.787291000033292,
+          20.80479899996135,
+          19.523369000125967,
+          18.17934900009277,
+          21.34077300024728,
+          20.580073000019183,
+          19.814127999779885,
+          20.74672600019767,
+          19.016933999864705,
+          43.22367499980828,
+          20.179279999865685,
+          20.47909900011291,
+          18.53002200004994,
+          20.626343000003544,
+          18.422283000290918,
+          33.332368999708706,
+          21.797236000111297,
+          20.772128999851702,
+          19.587872000101925,
+          21.84393800007456,
+          20.929329999944457,
+          20.123063000028196,
+          17.79496899962396,
+          20.13881399989259,
+          19.62943799981076,
+          19.608680000146705,
+          16.596419000052265,
+          22.31539200010957,
+          18.72796499992546
+        ],
+        "inter_token_interval_ms": {
+          "count": 63,
+          "mean": 21.225,
+          "p50": 20.219,
+          "p95": 32.636,
+          "max": 43.568
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "8",
+      "split": "PR_correction",
+      "session_id": "8",
+      "request_index": 0,
+      "response_id": "resp-duplex-40de0a4c272649ed84819ca0c6b35b98-0-df707444",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 505.46299600000566,
+      "ttfp_ms": 505.46299600000566,
+      "audio_generation_ms": 4793.099,
+      "audio_duration_ms": 6120.0,
+      "response_created_to_first_text_ms": 4.317,
+      "response_created_to_first_audio_ms": 4.132,
+      "tpot_ms": 26.04107519228959,
+      "client_ttfp_ms": 514.716,
+      "client_audio_generation_ms": 5303.684,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.783186,
+      "client_ttft_ms": 4.317,
+      "client_rtf": 0.866615,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 32,
+          "ttft_ms": 88.24968338012695,
+          "tpot_ms": 26.04107519228959,
+          "itls_ms": [
+            21.781067000119947,
+            20.9721799997169,
+            46.185553000213986,
+            55.37662699998691,
+            26.02493799986405,
+            24.696466000023065,
+            21.39732199975697,
+            21.373345000029076,
+            18.96783099982713,
+            22.26257100028306,
+            21.044928999799595,
+            21.00926499997513,
+            21.880771000269306,
+            52.72753400004149,
+            21.462042999701225,
+            20.613094000054843,
+            20.712856000045576,
+            20.536647999961133,
+            19.366323999747692,
+            21.5579859996069,
+            22.907803000180138,
+            21.337988000141195,
+            20.802630999696703,
+            50.26749600028779,
+            21.78920599999401,
+            20.013481000205502
+          ],
+          "inter_token_interval_ms": {
+            "count": 26,
+            "mean": 26.041,
+            "p50": 21.397,
+            "p95": 52.728,
+            "max": 55.377
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 156,
+          "ttfc_ms": 471.4961051940918,
+          "tpop_ms": 0.0043487548828125,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 32,
+        "ttft_ms": 88.24968338012695,
+        "tpot_ms": 26.04107519228959,
+        "itls_ms": [
+          21.781067000119947,
+          20.9721799997169,
+          46.185553000213986,
+          55.37662699998691,
+          26.02493799986405,
+          24.696466000023065,
+          21.39732199975697,
+          21.373345000029076,
+          18.96783099982713,
+          22.26257100028306,
+          21.044928999799595,
+          21.00926499997513,
+          21.880771000269306,
+          52.72753400004149,
+          21.462042999701225,
+          20.613094000054843,
+          20.712856000045576,
+          20.536647999961133,
+          19.366323999747692,
+          21.5579859996069,
+          22.907803000180138,
+          21.337988000141195,
+          20.802630999696703,
+          50.26749600028779,
+          21.78920599999401,
+          20.013481000205502
+        ],
+        "inter_token_interval_ms": {
+          "count": 26,
+          "mean": 26.041,
+          "p50": 21.397,
+          "p95": 52.728,
+          "max": 55.377
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "8",
+      "split": "PR_correction",
+      "session_id": "8",
+      "request_index": 1,
+      "response_id": "resp-duplex-40de0a4c272649ed84819ca0c6b35b98-0-1f9cc35b",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 411.0652780000237,
+      "ttfp_ms": 411.0652780000237,
+      "audio_generation_ms": 9957.397,
+      "audio_duration_ms": 16040.0,
+      "response_created_to_first_text_ms": 3.441,
+      "response_created_to_first_audio_ms": 3.305,
+      "tpot_ms": 26.581396707717012,
+      "client_ttfp_ms": 421.125,
+      "client_audio_generation_ms": 10375.218,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.620785,
+      "client_ttft_ms": 3.441,
+      "client_rtf": 0.646834,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 81,
+          "ttft_ms": 167.68693923950195,
+          "tpot_ms": 26.581396707717012,
+          "itls_ms": [
+            22.013577000052464,
+            21.047372000339237,
+            22.27373899995655,
+            21.279522999975597,
+            19.776985999669705,
+            19.98296700003266,
+            21.405966999736847,
+            43.3493720001934,
+            23.726069000076677,
+            20.997400999931415,
+            17.984907000027306,
+            42.208188000131486,
+            22.67875500001537,
+            23.424147999776324,
+            62.34920399992916,
+            21.18959300014467,
+            40.247753000130615,
+            22.13619399981326,
+            21.621051000238367,
+            21.491393000360404,
+            20.547992999581766,
+            20.614370000203053,
+            21.15046800008713,
+            18.9838989999771,
+            42.20703999999387,
+            22.55780500036053,
+            43.24122799971519,
+            20.679352000115614,
+            38.59969399991314,
+            22.774246000153653,
+            21.617320000132167,
+            32.81715499997517,
+            42.400168999847665,
+            22.311417999844707,
+            21.663878000254044,
+            32.2810039997421,
+            20.610847000170907,
+            20.654653000292456,
+            19.38073400015128,
+            19.138406999900326,
+            40.03090100013651,
+            21.76192800015997,
+            19.78181299955395,
+            43.60304600004383,
+            22.784254999805853,
+            23.477318999994168,
+            33.139326000309666,
+            20.580073000019183,
+            19.814127999779885,
+            20.74672600019767,
+            19.016933999864705,
+            42.05320200026108,
+            21.28705799987074,
+            26.124811000045156,
+            36.053923000054056,
+            43.015872000069066,
+            24.45969200016407,
+            21.525182999994286,
+            33.916601999862905,
+            20.26792700007718,
+            20.772128999851702,
+            19.587872000101925,
+            18.840177000129188,
+            40.47432600009415,
+            19.259724000221468
+          ],
+          "inter_token_interval_ms": {
+            "count": 65,
+            "mean": 26.581,
+            "p50": 21.664,
+            "p95": 43.241,
+            "max": 62.349
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 414,
+          "ttfc_ms": 375.1950263977051,
+          "tpop_ms": 0.002730277276808216,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 81,
+        "ttft_ms": 167.68693923950195,
+        "tpot_ms": 26.581396707717012,
+        "itls_ms": [
+          22.013577000052464,
+          21.047372000339237,
+          22.27373899995655,
+          21.279522999975597,
+          19.776985999669705,
+          19.98296700003266,
+          21.405966999736847,
+          43.3493720001934,
+          23.726069000076677,
+          20.997400999931415,
+          17.984907000027306,
+          42.208188000131486,
+          22.67875500001537,
+          23.424147999776324,
+          62.34920399992916,
+          21.18959300014467,
+          40.247753000130615,
+          22.13619399981326,
+          21.621051000238367,
+          21.491393000360404,
+          20.547992999581766,
+          20.614370000203053,
+          21.15046800008713,
+          18.9838989999771,
+          42.20703999999387,
+          22.55780500036053,
+          43.24122799971519,
+          20.679352000115614,
+          38.59969399991314,
+          22.774246000153653,
+          21.617320000132167,
+          32.81715499997517,
+          42.400168999847665,
+          22.311417999844707,
+          21.663878000254044,
+          32.2810039997421,
+          20.610847000170907,
+          20.654653000292456,
+          19.38073400015128,
+          19.138406999900326,
+          40.03090100013651,
+          21.76192800015997,
+          19.78181299955395,
+          43.60304600004383,
+          22.784254999805853,
+          23.477318999994168,
+          33.139326000309666,
+          20.580073000019183,
+          19.814127999779885,
+          20.74672600019767,
+          19.016933999864705,
+          42.05320200026108,
+          21.28705799987074,
+          26.124811000045156,
+          36.053923000054056,
+          43.015872000069066,
+          24.45969200016407,
+          21.525182999994286,
+          33.916601999862905,
+          20.26792700007718,
+          20.772128999851702,
+          19.587872000101925,
+          18.840177000129188,
+          40.47432600009415,
+          19.259724000221468
+        ],
+        "inter_token_interval_ms": {
+          "count": 65,
+          "mean": 26.581,
+          "p50": 21.664,
+          "p95": 43.241,
+          "max": 62.349
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "9",
+      "split": "PR_correction",
+      "session_id": "9",
+      "request_index": 0,
+      "response_id": "resp-duplex-a1d1e35bd14d4879b9a5f820586643fc-0-2f3f078d",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 357.68968499996845,
+      "ttfp_ms": 357.68968499996845,
+      "audio_generation_ms": 2027.195,
+      "audio_duration_ms": 2440.0,
+      "response_created_to_first_text_ms": 1.843,
+      "response_created_to_first_audio_ms": 1.741,
+      "tpot_ms": 28.872924076914877,
+      "client_ttfp_ms": 364.0,
+      "client_audio_generation_ms": 2389.455,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.830818,
+      "client_ttft_ms": 1.843,
+      "client_rtf": 0.979285,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 16,
+          "ttft_ms": 83.4953784942627,
+          "tpot_ms": 28.872924076914877,
+          "itls_ms": [
+            23.424147999776324,
+            62.34920399992916,
+            21.18959300014467,
+            23.49088799974197,
+            20.19911100023819,
+            21.621051000238367,
+            53.899596000064776,
+            22.600085999783914,
+            21.491393000360404,
+            20.547992999581766,
+            20.614370000203053,
+            43.24122799971519,
+            20.679352000115614
+          ],
+          "inter_token_interval_ms": {
+            "count": 13,
+            "mean": 28.873,
+            "p50": 21.621,
+            "p95": 62.349,
+            "max": 62.349
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 61,
+          "ttfc_ms": 324.94187355041504,
+          "tpop_ms": 0.0049634413285688924,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 16,
+        "ttft_ms": 83.4953784942627,
+        "tpot_ms": 28.872924076914877,
+        "itls_ms": [
+          23.424147999776324,
+          62.34920399992916,
+          21.18959300014467,
+          23.49088799974197,
+          20.19911100023819,
+          21.621051000238367,
+          53.899596000064776,
+          22.600085999783914,
+          21.491393000360404,
+          20.547992999581766,
+          20.614370000203053,
+          43.24122799971519,
+          20.679352000115614
+        ],
+        "inter_token_interval_ms": {
+          "count": 13,
+          "mean": 28.873,
+          "p50": 21.621,
+          "p95": 62.349,
+          "max": 62.349
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "10",
+      "split": "PR_correction",
+      "session_id": "10",
+      "request_index": 0,
+      "response_id": "resp-duplex-3299f7fdfb334a6590e1bfd0c335b343-0-a076a080",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 307.2421729998496,
+      "ttfp_ms": 307.2421729998496,
+      "audio_generation_ms": 2881.915,
+      "audio_duration_ms": 5080.0,
+      "response_created_to_first_text_ms": 2.771,
+      "response_created_to_first_audio_ms": 2.614,
+      "tpot_ms": 19.60485942855225,
+      "client_ttfp_ms": 316.099,
+      "client_audio_generation_ms": 3195.4,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.567306,
+      "client_ttft_ms": 2.771,
+      "client_rtf": 0.629016,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 34,
+          "ttft_ms": 55.14264106750488,
+          "tpot_ms": 19.60485942855225,
+          "itls_ms": [
+            19.436600000062754,
+            20.052932999988116,
+            20.12826000009227,
+            21.188116999837803,
+            18.20533099999011,
+            20.509281999693485,
+            19.051998000122694,
+            19.40425900011178,
+            20.39945499973328,
+            18.59695000030115,
+            16.95765099975688,
+            20.159850000254664,
+            20.708346999981586,
+            20.232832999681705,
+            18.88923300020906,
+            19.22522199993182,
+            20.170088000213582,
+            19.624602000021696,
+            20.32430999997814,
+            21.2469099997179,
+            19.31117800040738,
+            18.161871999836876,
+            20.022201999836398,
+            21.234721999917383,
+            21.25741800000469,
+            17.31874000006428,
+            19.223531000079674,
+            17.89416999963578
+          ],
+          "inter_token_interval_ms": {
+            "count": 28,
+            "mean": 19.605,
+            "p50": 19.625,
+            "p95": 21.247,
+            "max": 21.257
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 130,
+          "ttfc_ms": 267.02046394348145,
+          "tpop_ms": 0.019931793212890625,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 34,
+        "ttft_ms": 55.14264106750488,
+        "tpot_ms": 19.60485942855225,
+        "itls_ms": [
+          19.436600000062754,
+          20.052932999988116,
+          20.12826000009227,
+          21.188116999837803,
+          18.20533099999011,
+          20.509281999693485,
+          19.051998000122694,
+          19.40425900011178,
+          20.39945499973328,
+          18.59695000030115,
+          16.95765099975688,
+          20.159850000254664,
+          20.708346999981586,
+          20.232832999681705,
+          18.88923300020906,
+          19.22522199993182,
+          20.170088000213582,
+          19.624602000021696,
+          20.32430999997814,
+          21.2469099997179,
+          19.31117800040738,
+          18.161871999836876,
+          20.022201999836398,
+          21.234721999917383,
+          21.25741800000469,
+          17.31874000006428,
+          19.223531000079674,
+          17.89416999963578
+        ],
+        "inter_token_interval_ms": {
+          "count": 28,
+          "mean": 19.605,
+          "p50": 19.625,
+          "p95": 21.247,
+          "max": 21.257
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "11",
+      "split": "PR_correction",
+      "session_id": "11",
+      "request_index": 0,
+      "response_id": "resp-duplex-a91e741a72d842c495a30951f27ae31e-0-536935d9",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 457.256339000196,
+      "ttfp_ms": 457.256339000196,
+      "audio_generation_ms": 2749.239,
+      "audio_duration_ms": 4480.0,
+      "response_created_to_first_text_ms": 3.962,
+      "response_created_to_first_audio_ms": 3.78,
+      "tpot_ms": 22.019181611110778,
+      "client_ttfp_ms": 467.478,
+      "client_audio_generation_ms": 3212.936,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.613669,
+      "client_ttft_ms": 3.962,
+      "client_rtf": 0.717173,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 23,
+          "ttft_ms": 152.51779556274414,
+          "tpot_ms": 22.019181611110778,
+          "itls_ms": [
+            24.71766500002559,
+            23.414576000050147,
+            21.415669999896636,
+            22.980033000294497,
+            20.426180999947974,
+            23.123163000036584,
+            22.5555520000853,
+            22.00114399965969,
+            21.055627000350796,
+            22.935575999781577,
+            21.452647999922192,
+            19.849531000090792,
+            22.964159999901312,
+            22.704780000367464,
+            23.015370999928564,
+            19.877762999840343,
+            22.313761000077648,
+            19.5420679997369
+          ],
+          "inter_token_interval_ms": {
+            "count": 18,
+            "mean": 22.019,
+            "p50": 22.314,
+            "p95": 24.718,
+            "max": 24.718
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 114,
+          "ttfc_ms": 421.8757152557373,
+          "tpop_ms": 0.011576546563042535,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 23,
+        "ttft_ms": 152.51779556274414,
+        "tpot_ms": 22.019181611110778,
+        "itls_ms": [
+          24.71766500002559,
+          23.414576000050147,
+          21.415669999896636,
+          22.980033000294497,
+          20.426180999947974,
+          23.123163000036584,
+          22.5555520000853,
+          22.00114399965969,
+          21.055627000350796,
+          22.935575999781577,
+          21.452647999922192,
+          19.849531000090792,
+          22.964159999901312,
+          22.704780000367464,
+          23.015370999928564,
+          19.877762999840343,
+          22.313761000077648,
+          19.5420679997369
+        ],
+        "inter_token_interval_ms": {
+          "count": 18,
+          "mean": 22.019,
+          "p50": 22.314,
+          "p95": 24.718,
+          "max": 24.718
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "12",
+      "split": "PR_correction",
+      "session_id": "12",
+      "request_index": 0,
+      "response_id": "resp-duplex-fb4cdf3ea2404af8a684e23a4c5ab8f4-0-fad170dc",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 487.4752030000309,
+      "ttfp_ms": 487.4752030000309,
+      "audio_generation_ms": 2904.681,
+      "audio_duration_ms": 4000.0,
+      "response_created_to_first_text_ms": 4.217,
+      "response_created_to_first_audio_ms": 4.033,
+      "tpot_ms": 28.89132173684055,
+      "client_ttfp_ms": 499.261,
+      "client_audio_generation_ms": 3399.909,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.72617,
+      "client_ttft_ms": 4.217,
+      "client_rtf": 0.849977,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 23,
+          "ttft_ms": 142.7626609802246,
+          "tpot_ms": 28.89132173684055,
+          "itls_ms": [
+            55.697694000173215,
+            19.757327999741392,
+            21.424620000288996,
+            20.91121400007978,
+            21.246771999813063,
+            21.312270000180433,
+            19.363113999588677,
+            58.47154599996429,
+            22.437028999775066,
+            22.677242000099795,
+            21.083207000174298,
+            18.436731999827316,
+            58.62295899987657,
+            22.815520000222023,
+            21.97147600008975,
+            21.09100600000602,
+            19.00723700009621,
+            62.07672799973807,
+            20.531419000235474
+          ],
+          "inter_token_interval_ms": {
+            "count": 19,
+            "mean": 28.891,
+            "p50": 21.312,
+            "p95": 62.077,
+            "max": 62.077
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 101,
+          "ttfc_ms": 457.9613208770752,
+          "tpop_ms": 0.007954510775479403,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 23,
+        "ttft_ms": 142.7626609802246,
+        "tpot_ms": 28.89132173684055,
+        "itls_ms": [
+          55.697694000173215,
+          19.757327999741392,
+          21.424620000288996,
+          20.91121400007978,
+          21.246771999813063,
+          21.312270000180433,
+          19.363113999588677,
+          58.47154599996429,
+          22.437028999775066,
+          22.677242000099795,
+          21.083207000174298,
+          18.436731999827316,
+          58.62295899987657,
+          22.815520000222023,
+          21.97147600008975,
+          21.09100600000602,
+          19.00723700009621,
+          62.07672799973807,
+          20.531419000235474
+        ],
+        "inter_token_interval_ms": {
+          "count": 19,
+          "mean": 28.891,
+          "p50": 21.312,
+          "p95": 62.077,
+          "max": 62.077
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "133",
+      "split": "PR_event_reminder",
+      "session_id": "133",
+      "request_index": 0,
+      "response_id": "resp-duplex-b02c1bbe162443cd8e9112451206058a-0-234b54c0",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 337.2528869999769,
+      "ttfp_ms": 337.2528869999769,
+      "audio_generation_ms": 891.213,
+      "audio_duration_ms": 1680.0,
+      "response_created_to_first_text_ms": 0.724,
+      "response_created_to_first_audio_ms": 0.604,
+      "tpot_ms": 19.82588483338077,
+      "client_ttfp_ms": 351.823,
+      "client_audio_generation_ms": 1242.431,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.530484,
+      "client_ttft_ms": 0.724,
+      "client_rtf": 0.739542,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 8,
+          "ttft_ms": 93.63079071044922,
+          "tpot_ms": 19.82588483338077,
+          "itls_ms": [
+            20.749356000123953,
+            20.85033499997735,
+            20.27348299998266,
+            17.465402000198083,
+            21.43776999992042,
+            18.17896300008215
+          ],
+          "inter_token_interval_ms": {
+            "count": 6,
+            "mean": 19.826,
+            "p50": 20.273,
+            "p95": 21.438,
+            "max": 21.438
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 41,
+          "ttfc_ms": 308.60447883605957,
+          "tpop_ms": 0.006965228489467076,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 8,
+        "ttft_ms": 93.63079071044922,
+        "tpot_ms": 19.82588483338077,
+        "itls_ms": [
+          20.749356000123953,
+          20.85033499997735,
+          20.27348299998266,
+          17.465402000198083,
+          21.43776999992042,
+          18.17896300008215
+        ],
+        "inter_token_interval_ms": {
+          "count": 6,
+          "mean": 19.826,
+          "p50": 20.273,
+          "p95": 21.438,
+          "max": 21.438
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "133",
+      "split": "PR_event_reminder",
+      "session_id": "133",
+      "request_index": 1,
+      "response_id": "resp-duplex-b02c1bbe162443cd8e9112451206058a-0-c8764501",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 286.698129999877,
+      "ttfp_ms": 286.698129999877,
+      "audio_generation_ms": 2892.501,
+      "audio_duration_ms": 4520.0,
+      "response_created_to_first_text_ms": 1.613,
+      "response_created_to_first_audio_ms": 1.522,
+      "tpot_ms": 20.857937952401006,
+      "client_ttfp_ms": 294.017,
+      "client_audio_generation_ms": 3184.996,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.639934,
+      "client_ttft_ms": 1.613,
+      "client_rtf": 0.704645,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 27,
+          "ttft_ms": 92.96774864196777,
+          "tpot_ms": 20.857937952401006,
+          "itls_ms": [
+            22.714293000262842,
+            21.99087700000746,
+            21.410202999959438,
+            20.65681299973221,
+            23.526023000158602,
+            22.78167399981612,
+            21.58151399999042,
+            20.052688000305352,
+            20.99932000010085,
+            20.345609999822045,
+            20.525606000319385,
+            19.981259999894974,
+            20.194515000184765,
+            19.92810499996267,
+            20.740795000165235,
+            19.04947999992146,
+            21.094210000228486,
+            20.473543999742105,
+            19.233168000027945,
+            21.27003199984756,
+            19.46696699997119
+          ],
+          "inter_token_interval_ms": {
+            "count": 21,
+            "mean": 20.858,
+            "p50": 20.657,
+            "p95": 22.782,
+            "max": 23.526
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 116,
+          "ttfc_ms": 255.93304634094238,
+          "tpop_ms": 0.05078315734863281,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 27,
+        "ttft_ms": 92.96774864196777,
+        "tpot_ms": 20.857937952401006,
+        "itls_ms": [
+          22.714293000262842,
+          21.99087700000746,
+          21.410202999959438,
+          20.65681299973221,
+          23.526023000158602,
+          22.78167399981612,
+          21.58151399999042,
+          20.052688000305352,
+          20.99932000010085,
+          20.345609999822045,
+          20.525606000319385,
+          19.981259999894974,
+          20.194515000184765,
+          19.92810499996267,
+          20.740795000165235,
+          19.04947999992146,
+          21.094210000228486,
+          20.473543999742105,
+          19.233168000027945,
+          21.27003199984756,
+          19.46696699997119
+        ],
+        "inter_token_interval_ms": {
+          "count": 21,
+          "mean": 20.858,
+          "p50": 20.657,
+          "p95": 22.782,
+          "max": 23.526
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "134",
+      "split": "PR_event_reminder",
+      "session_id": "134",
+      "request_index": 0,
+      "response_id": "resp-duplex-3ae889ae4b374b0a865568c9dc793d19-0-4410ea9f",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 403.29324300000735,
+      "ttfp_ms": 403.29324300000735,
+      "audio_generation_ms": 2848.659,
+      "audio_duration_ms": 3800.0,
+      "response_created_to_first_text_ms": 4.296,
+      "response_created_to_first_audio_ms": 4.113,
+      "tpot_ms": 20.734636571411276,
+      "client_ttfp_ms": 413.722,
+      "client_audio_generation_ms": 3258.268,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.749647,
+      "client_ttft_ms": 4.296,
+      "client_rtf": 0.857439,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 26,
+          "ttft_ms": 114.21680450439453,
+          "tpot_ms": 20.734636571411276,
+          "itls_ms": [
+            21.10648100006074,
+            18.170141999689804,
+            21.810134000133985,
+            19.79722399983075,
+            20.535492999897542,
+            19.33978900024158,
+            21.99535999989166,
+            21.62462099977347,
+            19.13695200028087,
+            23.188742000002094,
+            21.961930000088614,
+            20.819849999952567,
+            20.309087999976327,
+            19.34642200012604,
+            21.880842999962624,
+            22.887701999934507,
+            20.481779999954597,
+            20.69834299982176,
+            19.11654500008808,
+            21.67174399983196,
+            19.548183000097197
+          ],
+          "inter_token_interval_ms": {
+            "count": 21,
+            "mean": 20.735,
+            "p50": 20.698,
+            "p95": 22.888,
+            "max": 23.189
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 97,
+          "ttfc_ms": 187.7114772796631,
+          "tpop_ms": 0.007836023966471354,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 26,
+        "ttft_ms": 114.21680450439453,
+        "tpot_ms": 20.734636571411276,
+        "itls_ms": [
+          21.10648100006074,
+          18.170141999689804,
+          21.810134000133985,
+          19.79722399983075,
+          20.535492999897542,
+          19.33978900024158,
+          21.99535999989166,
+          21.62462099977347,
+          19.13695200028087,
+          23.188742000002094,
+          21.961930000088614,
+          20.819849999952567,
+          20.309087999976327,
+          19.34642200012604,
+          21.880842999962624,
+          22.887701999934507,
+          20.481779999954597,
+          20.69834299982176,
+          19.11654500008808,
+          21.67174399983196,
+          19.548183000097197
+        ],
+        "inter_token_interval_ms": {
+          "count": 21,
+          "mean": 20.735,
+          "p50": 20.698,
+          "p95": 22.888,
+          "max": 23.189
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "134",
+      "split": "PR_event_reminder",
+      "session_id": "134",
+      "request_index": 1,
+      "response_id": "resp-duplex-3ae889ae4b374b0a865568c9dc793d19-0-a24f8a92",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 356.2387669999225,
+      "ttfp_ms": 356.2387669999225,
+      "audio_generation_ms": 4021.861,
+      "audio_duration_ms": 4640.0,
+      "response_created_to_first_text_ms": 2.915,
+      "response_created_to_first_audio_ms": 2.766,
+      "tpot_ms": 23.217611368421018,
+      "client_ttfp_ms": 366.75,
+      "client_audio_generation_ms": 4385.846,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.86678,
+      "client_ttft_ms": 2.915,
+      "client_rtf": 0.945225,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 24,
+          "ttft_ms": 136.93618774414062,
+          "tpot_ms": 23.217611368421018,
+          "itls_ms": [
+            22.863478000090254,
+            22.356543999649148,
+            20.909767000375723,
+            19.347134999861737,
+            21.76909199988586,
+            22.248355000101583,
+            18.923072000234242,
+            22.201743999630708,
+            20.97088700020322,
+            21.744589999798336,
+            21.581090000381664,
+            21.07386099987707,
+            18.66944399989734,
+            22.366879999935918,
+            21.933737999916048,
+            19.50591600007101,
+            18.221397000161232,
+            63.20987600020089,
+            21.237749999727384
+          ],
+          "inter_token_interval_ms": {
+            "count": 19,
+            "mean": 23.218,
+            "p50": 21.581,
+            "p95": 63.21,
+            "max": 63.21
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 118,
+          "ttfc_ms": 328.0205726623535,
+          "tpop_ms": 0.0040304093133835565,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 24,
+        "ttft_ms": 136.93618774414062,
+        "tpot_ms": 23.217611368421018,
+        "itls_ms": [
+          22.863478000090254,
+          22.356543999649148,
+          20.909767000375723,
+          19.347134999861737,
+          21.76909199988586,
+          22.248355000101583,
+          18.923072000234242,
+          22.201743999630708,
+          20.97088700020322,
+          21.744589999798336,
+          21.581090000381664,
+          21.07386099987707,
+          18.66944399989734,
+          22.366879999935918,
+          21.933737999916048,
+          19.50591600007101,
+          18.221397000161232,
+          63.20987600020089,
+          21.237749999727384
+        ],
+        "inter_token_interval_ms": {
+          "count": 19,
+          "mean": 23.218,
+          "p50": 21.581,
+          "p95": 63.21,
+          "max": 63.21
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "134",
+      "split": "PR_event_reminder",
+      "session_id": "134",
+      "request_index": 2,
+      "response_id": "resp-duplex-3ae889ae4b374b0a865568c9dc793d19-0-c5fa35f5",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 412.4659740000425,
+      "ttfp_ms": 412.4659740000425,
+      "audio_generation_ms": 4821.407,
+      "audio_duration_ms": 7560.0,
+      "response_created_to_first_text_ms": 6.307,
+      "response_created_to_first_audio_ms": 4.242,
+      "tpot_ms": 22.471743558124345,
+      "client_ttfp_ms": 423.282,
+      "client_audio_generation_ms": 5240.446,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.637752,
+      "client_ttft_ms": 6.307,
+      "client_rtf": 0.693181,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 51,
+          "ttft_ms": 54.45599555969238,
+          "tpot_ms": 22.471743558124345,
+          "itls_ms": [
+            21.540914000070188,
+            41.411839999909716,
+            21.478697000020475,
+            21.72872599976472,
+            21.794265000153246,
+            21.719984999890585,
+            22.391543999674468,
+            21.649240999977337,
+            20.724353000332485,
+            19.712887999958184,
+            20.43340000000171,
+            21.120967000115343,
+            19.446365999556292,
+            21.68549499992878,
+            42.753657000048406,
+            20.719216000088636,
+            21.9266509998306,
+            19.404250000206957,
+            22.22156100015127,
+            33.24474700002611,
+            19.764897999721143,
+            20.641478000015923,
+            21.0459949998949,
+            19.94407600022896,
+            18.621303000145417,
+            20.557496000037645,
+            21.426736999728746,
+            20.43000999992728,
+            20.559944000069663,
+            18.089724000219576,
+            23.717468000086228,
+            36.30401000009442,
+            23.756926999794814,
+            23.335861000305158,
+            20.562829999562382,
+            20.34982899976967,
+            20.585579999988113,
+            20.78522800002247,
+            20.292375000281027,
+            21.837563999724807,
+            18.551017999925534,
+            20.209543999953894,
+            17.806315000143513
+          ],
+          "inter_token_interval_ms": {
+            "count": 43,
+            "mean": 22.472,
+            "p50": 20.785,
+            "p95": 36.304,
+            "max": 42.754
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 194,
+          "ttfc_ms": 367.8462505340576,
+          "tpop_ms": 0.008742014567057291,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 51,
+        "ttft_ms": 54.45599555969238,
+        "tpot_ms": 22.471743558124345,
+        "itls_ms": [
+          21.540914000070188,
+          41.411839999909716,
+          21.478697000020475,
+          21.72872599976472,
+          21.794265000153246,
+          21.719984999890585,
+          22.391543999674468,
+          21.649240999977337,
+          20.724353000332485,
+          19.712887999958184,
+          20.43340000000171,
+          21.120967000115343,
+          19.446365999556292,
+          21.68549499992878,
+          42.753657000048406,
+          20.719216000088636,
+          21.9266509998306,
+          19.404250000206957,
+          22.22156100015127,
+          33.24474700002611,
+          19.764897999721143,
+          20.641478000015923,
+          21.0459949998949,
+          19.94407600022896,
+          18.621303000145417,
+          20.557496000037645,
+          21.426736999728746,
+          20.43000999992728,
+          20.559944000069663,
+          18.089724000219576,
+          23.717468000086228,
+          36.30401000009442,
+          23.756926999794814,
+          23.335861000305158,
+          20.562829999562382,
+          20.34982899976967,
+          20.585579999988113,
+          20.78522800002247,
+          20.292375000281027,
+          21.837563999724807,
+          18.551017999925534,
+          20.209543999953894,
+          17.806315000143513
+        ],
+        "inter_token_interval_ms": {
+          "count": 43,
+          "mean": 22.472,
+          "p50": 20.785,
+          "p95": 36.304,
+          "max": 42.754
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "135",
+      "split": "PR_event_reminder",
+      "session_id": "135",
+      "request_index": 0,
+      "response_id": "resp-duplex-bd8795634d8d44fd9335223b5b4fcd05-0-f5fbc0ac",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 286.10019500001727,
+      "ttfp_ms": 286.10019500001727,
+      "audio_generation_ms": 7087.947,
+      "audio_duration_ms": 7440.0,
+      "response_created_to_first_text_ms": 1.08,
+      "response_created_to_first_audio_ms": 1.012,
+      "tpot_ms": 20.276795909081336,
+      "client_ttfp_ms": 292.242,
+      "client_audio_generation_ms": 7379.177,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.952681,
+      "client_ttft_ms": 1.08,
+      "client_rtf": 0.991825,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 41,
+          "ttft_ms": 130.77068328857422,
+          "tpot_ms": 20.276795909081336,
+          "itls_ms": [
+            20.821985000111454,
+            20.333653999841772,
+            18.231504000141285,
+            19.338977000188606,
+            18.509022999751323,
+            21.193710999796167,
+            20.123561000218615,
+            21.39174900003127,
+            19.083123999735108,
+            20.748233999711374,
+            21.10221700013426,
+            19.527907999872696,
+            20.5562920000375,
+            20.18869400035328,
+            18.45914299974538,
+            22.29275299987421,
+            21.47881500013682,
+            21.607458999824303,
+            21.759648000170273,
+            21.193190999838407,
+            22.26010899994435,
+            19.181097999990016,
+            20.962142999906064,
+            19.780103000357485,
+            19.755190999603656,
+            19.39259100026902,
+            21.10747300002913,
+            19.713334999778453,
+            19.37451100002363,
+            21.23466000011831,
+            19.245056000272598,
+            20.676898000147048,
+            18.509454999730224
+          ],
+          "inter_token_interval_ms": {
+            "count": 33,
+            "mean": 20.277,
+            "p50": 20.334,
+            "p95": 22.26,
+            "max": 22.293
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 191,
+          "ttfc_ms": 246.36554718017578,
+          "tpop_ms": 0.003797036630135995,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 41,
+        "ttft_ms": 130.77068328857422,
+        "tpot_ms": 20.276795909081336,
+        "itls_ms": [
+          20.821985000111454,
+          20.333653999841772,
+          18.231504000141285,
+          19.338977000188606,
+          18.509022999751323,
+          21.193710999796167,
+          20.123561000218615,
+          21.39174900003127,
+          19.083123999735108,
+          20.748233999711374,
+          21.10221700013426,
+          19.527907999872696,
+          20.5562920000375,
+          20.18869400035328,
+          18.45914299974538,
+          22.29275299987421,
+          21.47881500013682,
+          21.607458999824303,
+          21.759648000170273,
+          21.193190999838407,
+          22.26010899994435,
+          19.181097999990016,
+          20.962142999906064,
+          19.780103000357485,
+          19.755190999603656,
+          19.39259100026902,
+          21.10747300002913,
+          19.713334999778453,
+          19.37451100002363,
+          21.23466000011831,
+          19.245056000272598,
+          20.676898000147048,
+          18.509454999730224
+        ],
+        "inter_token_interval_ms": {
+          "count": 33,
+          "mean": 20.277,
+          "p50": 20.334,
+          "p95": 22.26,
+          "max": 22.293
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_id": "135",
+      "split": "PR_event_reminder",
+      "session_id": "135",
+      "request_index": 1,
+      "response_id": "resp-duplex-bd8795634d8d44fd9335223b5b4fcd05-0-a7a535c1",
+      "source": "server_request_start_and_client_receive",
+      "measurement_origin": {
+        "ttft": "accepted native-append start to first non-empty text output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFT",
+        "ttfp": "accepted native-append start to first audio output; pending turns keep the latest append before first output, so overlapping user speech shortens TTFP",
+        "tpot": "Stage-0 engine mean time per output token",
+        "rtf": "response.created client receive to last audio packet divided by emitted audio duration",
+        "client_ttft": "response.created client receive to first non-empty text delta; includes server prompt preparation and engine submission when they follow response creation, as in Qwen3-Omni"
+      },
+      "ttft_ms": 367.9645189999974,
+      "ttfp_ms": 367.9645189999974,
+      "audio_generation_ms": 3127.915,
+      "audio_duration_ms": 6520.0,
+      "response_created_to_first_text_ms": 3.902,
+      "response_created_to_first_audio_ms": 3.733,
+      "tpot_ms": 21.62157874073711,
+      "client_ttfp_ms": 378.658,
+      "client_audio_generation_ms": 3502.84,
+      "client_measurement_origin": {
+        "ttfp": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to first audio packet",
+        "rtf": "last input_audio_buffer.append client send before this response.created receive (after the previous response.created receive or after_s) to last audio packet divided by emitted audio duration"
+      },
+      "rtf": 0.479742,
+      "client_ttft_ms": 3.902,
+      "client_rtf": 0.537245,
+      "stages": {
+        "0": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "text",
+          "output_token_count": 32,
+          "ttft_ms": 98.12402725219727,
+          "tpot_ms": 21.62157874073711,
+          "itls_ms": [
+            21.1879050002608,
+            22.214686000097572,
+            22.581118999823957,
+            20.781340999747044,
+            18.572270000277058,
+            22.344647999943845,
+            21.300351999798295,
+            22.484979000182648,
+            18.43264699982683,
+            21.88134000016362,
+            21.390603999861924,
+            21.13431899988427,
+            20.213369999964925,
+            21.094579999953567,
+            20.058713000253192,
+            21.120657999745163,
+            21.112386000368133,
+            18.278994999946008,
+            21.72872599976472,
+            21.794265000153246,
+            21.719984999890585,
+            35.2271000001565,
+            21.75595200014868,
+            22.391543999674468,
+            21.649240999977337,
+            21.9266509998306,
+            19.404250000206957
+          ],
+          "inter_token_interval_ms": {
+            "count": 27,
+            "mean": 21.622,
+            "p50": 21.391,
+            "p95": 22.581,
+            "max": 35.227
+          }
+        },
+        "1": {
+          "source": "engine_stage_metrics",
+          "output_unit_type": "stream",
+          "output_unit_count": 165,
+          "ttfc_ms": 351.06348991394043,
+          "tpop_ms": 0.0014503796895345051,
+          "icls_ms": [],
+          "inter_chunk_interval_ms": {
+            "count": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "stage0_tokens": {
+        "source": "engine_stage_metrics",
+        "output_unit_type": "text",
+        "output_token_count": 32,
+        "ttft_ms": 98.12402725219727,
+        "tpot_ms": 21.62157874073711,
+        "itls_ms": [
+          21.1879050002608,
+          22.214686000097572,
+          22.581118999823957,
+          20.781340999747044,
+          18.572270000277058,
+          22.344647999943845,
+          21.300351999798295,
+          22.484979000182648,
+          18.43264699982683,
+          21.88134000016362,
+          21.390603999861924,
+          21.13431899988427,
+          20.213369999964925,
+          21.094579999953567,
+          20.058713000253192,
+          21.120657999745163,
+          21.112386000368133,
+          18.278994999946008,
+          21.72872599976472,
+          21.794265000153246,
+          21.719984999890585,
+          35.2271000001565,
+          21.75595200014868,
+          22.391543999674468,
+          21.649240999977337,
+          21.9266509998306,
+          19.404250000206957
+        ],
+        "inter_token_interval_ms": {
+          "count": 27,
+          "mean": 21.622,
+          "p50": 21.391,
+          "p95": 22.581,
+          "max": 35.227
+        }
+      },
+      "busy_rtf": null,
+      "stall_ratio": null,
+      "server_generation_ms": null,
+      "server_turn_span_ms": null,
+      "server_stall_ms": null,
+      "server_audio_ms": null,
+      "server_stats_final": false,
+      "server_missing_stage_ids": [
+        2
+      ],
+      "server_stage_ids": [
+        0,
+        1
+      ]
+    }
+  ],
+  "duplex_session_metrics": [
+    {
+      "sample_id": "0",
+      "split": "PR_correction",
+      "session_id": "0",
+      "audio_turn_count": 1,
+      "ttft_ms": {
+        "count": 1,
+        "mean": 377.012,
+        "p50": 377.012,
+        "p99": 377.012
+      },
+      "ttfp_ms": {
+        "count": 1,
+        "mean": 377.012,
+        "p50": 377.012,
+        "p99": 377.012
+      },
+      "rtf": {
+        "count": 1,
+        "mean": 0.805564,
+        "p50": 0.805564,
+        "p99": 0.805564
+      },
+      "client_ttfp_ms": {
+        "count": 1,
+        "mean": 386.14,
+        "p50": 386.14,
+        "p99": 386.14
+      },
+      "client_rtf": {
+        "count": 1,
+        "mean": 0.866611,
+        "p50": 0.866611,
+        "p99": 0.866611
+      },
+      "server_stats_final_count": 0,
+      "tpot_ms": {
+        "count": 1,
+        "mean": 19.554,
+        "p50": 19.554,
+        "p99": 19.554
+      },
+      "stages": {
+        "0": {
+          "ttft_ms": {
+            "count": 1,
+            "mean": 126.205,
+            "p50": 126.205,
+            "p99": 126.205
+          },
+          "tpot_ms": {
+            "count": 1,
+            "mean": 19.554,
+            "p50": 19.554,
+            "p99": 19.554
+          }
+        },
+        "1": {
+          "ttfc_ms": {
+            "count": 1,
+            "mean": 340.392,
+            "p50": 340.392,
+            "p99": 340.392
+          },
+          "tpop_ms": {
+            "count": 1,
+            "mean": 0.003,
+            "p50": 0.003,
+            "p99": 0.003
+          }
+        }
+      },
+      "client_ttft_ms": {
+        "count": 1,
+        "mean": 2.914,
+        "p50": 2.914,
+        "p99": 2.914
+      },
+      "stream_ttft_ms": 15395.236,
+      "stream_ttfp_ms": 15395.087,
+      "stream_rtf": 3.256571,
+      "stream_audio_generation_ms": 20451.263,
+      "stream_audio_duration_ms": 6280.0,
+      "stream_measurement_origin": {
+        "ttft": "input stream start to first non-empty text delta",
+        "ttfp": "input stream start to first audio packet",
+        "rtf": "input stream start-to-last-audio receive time divided by total emitted audio duration; includes concurrent realtime input"
+      }
+    },
+    {
+      "sample_id": "1",
+      "split": "PR_correction",
+      "session_id": "1",
+      "audio_turn_count": 2,
+      "ttft_ms": {
+        "count": 2,
+        "mean": 276.991,
+        "p50": 229.663,
+        "p99": 324.319
+      },
+      "ttfp_ms": {
+        "count": 2,
+        "mean": 276.991,
+        "p50": 229.663,
+        "p99": 324.319
+      },
+      "rtf": {
+        "count": 2,
+        "mean": 0.787947,
+        "p50": 0.767341,
+        "p99": 0.808552
+      },
+      "client_ttfp_ms": {
+        "count": 2,
+        "mean": 285.894,
+        "p50": 239.02,
+        "p99": 332.767
+      },
+      "client_rtf": {
+        "count": 2,
+        "mean": 0.812113,
+        "p50": 0.809071,
+        "p99": 0.815154
+      },
+      "server_stats_final_count": 0,
+      "tpot_ms": {
+        "count": 2,
+        "mean": 21.305,
+        "p50": 20.482,
+        "p99": 22.127
+      },
+      "stages": {
+        "0": {
+          "ttft_ms": {
+            "count": 2,
+            "mean": 80.08,
+            "p50": 68.908,
+            "p99": 91.253
+          },
+          "tpot_ms": {
+            "count": 2,
+            "mean": 21.305,
+            "p50": 20.482,
+            "p99": 22.127
+          }
+        },
+        "1": {
+          "ttfc_ms": {
+            "count": 2,
+            "mean": 244.058,
+            "p50": 199.435,
+            "p99": 288.682
+          },
+          "tpop_ms": {
+            "count": 2,
+            "mean": 0.004,
+            "p50": 0.004,
+            "p99": 0.005
+          }
+        }
+      },
+      "client_ttft_ms": {
+        "count": 2,
+        "mean": 1.623,
+        "p50": 0.868,
+        "p99": 2.379
+      },
+      "stream_ttft_ms": 21342.152,
+      "stream_ttfp_ms": 21342.036,
+      "stream_rtf": 1.692013,
+      "stream_audio_generation_ms": 74448.559,
+      "stream_audio_duration_ms": 44000.0,
+      "stream_measurement_origin": {
+        "ttft": "input stream start to first non-empty text delta",
+        "ttfp": "input stream start to first audio packet",
+        "rtf": "input stream start-to-last-audio receive time divided by total emitted audio duration; includes concurrent realtime input"
+      }
+    },
+    {
+      "sample_id": "2",
+      "split": "PR_correction",
+      "session_id": "2",
+      "audio_turn_count": 1,
+      "ttft_ms": {
+        "count": 1,
+        "mean": 530.915,
+        "p50": 530.915,
+        "p99": 530.915
+      },
+      "ttfp_ms": {
+        "count": 1,
+        "mean": 530.915,
+        "p50": 530.915,
+        "p99": 530.915
+      },
+      "rtf": {
+        "count": 1,
+        "mean": 0.637672,
+        "p50": 0.637672,
+        "p99": 0.637672
+      },
+      "client_ttfp_ms": {
+        "count": 1,
+        "mean": 541.604,
+        "p50": 541.604,
+        "p99": 541.604
+      },
+      "client_rtf": {
+        "count": 1,
+        "mean": 0.675885,
+        "p50": 0.675885,
+        "p99": 0.675885
+      },
+      "server_stats_final_count": 0,
+      "tpot_ms": {
+        "count": 1,
+        "mean": 22.795,
+        "p50": 22.795,
+        "p99": 22.795
+      },
+      "stages": {
+        "0": {
+          "ttft_ms": {
+            "count": 1,
+            "mean": 143.838,
+            "p50": 143.838,
+            "p99": 143.838
+          },
+          "tpot_ms": {
+            "count": 1,
+            "mean": 22.795,
+            "p50": 22.795,
+            "p99": 22.795
+          }
+        },
+        "1": {
+          "ttfc_ms": {
+            "count": 1,
+            "mean": 497.885,
+            "p50": 497.885,
+            "p99": 497.885
+          },
+          "tpop_ms": {
+            "count": 1,
+            "mean": 0.004,
+            "p50": 0.004,
+            "p99": 0.004
+          }
+        }
+      },
+      "client_ttft_ms": {
+        "count": 1,
+        "mean": 3.675,
+        "p50": 3.675,
+        "p99": 3.675
+      },
+      "stream_ttft_ms": 27501.698,
+      "stream_ttfp_ms": 27501.583,
+      "stream_rtf": 2.590657,
+      "stream_audio_generation_ms": 36476.444,
+      "stream_audio_duration_ms": 14080.0,
+      "stream_measurement_origin": {
+        "ttft": "input stream start to first non-empty text delta",
+        "ttfp": "input stream start to first audio packet",
+        "rtf": "input stream start-to-last-audio receive time divided by total emitted audio duration; includes concurrent realtime input"
+      }
+    },
+    {
+      "sample_id": "3",
+      "split": "PR_correction",
+      "session_id": "3",
+      "audio_turn_count": 1,
+      "ttft_ms": {
+        "count": 1,
+        "mean": 695.096,
+        "p50": 695.096,
+        "p99": 695.096
+      },
+      "ttfp_ms": {
+        "count": 1,
+        "mean": 695.096,
+        "p50": 695.096,
+        "p99": 695.096
+      },
+      "rtf": {
+        "count": 1,
+        "mean": 0.276439,
+        "p50": 0.276439,
+        "p99": 0.276439
+      },
+      "client_ttfp_ms": {
+        "count": 1,
+        "mean": 704.8,
+        "p50": 704.8,
+        "p99": 704.8
+      },
+      "client_rtf": {
+        "count": 1,
+        "mean": 0.534172,
+        "p50": 0.534172,
+        "p99": 0.534172
+      },
+      "server_stats_final_count": 0,
+      "tpot_ms": {
+        "count": 1,
+        "mean": 19.439,
+        "p50": 19.439,
+        "p99": 19.439
+      },
+      "stages": {
+        "0": {
+          "ttft_ms": {
+            "count": 1,
+            "mean": 146.883,
+            "p50": 146.883,
+            "p99": 146.883
+          },
+          "tpot_ms": {
+            "count": 1,
+            "mean": 19.439,
+            "p50": 19.439,
+            "p99": 19.439
+          }
+        },
+        "1": {
+          "ttfc_ms": {
+            "count": 1,
+            "mean": 667.097,
+            "p50": 667.097,
+            "p99": 667.097
+          },
+          "tpop_ms": {
+            "count": 1,
+            "mean": 0.002,
+            "p50": 0.002,
+            "p99": 0.002
+          }
+        }
+      },
+      "client_ttft_ms": {
+        "count": 1,
+        "mean": 3.922,
+        "p50": 3.922,
+        "p99": 3.922
+      },
+      "stream_ttft_ms": 19714.453,
+      "stream_ttfp_ms": 19714.297,
+      "stream_rtf": 7.522958,
+      "stream_audio_generation_ms": 20462.445,
+      "stream_audio_duration_ms": 2720.0,
+      "stream_measurement_origin": {
+        "ttft": "input stream start to first non-empty text delta",
+        "ttfp": "input stream start to first audio packet",
+        "rtf": "input stream start-to-last-audio receive time divided by total emitted audio duration; includes concurrent realtime input"
+      }
+    },
+    {
+      "sample_id": "4",
+      "split": "PR_correction",
+      "session_id": "4",
+      "audio_turn_count": 1,
+      "ttft_ms": {
+        "count": 1,
+        "mean": 753.092,
+        "p50": 753.092,
+        "p99": 753.092
+      },
+      "ttfp_ms": {
+        "count": 1,
+        "mean": 753.092,
+        "p50": 753.092,
+        "p99": 753.092
+      },
+      "rtf": {
+        "count": 1,
+        "mean": 0.727651,
+        "p50": 0.727651,
+        "p99": 0.727651
+      },
+      "client_ttfp_ms": {
+        "count": 1,
+        "mean": 763.577,
+        "p50": 763.577,
+        "p99": 763.577
+      },
+      "client_rtf": {
+        "count": 1,
+        "mean": 0.941642,
+        "p50": 0.941642,
+        "p99": 0.941642
+      },
+      "server_stats_final_count": 0,
+      "tpot_ms": {
+        "count": 1,
+        "mean": 36.91,
+        "p50": 36.91,
+        "p99": 36.91
+      },
+      "stages": {
+        "0": {
+          "ttft_ms": {
+            "count": 1,
+            "mean": 177.893,
+            "p50": 177.893,
+            "p99": 177.893
+          },
+          "tpot_ms": {
+            "count": 1,
+            "mean": 36.91,
+            "p50": 36.91,
+            "p99": 36.91
+          }
+        },
+        "1": {
+          "ttfc_ms": {
+            "count": 1,
+            "mean": 708.044,
+            "p50": 708.044,
+            "p99": 708.044
+          },
+          "tpop_ms": {
+            "count": 1,
+            "mean": 0.004,
+            "p50": 0.004,
+            "p99": 0.004
+          }
+        }
+      },
+      "client_ttft_ms": {
+        "count": 1,
+        "mean": 1.872,
+        "p50": 1.872,
+        "p99": 1.872
+      },
+      "stream_ttft_ms": 10782.222,
+      "stream_ttfp_ms": 10782.121,
+      "stream_rtf": 3.755839,
+      "stream_audio_generation_ms": 13370.787,
+      "stream_audio_duration_ms": 3560.0,
+      "stream_measurement_origin": {
+        "ttft": "input stream start to first non-empty text delta",
+        "ttfp": "input stream start to first audio packet",
+        "rtf": "input stream start-to-last-audio receive time divided by total emitted audio duration; includes concurrent realtime input"
+      }
+    },
+    {
+      "sample_id": "5",
+      "split": "PR_correction",
+      "session_id": "5",
+      "audio_turn_count": 2,
+      "ttft_ms": {
+        "count": 2,
+        "mean": 432.792,
+        "p50": 416.109,
+        "p99": 449.474
+      },
+      "ttfp_ms": {
+        "count": 2,
+        "mean": 432.792,
+        "p50": 416.109,
+        "p99": 449.474
+      },
+      "rtf": {
+        "count": 2,
+        "mean": 0.828577,
+        "p50": 0.820847,
+        "p99": 0.836308
+      },
+      "client_ttfp_ms": {
+        "count": 2,
+        "mean": 458.821,
+        "p50": 428.234,
+        "p99": 489.408
+      },
+      "client_rtf": {
+        "count": 2,
+        "mean": 0.966874,
+        "p50": 0.870948,
+        "p99": 1.0628
+      },
+      "server_stats_final_count": 0,
+      "tpot_ms": {
+        "count": 2,
+        "mean": 29.509,
+        "p50": 27.492,
+        "p99": 31.527
+      },
+      "stages": {
+        "0": {
+          "ttft_ms": {
+            "count": 2,
+            "mean": 92.326,
+            "p50": 87.124,
+            "p99": 97.528
+          },
+          "tpot_ms": {
+            "count": 2,
+            "mean": 29.509,
+            "p50": 27.492,
+            "p99": 31.527
+          }
+        },
+        "1": {
+          "ttfc_ms": {
+            "count": 2,
+            "mean": 393.411,
+            "p50": 386.819,
+            "p99": 400.003
+          },
+          "tpop_ms": {
+            "count": 2,
+            "mean": 0.012,
+            "p50": 0.006,
+            "p99": 0.017
+          }
+        }
+      },
+      "client_ttft_ms": {
+        "count": 2,
+        "mean": 1.903,
+        "p50": 0.287,
+        "p99": 3.519
+      },
+      "stream_ttft_ms": 5497.435,
+      "stream_ttfp_ms": 5497.332,
+      "stream_rtf": 2.386793,
+      "stream_audio_generation_ms": 25395.479,
+      "stream_audio_duration_ms": 10640.0,
+      "stream_measurement_origin": {
+        "ttft": "input stream start to first non-empty text delta",
+        "ttfp": "input stream start to first audio packet",
+        "rtf": "input stream start-to-last-audio receive time divided by total emitted audio duration; includes concurrent realtime input"
+      }
+    },
+    {
+      "sample_id": "6",
+      "split": "PR_correction",
+      "session_id": "6",
+      "audio_turn_count": 3,
+      "ttft_ms": {
+        "count": 3,
+        "mean": 420.969,
+        "p50": 398.49,
+        "p99": 476.892
+      },
+      "ttfp_ms": {
+        "count": 3,
+        "mean": 420.969,
+        "p50": 398.49,
+        "p99": 476.892
+      },
+      "rtf": {
+        "count": 3,
+        "mean": 0.664667,
+        "p50": 0.792554,
+        "p99": 0.811307
+      },
+      "client_ttfp_ms": {
+        "count": 3,
+        "mean": 430.676,
+        "p50": 409.008,
+        "p99": 487.445
+      },
+      "client_rtf": {
+        "count": 3,
+        "mean": 0.764957,
+        "p50": 0.823898,
+        "p99": 0.865082
+      },
+      "server_stats_final_count": 0,
+      "tpot_ms": {
+        "count": 3,
+        "mean": 28.015,
+        "p50": 27.909,
+        "p99": 32.512
+      },
+      "stages": {
+        "0": {
+          "ttft_ms": {
+            "count": 3,
+            "mean": 87.116,
+            "p50": 88.317,
+            "p99": 97.317
+          },
+          "tpot_ms": {
+            "count": 3,
+            "mean": 28.015,
+            "p50": 27.909,
+            "p99": 32.512
+          }
+        },
+        "1": {
+          "ttfc_ms": {
+            "count": 3,
+            "mean": 383.858,
+            "p50": 354.352,
+            "p99": 453.367
+          },
+          "tpop_ms": {
+            "count": 3,
+            "mean": 0.005,
+            "p50": 0.006,
+            "p99": 0.006
+          }
+        }
+      },
+      "client_ttft_ms": {
+        "count": 3,
+        "mean": 3.593,
+        "p50": 4.31,
+        "p99": 4.35
+      },
+      "stream_ttft_ms": 6405.313,
+      "stream_ttfp_ms": 6405.134,
+      "stream_rtf": 1.497045,
+      "stream_audio_generation_ms": 33653.572,
+      "stream_audio_duration_ms": 22480.0,
+      "stream_measurement_origin": {
+        "ttft": "input stream start to first non-empty text delta",
+        "ttfp": "input stream start to first audio packet",
+        "rtf": "input stream start-to-last-audio receive time divided by total emitted audio duration; includes concurrent realtime input"
+      }
+    },
+    {
+      "sample_id": "7",
+      "split": "PR_correction",
+      "session_id": "7",
+      "audio_turn_count": 2,
+      "ttft_ms": {
+        "count": 2,
+        "mean": 313.479,
+        "p50": 265.365,
+        "p99": 361.593
+      },
+      "ttfp_ms": {
+        "count": 2,
+        "mean": 313.479,
+        "p50": 265.365,
+        "p99": 361.593
+      },
+      "rtf": {
+        "count": 2,
+        "mean": 0.851769,
+        "p50": 0.769222,
+        "p99": 0.934316
+      },
+      "client_ttfp_ms": {
+        "count": 2,
+        "mean": 322.736,
+        "p50": 272.066,
+        "p99": 373.406
+      },
+      "client_rtf": {
+        "count": 2,
+        "mean": 0.896267,
+        "p50": 0.795512,
+        "p99": 0.997021
+      },
+      "server_stats_final_count": 0,
+      "tpot_ms": {
+        "count": 2,
+        "mean": 21.516,
+        "p50": 21.225,
+        "p99": 21.808
+      },
+      "stages": {
+        "0": {
+          "ttft_ms": {
+            "count": 2,
+            "mean": 92.487,
+            "p50": 73.187,
+            "p99": 111.787
+          },
+          "tpot_ms": {
+            "count": 2,
+            "mean": 21.516,
+            "p50": 21.225,
+            "p99": 21.808
+          }
+        },
+        "1": {
+          "ttfc_ms": {
+            "count": 2,
+            "mean": 278.425,
+            "p50": 225.333,
+            "p99": 331.517
+          },
+          "tpop_ms": {
+            "count": 2,
+            "mean": 0.006,
+            "p50": 0.004,
+            "p99": 0.008
+          }
+        }
+      },
+      "client_ttft_ms": {
+        "count": 2,
+        "mean": 1.866,
+        "p50": 1.436,
+        "p99": 2.296
+      },
+      "stream_ttft_ms": 9278.185,
+      "stream_ttfp_ms": 9277.93,
+      "stream_rtf": 1.918159,
+      "stream_audio_generation_ms": 35370.851,
+      "stream_audio_duration_ms": 18440.0,
+      "stream_measurement_origin": {
+        "ttft": "input stream start to first non-empty text delta",
+        "ttfp": "input stream start to first audio packet",
+        "rtf": "input stream start-to-last-audio receive time divided by total emitted audio duration; includes concurrent realtime input"
+      }
+    },
+    {
+      "sample_id": "8",
+      "split": "PR_correction",
+      "session_id": "8",
+      "audio_turn_count": 2,
+      "ttft_ms": {
+        "count": 2,
+        "mean": 458.264,
+        "p50": 411.065,
+        "p99": 505.463
+      },
+      "ttfp_ms": {
+        "count": 2,
+        "mean": 458.264,
+        "p50": 411.065,
+        "p99": 505.463
+      },
+      "rtf": {
+        "count": 2,
+        "mean": 0.701986,
+        "p50": 0.620785,
+        "p99": 0.783186
+      },
+      "client_ttfp_ms": {
+        "count": 2,
+        "mean": 467.921,
+        "p50": 421.125,
+        "p99": 514.716
+      },
+      "client_rtf": {
+        "count": 2,
+        "mean": 0.756725,
+        "p50": 0.646834,
+        "p99": 0.866615
+      },
+      "server_stats_final_count": 0,
+      "tpot_ms": {
+        "count": 2,
+        "mean": 26.311,
+        "p50": 26.041,
+        "p99": 26.581
+      },
+      "stages": {
+        "0": {
+          "ttft_ms": {
+            "count": 2,
+            "mean": 127.968,
+            "p50": 88.25,
+            "p99": 167.687
+          },
+          "tpot_ms": {
+            "count": 2,
+            "mean": 26.311,
+            "p50": 26.041,
+            "p99": 26.581
+          }
+        },
+        "1": {
+          "ttfc_ms": {
+            "count": 2,
+            "mean": 423.346,
+            "p50": 375.195,
+            "p99": 471.496
+          },
+          "tpop_ms": {
+            "count": 2,
+            "mean": 0.004,
+            "p50": 0.003,
+            "p99": 0.004
+          }
+        }
+      },
+      "client_ttft_ms": {
+        "count": 2,
+        "mean": 3.879,
+        "p50": 3.441,
+        "p99": 4.317
+      },
+      "stream_ttft_ms": 9521.087,
+      "stream_ttfp_ms": 9520.902,
+      "stream_rtf": 1.46787,
+      "stream_audio_generation_ms": 32527.997,
+      "stream_audio_duration_ms": 22160.0,
+      "stream_measurement_origin": {
+        "ttft": "input stream start to first non-empty text delta",
+        "ttfp": "input stream start to first audio packet",
+        "rtf": "input stream start-to-last-audio receive time divided by total emitted audio duration; includes concurrent realtime input"
+      }
+    },
+    {
+      "sample_id": "9",
+      "split": "PR_correction",
+      "session_id": "9",
+      "audio_turn_count": 1,
+      "ttft_ms": {
+        "count": 1,
+        "mean": 357.69,
+        "p50": 357.69,
+        "p99": 357.69
+      },
+      "ttfp_ms": {
+        "count": 1,
+        "mean": 357.69,
+        "p50": 357.69,
+        "p99": 357.69
+      },
+      "rtf": {
+        "count": 1,
+        "mean": 0.830818,
+        "p50": 0.830818,
+        "p99": 0.830818
+      },
+      "client_ttfp_ms": {
+        "count": 1,
+        "mean": 364.0,
+        "p50": 364.0,
+        "p99": 364.0
+      },
+      "client_rtf": {
+        "count": 1,
+        "mean": 0.979285,
+        "p50": 0.979285,
+        "p99": 0.979285
+      },
+      "server_stats_final_count": 0,
+      "tpot_ms": {
+        "count": 1,
+        "mean": 28.873,
+        "p50": 28.873,
+        "p99": 28.873
+      },
+      "stages": {
+        "0": {
+          "ttft_ms": {
+            "count": 1,
+            "mean": 83.495,
+            "p50": 83.495,
+            "p99": 83.495
+          },
+          "tpot_ms": {
+            "count": 1,
+            "mean": 28.873,
+            "p50": 28.873,
+            "p99": 28.873
+          }
+        },
+        "1": {
+          "ttfc_ms": {
+            "count": 1,
+            "mean": 324.942,
+            "p50": 324.942,
+            "p99": 324.942
+          },
+          "tpop_ms": {
+            "count": 1,
+            "mean": 0.005,
+            "p50": 0.005,
+            "p99": 0.005
+          }
+        }
+      },
+      "client_ttft_ms": {
+        "count": 1,
+        "mean": 1.843,
+        "p50": 1.843,
+        "p99": 1.843
+      },
+      "stream_ttft_ms": 7368.898,
+      "stream_ttfp_ms": 7368.795,
+      "stream_rtf": 3.850102,
+      "stream_audio_generation_ms": 9394.25,
+      "stream_audio_duration_ms": 2440.0,
+      "stream_measurement_origin": {
+        "ttft": "input stream start to first non-empty text delta",
+        "ttfp": "input stream start to first audio packet",
+        "rtf": "input stream start-to-last-audio receive time divided by total emitted audio duration; includes concurrent realtime input"
+      }
+    },
+    {
+      "sample_id": "10",
+      "split": "PR_correction",
+      "session_id": "10",
+      "audio_turn_count": 1,
+      "ttft_ms": {
+        "count": 1,
+        "mean": 307.242,
+        "p50": 307.242,
+        "p99": 307.242
+      },
+      "ttfp_ms": {
+        "count": 1,
+        "mean": 307.242,
+        "p50": 307.242,
+        "p99": 307.242
+      },
+      "rtf": {
+        "count": 1,
+        "mean": 0.567306,
+        "p50": 0.567306,
+        "p99": 0.567306
+      },
+      "client_ttfp_ms": {
+        "count": 1,
+        "mean": 316.099,
+        "p50": 316.099,
+        "p99": 316.099
+      },
+      "client_rtf": {
+        "count": 1,
+        "mean": 0.629016,
+        "p50": 0.629016,
+        "p99": 0.629016
+      },
+      "server_stats_final_count": 0,
+      "tpot_ms": {
+        "count": 1,
+        "mean": 19.605,
+        "p50": 19.605,
+        "p99": 19.605
+      },
+      "stages": {
+        "0": {
+          "ttft_ms": {
+            "count": 1,
+            "mean": 55.143,
+            "p50": 55.143,
+            "p99": 55.143
+          },
+          "tpot_ms": {
+            "count": 1,
+            "mean": 19.605,
+            "p50": 19.605,
+            "p99": 19.605
+          }
+        },
+        "1": {
+          "ttfc_ms": {
+            "count": 1,
+            "mean": 267.02,
+            "p50": 267.02,
+            "p99": 267.02
+          },
+          "tpop_ms": {
+            "count": 1,
+            "mean": 0.02,
+            "p50": 0.02,
+            "p99": 0.02
+          }
+        }
+      },
+      "client_ttft_ms": {
+        "count": 1,
+        "mean": 2.771,
+        "p50": 2.771,
+        "p99": 2.771
+      },
+      "stream_ttft_ms": 30358.501,
+      "stream_ttfp_ms": 30358.344,
+      "stream_rtf": 6.542844,
+      "stream_audio_generation_ms": 33237.645,
+      "stream_audio_duration_ms": 5080.0,
+      "stream_measurement_origin": {
+        "ttft": "input stream start to first non-empty text delta",
+        "ttfp": "input stream start to first audio packet",
+        "rtf": "input stream start-to-last-audio receive time divided by total emitted audio duration; includes concurrent realtime input"
+      }
+    },
+    {
+      "sample_id": "11",
+      "split": "PR_correction",
+      "session_id": "11",
+      "audio_turn_count": 1,
+      "ttft_ms": {
+        "count": 1,
+        "mean": 457.256,
+        "p50": 457.256,
+        "p99": 457.256
+      },
+      "ttfp_ms": {
+        "count": 1,
+        "mean": 457.256,
+        "p50": 457.256,
+        "p99": 457.256
+      },
+      "rtf": {
+        "count": 1,
+        "mean": 0.613669,
+        "p50": 0.613669,
+        "p99": 0.613669
+      },
+      "client_ttfp_ms": {
+        "count": 1,
+        "mean": 467.478,
+        "p50": 467.478,
+        "p99": 467.478
+      },
+      "client_rtf": {
+        "count": 1,
+        "mean": 0.717173,
+        "p50": 0.717173,
+        "p99": 0.717173
+      },
+      "server_stats_final_count": 0,
+      "tpot_ms": {
+        "count": 1,
+        "mean": 22.019,
+        "p50": 22.019,
+        "p99": 22.019
+      },
+      "stages": {
+        "0": {
+          "ttft_ms": {
+            "count": 1,
+            "mean": 152.518,
+            "p50": 152.518,
+            "p99": 152.518
+          },
+          "tpot_ms": {
+            "count": 1,
+            "mean": 22.019,
+            "p50": 22.019,
+            "p99": 22.019
+          }
+        },
+        "1": {
+          "ttfc_ms": {
+            "count": 1,
+            "mean": 421.876,
+            "p50": 421.876,
+            "p99": 421.876
+          },
+          "tpop_ms": {
+            "count": 1,
+            "mean": 0.012,
+            "p50": 0.012,
+            "p99": 0.012
+          }
+        }
+      },
+      "client_ttft_ms": {
+        "count": 1,
+        "mean": 3.962,
+        "p50": 3.962,
+        "p99": 3.962
+      },
+      "stream_ttft_ms": 41323.421,
+      "stream_ttfp_ms": 41323.239,
+      "stream_rtf": 9.836763,
+      "stream_audio_generation_ms": 44068.698,
+      "stream_audio_duration_ms": 4480.0,
+      "stream_measurement_origin": {
+        "ttft": "input stream start to first non-empty text delta",
+        "ttfp": "input stream start to first audio packet",
+        "rtf": "input stream start-to-last-audio receive time divided by total emitted audio duration; includes concurrent realtime input"
+      }
+    },
+    {
+      "sample_id": "12",
+      "split": "PR_correction",
+      "session_id": "12",
+      "audio_turn_count": 1,
+      "ttft_ms": {
+        "count": 1,
+        "mean": 487.475,
+        "p50": 487.475,
+        "p99": 487.475
+      },
+      "ttfp_ms": {
+        "count": 1,
+        "mean": 487.475,
+        "p50": 487.475,
+        "p99": 487.475
+      },
+      "rtf": {
+        "count": 1,
+        "mean": 0.72617,
+        "p50": 0.72617,
+        "p99": 0.72617
+      },
+      "client_ttfp_ms": {
+        "count": 1,
+        "mean": 499.261,
+        "p50": 499.261,
+        "p99": 499.261
+      },
+      "client_rtf": {
+        "count": 1,
+        "mean": 0.849977,
+        "p50": 0.849977,
+        "p99": 0.849977
+      },
+      "server_stats_final_count": 0,
+      "tpot_ms": {
+        "count": 1,
+        "mean": 28.891,
+        "p50": 28.891,
+        "p99": 28.891
+      },
+      "stages": {
+        "0": {
+          "ttft_ms": {
+            "count": 1,
+            "mean": 142.763,
+            "p50": 142.763,
+            "p99": 142.763
+          },
+          "tpot_ms": {
+            "count": 1,
+            "mean": 28.891,
+            "p50": 28.891,
+            "p99": 28.891
+          }
+        },
+        "1": {
+          "ttfc_ms": {
+            "count": 1,
+            "mean": 457.961,
+            "p50": 457.961,
+            "p99": 457.961
+          },
+          "tpop_ms": {
+            "count": 1,
+            "mean": 0.008,
+            "p50": 0.008,
+            "p99": 0.008
+          }
+        }
+      },
+      "client_ttft_ms": {
+        "count": 1,
+        "mean": 4.217,
+        "p50": 4.217,
+        "p99": 4.217
+      },
+      "stream_ttft_ms": 28514.764,
+      "stream_ttfp_ms": 28514.581,
+      "stream_rtf": 7.853807,
+      "stream_audio_generation_ms": 31415.228,
+      "stream_audio_duration_ms": 4000.0,
+      "stream_measurement_origin": {
+        "ttft": "input stream start to first non-empty text delta",
+        "ttfp": "input stream start to first audio packet",
+        "rtf": "input stream start-to-last-audio receive time divided by total emitted audio duration; includes concurrent realtime input"
+      }
+    },
+    {
+      "sample_id": "133",
+      "split": "PR_event_reminder",
+      "session_id": "133",
+      "audio_turn_count": 2,
+      "ttft_ms": {
+        "count": 2,
+        "mean": 311.976,
+        "p50": 286.698,
+        "p99": 337.253
+      },
+      "ttfp_ms": {
+        "count": 2,
+        "mean": 311.976,
+        "p50": 286.698,
+        "p99": 337.253
+      },
+      "rtf": {
+        "count": 2,
+        "mean": 0.585209,
+        "p50": 0.530484,
+        "p99": 0.639934
+      },
+      "client_ttfp_ms": {
+        "count": 2,
+        "mean": 322.92,
+        "p50": 294.017,
+        "p99": 351.823
+      },
+      "client_rtf": {
+        "count": 2,
+        "mean": 0.722093,
+        "p50": 0.704645,
+        "p99": 0.739542
+      },
+      "server_stats_final_count": 0,
+      "tpot_ms": {
+        "count": 2,
+        "mean": 20.342,
+        "p50": 19.826,
+        "p99": 20.858
+      },
+      "stages": {
+        "0": {
+          "ttft_ms": {
+            "count": 2,
+            "mean": 93.299,
+            "p50": 92.968,
+            "p99": 93.631
+          },
+          "tpot_ms": {
+            "count": 2,
+            "mean": 20.342,
+            "p50": 19.826,
+            "p99": 20.858
+          }
+        },
+        "1": {
+          "ttfc_ms": {
+            "count": 2,
+            "mean": 282.269,
+            "p50": 255.933,
+            "p99": 308.604
+          },
+          "tpop_ms": {
+            "count": 2,
+            "mean": 0.029,
+            "p50": 0.007,
+            "p99": 0.051
+          }
+        }
+      },
+      "client_ttft_ms": {
+        "count": 2,
+        "mean": 1.168,
+        "p50": 0.724,
+        "p99": 1.613
+      },
+      "stream_ttft_ms": 36365.194,
+      "stream_ttfp_ms": 36365.074,
+      "stream_rtf": 9.956052,
+      "stream_audio_generation_ms": 61727.521,
+      "stream_audio_duration_ms": 6200.0,
+      "stream_measurement_origin": {
+        "ttft": "input stream start to first non-empty text delta",
+        "ttfp": "input stream start to first audio packet",
+        "rtf": "input stream start-to-last-audio receive time divided by total emitted audio duration; includes concurrent realtime input"
+      }
+    },
+    {
+      "sample_id": "134",
+      "split": "PR_event_reminder",
+      "session_id": "134",
+      "audio_turn_count": 3,
+      "ttft_ms": {
+        "count": 3,
+        "mean": 390.666,
+        "p50": 403.293,
+        "p99": 412.466
+      },
+      "ttfp_ms": {
+        "count": 3,
+        "mean": 390.666,
+        "p50": 403.293,
+        "p99": 412.466
+      },
+      "rtf": {
+        "count": 3,
+        "mean": 0.751393,
+        "p50": 0.749647,
+        "p99": 0.86678
+      },
+      "client_ttfp_ms": {
+        "count": 3,
+        "mean": 401.251,
+        "p50": 413.722,
+        "p99": 423.282
+      },
+      "client_rtf": {
+        "count": 3,
+        "mean": 0.831948,
+        "p50": 0.857439,
+        "p99": 0.945225
+      },
+      "server_stats_final_count": 0,
+      "tpot_ms": {
+        "count": 3,
+        "mean": 22.141,
+        "p50": 22.472,
+        "p99": 23.218
+      },
+      "stages": {
+        "0": {
+          "ttft_ms": {
+            "count": 3,
+            "mean": 101.87,
+            "p50": 114.217,
+            "p99": 136.936
+          },
+          "tpot_ms": {
+            "count": 3,
+            "mean": 22.141,
+            "p50": 22.472,
+            "p99": 23.218
+          }
+        },
+        "1": {
+          "ttfc_ms": {
+            "count": 3,
+            "mean": 294.526,
+            "p50": 328.021,
+            "p99": 367.846
+          },
+          "tpop_ms": {
+            "count": 3,
+            "mean": 0.007,
+            "p50": 0.008,
+            "p99": 0.009
+          }
+        }
+      },
+      "client_ttft_ms": {
+        "count": 3,
+        "mean": 4.506,
+        "p50": 4.296,
+        "p99": 6.307
+      },
+      "stream_ttft_ms": 6423.637,
+      "stream_ttfp_ms": 6423.454,
+      "stream_rtf": 2.205106,
+      "stream_audio_generation_ms": 35281.7,
+      "stream_audio_duration_ms": 16000.0,
+      "stream_measurement_origin": {
+        "ttft": "input stream start to first non-empty text delta",
+        "ttfp": "input stream start to first audio packet",
+        "rtf": "input stream start-to-last-audio receive time divided by total emitted audio duration; includes concurrent realtime input"
+      }
+    },
+    {
+      "sample_id": "135",
+      "split": "PR_event_reminder",
+      "session_id": "135",
+      "audio_turn_count": 2,
+      "ttft_ms": {
+        "count": 2,
+        "mean": 327.032,
+        "p50": 286.1,
+        "p99": 367.965
+      },
+      "ttfp_ms": {
+        "count": 2,
+        "mean": 327.032,
+        "p50": 286.1,
+        "p99": 367.965
+      },
+      "rtf": {
+        "count": 2,
+        "mean": 0.716212,
+        "p50": 0.479742,
+        "p99": 0.952681
+      },
+      "client_ttfp_ms": {
+        "count": 2,
+        "mean": 335.45,
+        "p50": 292.242,
+        "p99": 378.658
+      },
+      "client_rtf": {
+        "count": 2,
+        "mean": 0.764535,
+        "p50": 0.537245,
+        "p99": 0.991825
+      },
+      "server_stats_final_count": 0,
+      "tpot_ms": {
+        "count": 2,
+        "mean": 20.949,
+        "p50": 20.277,
+        "p99": 21.622
+      },
+      "stages": {
+        "0": {
+          "ttft_ms": {
+            "count": 2,
+            "mean": 114.447,
+            "p50": 98.124,
+            "p99": 130.771
+          },
+          "tpot_ms": {
+            "count": 2,
+            "mean": 20.949,
+            "p50": 20.277,
+            "p99": 21.622
+          }
+        },
+        "1": {
+          "ttfc_ms": {
+            "count": 2,
+            "mean": 298.715,
+            "p50": 246.366,
+            "p99": 351.063
+          },
+          "tpop_ms": {
+            "count": 2,
+            "mean": 0.003,
+            "p50": 0.001,
+            "p99": 0.004
+          }
+        }
+      },
+      "client_ttft_ms": {
+        "count": 2,
+        "mean": 2.491,
+        "p50": 1.08,
+        "p99": 3.902
+      },
+      "stream_ttft_ms": 10298.086,
+      "stream_ttfp_ms": 10298.018,
+      "stream_rtf": 1.976226,
+      "stream_audio_generation_ms": 27588.121,
+      "stream_audio_duration_ms": 13960.0,
+      "stream_measurement_origin": {
+        "ttft": "input stream start to first non-empty text delta",
+        "ttfp": "input stream start to first audio packet",
+        "rtf": "input stream start-to-last-audio receive time divided by total emitted audio duration; includes concurrent realtime input"
+      }
+    }
+  ],
+  "duplex_stream_ttft_ms": {
+    "count": 16,
+    "mean": 17880.643,
+    "p50": 10782.222,
+    "p99": 41323.421
+  },
+  "duplex_stream_ttfp_ms": {
+    "count": 16,
+    "mean": 17880.495,
+    "p50": 10782.121,
+    "p99": 41323.239
+  },
+  "duplex_stream_rtf": {
+    "count": 16,
+    "mean": 4.2693,
+    "p50": 2.590657,
+    "p99": 9.956052
+  },
+  "num_duplex_response_ttft_ms_samples": 26,
+  "mean_duplex_response_ttft_ms": 409.298,
+  "median_duplex_response_ttft_ms": 387.524,
+  "p99_duplex_response_ttft_ms": 753.092,
+  "num_duplex_response_ttfp_ms_samples": 26,
+  "mean_duplex_response_ttfp_ms": 409.298,
+  "median_duplex_response_ttfp_ms": 387.524,
+  "p99_duplex_response_ttfp_ms": 753.092,
+  "num_duplex_client_ttft_ms_samples": 26,
+  "mean_duplex_client_ttft_ms": 2.897,
+  "median_duplex_client_ttft_ms": 2.914,
+  "p99_duplex_client_ttft_ms": 6.307,
+  "num_duplex_client_ttfp_ms_samples": 26,
+  "mean_duplex_client_ttfp_ms": 420.239,
+  "median_duplex_client_ttfp_ms": 395.574,
+  "p99_duplex_client_ttfp_ms": 763.577,
+  "num_duplex_client_rtf_samples": 26,
+  "mean_duplex_client_rtf": 0.800834,
+  "median_duplex_client_rtf": 0.815154,
+  "p99_duplex_client_rtf": 1.0628
+}

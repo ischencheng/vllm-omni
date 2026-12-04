@@ -1,0 +1,116 @@
+{
+  "id": "414",
+  "family": "rtd",
+  "task_type": null,
+  "protocol_pin": "ca3c122b4d4bf67afd6b18ea5e724b4561bdde48",
+  "response_meta": {
+    "id": "414",
+    "split": "RTD_counting",
+    "clock": "media",
+    "pace": "realtime",
+    "mix": "soundtrack",
+    "fps": 1.0,
+    "unit_ms": 1000,
+    "model": "openbmb/MiniCPM-o-4_5",
+    "turn_detection": "none",
+    "frame_transport": "append",
+    "instructions": "Streaming Omni Conversation.",
+    "response_done": true,
+    "input_committed": true,
+    "input_timeout": null,
+    "commit_timeout": null,
+    "drain_timeout": null,
+    "close_timeout": null,
+    "ack_timeout": null,
+    "server_errors": [],
+    "session_stats_errors": [],
+    "ref_audio_sha256": null,
+    "unfinished_response_ids": [],
+    "retry_count": 0
+  },
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "judge_video_mode": "video_url",
+  "temporal": {
+    "sentences": [
+      {
+        "sentence": "Okay, I'll keep track of the different human figures he draws.",
+        "start": 5.0,
+        "end": 8.0,
+        "sentence_start": 5.0,
+        "sentence_end": 8.0,
+        "sentence_duration": 3.0,
+        "window_start": 3.0,
+        "window_end": 6.0,
+        "error": null,
+        "temporal_score": 1,
+        "temporal_reasoning": "The response is not temporally aligned as it does not mention the number of complete human faces drawn.",
+        "is_relevant": 0
+      },
+      {
+        "sentence": ". He's drawing a second figure now.",
+        "start": 8.0,
+        "end": 30.708,
+        "sentence_start": 8.0,
+        "sentence_end": 30.708,
+        "sentence_duration": 22.708,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": "It's still just an outline so far.",
+        "start": 30.708,
+        "end": 32.708,
+        "sentence_start": 30.708,
+        "sentence_end": 32.708,
+        "sentence_duration": 2.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      },
+      {
+        "sentence": "This one looks more slender than the first one.",
+        "start": 32.708,
+        "end": 35.708,
+        "sentence_start": 32.708,
+        "sentence_end": 35.708,
+        "sentence_duration": 3.0,
+        "error": "No valid temporal window",
+        "temporal_score": 0,
+        "is_relevant": 0
+      }
+    ],
+    "summary": {
+      "avg_temporal_score": 0.0,
+      "total_sentences": 4,
+      "evaluated_sentences": 1,
+      "error_count": 3,
+      "relevant_sentences_count": 0,
+      "irrelevant_sentences_count": 1,
+      "score_distribution": {
+        "3_points": 0,
+        "2_points": 0,
+        "1_point": 0,
+        "0_points": 0
+      },
+      "relevance_stats": {
+        "first_relevant_time": null,
+        "total_relevant_duration": 0,
+        "total_irrelevant_duration": 3.0,
+        "irrelevant_duration_ratio": 1.0
+      },
+      "excluded_irrelevant_sentences": [
+        {
+          "sentence": "Okay, I'll keep track of the different human figures he draws.",
+          "start": 5.0,
+          "end": 8.0,
+          "temporal_score": 1
+        }
+      ]
+    }
+  },
+  "content": {
+    "content_score": 2.0,
+    "content_reasoning": "The model response incorrectly states that the artist is drawing a second figure, which is not supported by the video. The video shows the artist drawing a single figure, and the response mentions 'He's drawing a second figure now,' which is a hallucination. Additionally, the response does not mention the number of heads being drawn, which is part of the user's instruction. The response also includes irrelevant details about the figure being slender, which is not mentioned in the reference annotations."
+  }
+}
