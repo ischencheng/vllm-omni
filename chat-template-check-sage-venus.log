@@ -1,0 +1,12 @@
+== internlm/Sage-Interaction {}
+'|>\n<|im_start|>user\nHi there.<|im_end|>\n<|im_start|>assistant\nHello! How can I help?<|im_end|>\n<|im_start|>user\nTell me a fact.<|im_end|>\n<|im_start|>assistant\n'
+
+== internlm/Sage-Interaction {'use_tts_template': True}
+'rt|>user\nHi there.<|im_end|>\n<|im_start|>assistant\nHello! How can I help?<|im_end|>\n<|im_start|>user\nTell me a fact.<|im_end|>\n<|im_start|>assistant\n<|tts_bos|>'
+
+== internlm/Sage-Interaction {'use_tts_template': True, 'enable_thinking': False}
+'|im_end|>\n<|im_start|>assistant\nHello! How can I help?<|im_end|>\n<|im_start|>user\nTell me a fact.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<|tts_bos|>'
+
+== inclusionAI/Realtime-Venus tokenizer FAILED ValueError("Couldn't instantiate the backend tokenizer from one of: \n(1) a `tokenizers` library serialization file, \n(2) a slow tokenizer instance to convert or \n(3) an equivalent slow tokenizer class to instantiate and convert. \nYou need to have sentencepiece or tiktoken installed to convert a slow tokenizer to a fast one.")
+results in /Users/AndrewCheng/Project/AI_Infra/reports/vllm-omni-daily/minicpmo-turn-prefix-ngram/c6-probe-template2
+Stopping app - local entrypoint completed.
