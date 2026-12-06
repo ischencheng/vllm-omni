@@ -1,0 +1,94 @@
+name, driver_version
+NVIDIA A100-SXM4-80GB, 620.70.06
+NVIDIA A100-SXM4-80GB, 620.70.06
+Sun Dec  6 09:38:00 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 620.70.06              KMD Version: 620.70.06     CUDA UMD Version: 13.5     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-80GB          On  |   0000000B:00:00.0 Off |                    0 |
+| N/A   37C    P0             65W /  400W |       4MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA A100-SXM4-80GB          On  |   0000000E:00:00.0 Off |                    0 |
+| N/A   31C    P0             61W /  400W |       4MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+[qmain] ready=True after 564s
+[qmain] judge ready after 0s more
+[qmain] c8: {"rc": 0, "t0": 1796550445.3048077, "wall_s": 780, "sessions": 120, "stats_files": 120, "prof": []}
+  > Median client append TTFP (ms):          502.80    
+  > P99 client append TTFP (ms):             989.66    
+  > Mean busy RTF:                           3.092068  
+  > Median busy RTF:                         2.453329  
+  > P99 busy RTF:                            10.808660 
+  > Mean stall ratio:                        0.726865  
+  > Median stall ratio:                      0.307457  
+  > P99 stall ratio:                         4.942072  
+  >     "mean_all_success": 0.875,
+  >   "errors": [],
+[qbr] ready=True after 357s
+[qbr] judge ready after 0s more
+[qbr] c8: {"rc": 0, "t0": 1796551597.9750776, "wall_s": 753, "sessions": 120, "stats_files": 120, "prof": []}
+  > Median client append TTFP (ms):          677.71    
+  > P99 client append TTFP (ms):             985.63    
+  > Mean busy RTF:                           2.021286  
+  > Median busy RTF:                         1.827986  
+  > P99 busy RTF:                            5.125901  
+  > Mean stall ratio:                        0.262328  
+  > Median stall ratio:                      0.209110  
+  > P99 stall ratio:                         1.109381  
+  >     "mean_all_success": 0.8333333333333334,
+  >   "errors": [],
+{
+ "phases": [
+  {
+   "phase": "qmain",
+   "tree": "main",
+   "levels": {
+    "c8": {
+     "rc": 0,
+     "t0": 1796550445.3048077,
+     "wall_s": 780,
+     "sessions": 120,
+     "stats_files": 120,
+     "prof": []
+    }
+   },
+   "t_launch": 1796549880.8487303,
+   "ready": true,
+   "startup_s": 564,
+   "t_ready": 1796550445.2565987
+  },
+  {
+   "phase": "qbr",
+   "tree": "br",
+   "levels": {
+    "c8": {
+     "rc": 0,
+     "t0": 1796551597.9750776,
+     "wall_s": 753,
+     "sessions": 120,
+     "stats_files": 120,
+     "prof": []
+    }
+   },
+   "t_launch": 1796551240.6896632,
+   "ready": true,
+   "startup_s": 357,
+   "t_ready": 1796551597.929736
+  }
+ ]
+}
+===== audit2 rc 0
