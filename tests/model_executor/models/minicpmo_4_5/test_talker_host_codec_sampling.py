@@ -141,7 +141,7 @@ def test_native_codec_sampler_resumes_after_condition_eos(new_turn):
     assert old["history"] == [0]
     talker._request_codec_history = {rid: [0]}
     next_state = prefill(1, new_turn)
-    assert tts._cuda_kstep_host_signature(talker, rid, next_state)[2] == (() if new_turn else (0,))
+    assert tts._cuda_kstep_host_signature(talker, rid, next_state)[2] == ()
     _, finished, emit = _sample(talker, request_id=rid, step=0, state=next_state)
     assert emit and not finished
     assert old["generator"] is draw_stream

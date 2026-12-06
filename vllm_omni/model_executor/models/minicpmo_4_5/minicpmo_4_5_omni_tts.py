@@ -590,17 +590,17 @@ class _CudaKStepRequestBank:
             tensor.index_copy_(0, indices, getattr(workspace, name))
 
 
-def _turn_codec_history(model: Any, request_id: str) -> list[int]:
-    """Confirmed codecs since the request's current native duplex turn started."""
+def _condition_codec_history(model: Any, request_id: str) -> list[int]:
+    """Confirmed codecs since the request's current native duplex condition started."""
     history = getattr(model, "_request_codec_history", {}).get(request_id, [])
-    return history[getattr(model, "_request_turn_codec_starts", {}).get(request_id, 0) :]
+    return history[getattr(model, "_request_condition_codec_starts", {}).get(request_id, 0) :]
 
 
 def _cuda_kstep_host_signature(model: Any, request_id: str, state: dict) -> tuple:
     return (
         _codec_int_param(state, "step", 0),
         bool(state.get("finished", False)),
-        tuple(_turn_codec_history(model, request_id)[-HISTORY_WINDOW:]),
+        tuple(_condition_codec_history(model, request_id)[-HISTORY_WINDOW:]),
     )
 
 
@@ -702,9 +702,9 @@ def _apply_cuda_kstep_host_frames(
         dropped = len(history) - _CONFIRMED_CODEC_LEDGER_FRAMES
         if dropped > 0:
             del history[:dropped]
-            turn_starts = getattr(model, "_request_turn_codec_starts", {})
-            if request_id in turn_starts:
-                turn_starts[request_id] = max(0, turn_starts[request_id] - dropped)
+            starts = getattr(model, "_request_condition_codec_starts", {})
+            if request_id in starts:
+                starts[request_id] = max(0, starts[request_id] - dropped)
         if emitted:
             state["last_code"] = emitted[-1]
         bank = getattr(model, "_cuda_kstep_request_bank", None)
@@ -1430,7 +1430,7 @@ class MiniCPMO45OmniTTSForConditionalGeneration(nn.Module, SupportsPP):
         # control rows the two-wide head emits instead, so streaming prompt
         # recompute swaps its confirmed-token slice for these real ids.
         self._request_codec_history: dict[str, list[int]] = {}
-        self._request_turn_codec_starts: dict[str, int] = {}
+        self._request_condition_codec_starts: dict[str, int] = {}
 
         # They are NPU output deltas that stay on device until the runner's
         # output copy; intermediate-buffer updates carry only empty CPU
@@ -1852,10 +1852,8 @@ class MiniCPMO45OmniTTSForConditionalGeneration(nn.Module, SupportsPP):
                 # and ``codes`` above, so only the counters and the cached
                 # input tensors reset.
                 if isinstance(condition_seq, int) and not isinstance(condition_seq, bool):
-                    new_turn = bool(meta.get("turn_start"))
-                    self._reset_host_codec_segment(request_id, condition_seq, new_turn=new_turn)
-                    if new_turn:
-                        self._mark_codec_turn_start(request_id)
+                    self._reset_host_codec_segment(request_id, condition_seq, new_turn=bool(meta.get("turn_start")))
+                    self._mark_codec_condition_start(request_id)
                 codec_states = getattr(self, "_request_codec_device_states", None)
                 if isinstance(codec_states, dict):
                     codec_states.pop(request_id, None)
@@ -3816,10 +3814,11 @@ class MiniCPMO45OmniTTSForConditionalGeneration(nn.Module, SupportsPP):
                 bins[sampled_id] = bins.get(sampled_id, 0) + 1
         return sampled_id, finished, emit
 
-    def _mark_codec_turn_start(self, request_id: str) -> None:
-        starts = getattr(self, "_request_turn_codec_starts", None)
+    def _mark_codec_condition_start(self, request_id: str) -> None:
+        """Start the fused penalty window of a new native duplex condition at the ledger's current end."""
+        starts = getattr(self, "_request_condition_codec_starts", None)
         if starts is None:
-            starts = self._request_turn_codec_starts = {}
+            starts = self._request_condition_codec_starts = {}
         starts[request_id] = len(getattr(self, "_request_codec_history", {}).get(request_id, ()))
 
     def _reset_host_codec_segment(self, request_id: str, condition_seq: int, *, new_turn: bool) -> None:
@@ -3932,7 +3931,7 @@ class MiniCPMO45OmniTTSForConditionalGeneration(nn.Module, SupportsPP):
                 codec_device_budgets.pop(request_id, None)
             if isinstance(codec_histories, dict):
                 codec_histories.pop(request_id, None)
-            getattr(self, "_request_turn_codec_starts", {}).pop(request_id, None)
+            getattr(self, "_request_condition_codec_starts", {}).pop(request_id, None)
             if isinstance(request_generators, dict):
                 request_generators.pop(request_id, None)
             host_codec_states = getattr(self, "_request_host_codec_states", None)

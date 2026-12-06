@@ -559,6 +559,7 @@ def test_model_binding_rebinds_a_new_duplex_condition_for_the_same_request():
     MiniCPMO45OmniTTSForConditionalGeneration.commit_cuda_kstep(model, hidden)
     assert model._request_audio_states["a"]["finished"]
     model._request_codec_history["a"] = [3]
+    model._request_condition_codec_starts = {"a": 1}
 
     model._request_audio_states["a"] = {"step": 0, "finished": False, "max_tokens": 10}
     second = [_duplex_info("a", epoch=0, turn_id=1, condition_seq=4, text="two")]
@@ -568,7 +569,7 @@ def test_model_binding_rebinds_a_new_duplex_condition_for_the_same_request():
     assert rebound is state
     assert rebound.steps.tolist() == [0]
     assert not rebound.finished.any()
-    assert rebound.history[0, -1].item() == 3
+    assert rebound.history[0].tolist() == [-1] * HISTORY_WINDOW
     rebound.sample(logits([5]), 0, VOCAB_SIZE - 1)
     rebound.sample(logits([6]), 1, VOCAB_SIZE - 1)
     output = MiniCPMO45OmniTTSForConditionalGeneration.commit_cuda_kstep(model, hidden)
@@ -579,17 +580,17 @@ def test_model_binding_rebinds_a_new_duplex_condition_for_the_same_request():
     assert model._request_audio_states["a"]["step"] == 2
 
 
-def test_model_binding_starts_a_later_duplex_turn_with_an_empty_penalty_window():
+def test_model_binding_starts_each_duplex_condition_with_its_own_penalty_window():
     from vllm_omni.model_executor.models.minicpmo_4_5.minicpmo_4_5_omni_tts import (
         MiniCPMO45OmniTTSForConditionalGeneration,
     )
 
     model = _binding_model()
     model._request_codec_history["a"] = [3, 4]
-    model._request_turn_codec_starts = {"a": 2}
+    model._request_condition_codec_starts = {"a": 2}
     model._request_audio_states["a"] = {"step": 0, "finished": False, "max_tokens": 10}
     hidden = torch.zeros(1, 4)
-    infos = [_duplex_info("a", epoch=0, turn_id=2, condition_seq=5, text="two", turn_start=True)]
+    infos = [_duplex_info("a", epoch=0, turn_id=1, condition_seq=5, text="two")]
     kwargs = {"model_intermediate_buffer": infos, "request_token_spans": [(0, 1)]}
     state = MiniCPMO45OmniTTSForConditionalGeneration.prepare_cuda_kstep(model, hidden, 2, **kwargs)
     assert state.history[0].tolist() == [-1] * HISTORY_WINDOW
@@ -604,7 +605,7 @@ def test_model_binding_starts_a_later_duplex_turn_with_an_empty_penalty_window()
     assert state.last_tokens.tolist() == [6]
 
 
-def test_fused_ledger_trim_keeps_the_current_turn_window():
+def test_fused_ledger_trim_keeps_the_current_condition_window():
     from vllm_omni.model_executor.models.minicpmo_4_5.minicpmo_4_5_omni_tts import (
         _CONFIRMED_CODEC_LEDGER_FRAMES,
         _apply_cuda_kstep_host_frames,
@@ -614,7 +615,7 @@ def test_fused_ledger_trim_keeps_the_current_turn_window():
     model = _binding_model()
     ledger = [1 + index % (VOCAB_SIZE - 2) for index in range(_CONFIRMED_CODEC_LEDGER_FRAMES)]
     model._request_codec_history["a"] = list(ledger)
-    model._request_turn_codec_starts = {"a": len(ledger) - 2}
+    model._request_condition_codec_starts = {"a": len(ledger) - 2}
     state = model._request_audio_states["a"] = {"step": 2, "finished": False}
     emitted = [VOCAB_SIZE - 2 - index for index in range(6)]
     host = [[[code, 1, 0]] for code in emitted]
