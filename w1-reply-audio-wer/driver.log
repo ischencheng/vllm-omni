@@ -1,0 +1,39 @@
+
+Loading weights:   0%|          | 0/479 [00:00<?, ?it/s]
+Loading weights:  10%|█         | 48/479 [00:00<00:01, 236.21it/s]
+Loading weights:  16%|█▋        | 79/479 [00:00<00:01, 258.87it/s]
+Loading weights:  22%|██▏       | 106/479 [00:00<00:02, 176.48it/s]
+Loading weights:  26%|██▋       | 126/479 [00:00<00:02, 143.90it/s]
+Loading weights:  31%|███       | 148/479 [00:00<00:02, 153.85it/s]
+Loading weights:  34%|███▍      | 165/479 [00:01<00:02, 134.53it/s]
+Loading weights:  44%|████▍     | 210/479 [00:01<00:01, 200.43it/s]
+Loading weights:  49%|████▉     | 234/479 [00:01<00:01, 208.20it/s]
+Loading weights:  55%|█████▍    | 262/479 [00:01<00:01, 199.66it/s]
+Loading weights:  59%|█████▉    | 284/479 [00:01<00:01, 174.54it/s]
+Loading weights:  63%|██████▎   | 303/479 [00:01<00:01, 169.92it/s]
+Loading weights:  67%|██████▋   | 321/479 [00:01<00:01, 150.18it/s]
+Loading weights:  73%|███████▎  | 352/479 [00:02<00:01, 114.43it/s]
+Loading weights:  76%|███████▋  | 366/479 [00:02<00:00, 118.20it/s]
+Loading weights:  80%|███████▉  | 382/479 [00:02<00:00, 124.56it/s]
+Loading weights:  83%|████████▎ | 396/479 [00:02<00:00, 99.16it/s] 
+Loading weights:  91%|█████████▏| 438/479 [00:02<00:00, 123.45it/s]
+Loading weights: 100%|██████████| 479/479 [00:02<00:00, 162.36it/s]
+[transformers] Using `chunk_length_s` is very experimental with seq2seq models. The results will not necessarily be entirely accurate and will have caveats. More information: https://github.com/huggingface/transformers/pull/20104. Ignore this warning with pipeline(..., ignore_warning=True). To use Whisper for long-form transcription, use rather the model's `generate` method directly as the model relies on its own chunking mechanism (cf. Whisper original paper, section 3.8. Long-form Transcription).
+[transformers] Using custom `forced_decoder_ids` from the (generation) config. This is deprecated in favor of the `task` and `language` flags/config options.
+[transformers] Passing `generation_config` together with generation-related arguments=({'suppress_tokens', 'begin_suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+g13/main/c1_2        sessions   8 words   274 errors    1 (0.36%) tail-cut 0
+[transformers] You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+g13/main/c4          sessions  14 words   428 errors    7 (1.64%) tail-cut 0
+g13/main/c8_4        sessions  14 words   328 errors    6 (1.83%) tail-cut 0
+g13/br/c1_2          sessions   8 words   274 errors    1 (0.36%) tail-cut 0
+g13/br/c4            sessions  14 words   337 errors    3 (0.89%) tail-cut 0
+g13/br/c8_4          sessions  14 words   409 errors    5 (1.22%) tail-cut 0
+g15/main/c1_2        sessions   8 words   246 errors    2 (0.81%) tail-cut 0
+g15/main/c8_3        sessions  14 words   498 errors    3 (0.60%) tail-cut 0
+g15/br/c1_2          sessions   8 words   246 errors    2 (0.81%) tail-cut 0
+g15/br/c8_3          sessions  14 words   452 errors   12 (2.65%) tail-cut 2
+a7/qmain/c8          sessions 105 words  1136 errors   34 (2.99%) tail-cut 0
+a7/qbr/c8            sessions 120 words  1319 errors   33 (2.50%) tail-cut 3
+a8/qmain/c8          sessions 120 words  1301 errors   33 (2.54%) tail-cut 5
+a8/qbr/c8            sessions 110 words  1339 errors   22 (1.64%) tail-cut 0
