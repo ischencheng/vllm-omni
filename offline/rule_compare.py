@@ -16,6 +16,7 @@ stub.compute_audio_rtf = lambda a, b: a / b
 for n in ("vllm_omni", "vllm_omni.metrics"):
     sys.modules.setdefault(n, types.ModuleType(n))
 sys.modules["vllm_omni.metrics.definitions"] = stub
+print("tree:", __import__("subprocess").run(["git", "-C", tree, "rev-parse", "--short=9", "HEAD"], capture_output=True, text=True).stdout.strip())
 spec = importlib.util.spec_from_file_location("dsm", os.path.join(tree, "vllm_omni/benchmarks/duplex_session_metrics.py"))
 dsm = importlib.util.module_from_spec(spec)
 sys.modules["dsm"] = dsm
