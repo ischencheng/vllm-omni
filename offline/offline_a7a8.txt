@@ -1,0 +1,6 @@
+| run | arm | rows | stats_ttfp rows | = ledger first PCM | stats p50 / p90 / p99 ms | bench ttfp p50 / p90 / p99 ms | client ttfp p50 / p99 ms | stats > 1 s | (stats - bench) within 50 ms of a whole second |
+|---|---|---|---|---|---|---|---|---|---|
+| a7-head-acc1206 | qmain | 105 | 102 | 102 | 1109/3558/19919 | 525/922/996 | 513 / 990 | 65 | 102/102 |
+| a7-head-acc1206 | qbr | 120 | 120 | 120 | 694/904/1251 | 671/858/973 | 684 / 986 | 5 | 119/120 |
+| a8-head-acc-rev1206 | qmain | 120 | 120 | 120 | 521/668/1477 | 518/663/764 | 526 / 771 | 3 | 120/120 |
+| a8-head-acc-rev1206 | qbr | 110 | 108 | 108 | 394/741/8769 | 384/575/765 | 392 / 773 | 10 | 107/108 |
