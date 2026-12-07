@@ -1,6 +1,7 @@
 # Evidence: duplex TTFP from the speak-open chunk in session.stats
 
-Branch under test: `fix/duplex-stats-ttfp` (`de10ef8f2`) on vllm-project/vllm-omni main `62a25c33d`, vLLM 0.34.0.
+Branch under test: `fix/duplex-stats-ttfp` on vllm-project/vllm-omni main `62a25c33d`, vLLM 0.34.0. The serving run and `u36` are on
+`de10ef8f2`; `bcffba56a` finds the speak-open chunk across the epoch's turns, and `u38` plus `offline/rule_compare.*` are on it.
 
 - `offline/`: `offline_a7a8.py` loads the branch's `vllm_omni/benchmarks/duplex_session_metrics.py` and runs
   `apply_session_stats_to_request_metrics` on the raw `session.stats` and bench result JSON of two earlier
@@ -17,3 +18,7 @@ Branch under test: `fix/duplex-stats-ttfp` (`de10ef8f2`) on vllm-project/vllm-om
 - `u36-unit-de10ef8f2/`: CPU unit run (`u36_stats_ttfp1207.py`): `tests/benchmarks/`, `tests/clients/` and two
   `tests/e2e/features/fullduplex/` client tests on the branch (`unit-br.xml`) and on main `62a25c33d` (`unit-main.xml`)
   in one `vllm/vllm-openai:v0.34.0` CPU container; `driver.log` is the pytest output.
+- `offline/rule_compare.py` / `rule_compare.txt`: the branch's function at `bcffba56a` against the first-Talker-chunk-of-the-
+  response's-own-turn rule, on the a7/a8 runs and on `s1-smoke-de10ef8f2/` (`python3 offline/rule_compare.py <checkout> <run dir>...`).
+- `u38-unit-bcffba56a/`: `redgreen-old.xml` runs the new previous-turn test on `de10ef8f2` (fails 6030 != 7030),
+  `redgreen-br.xml` on `bcffba56a` (passes); `unit-br.xml` / `unit-main.xml` the same suites as `u36` on `bcffba56a` and main.
