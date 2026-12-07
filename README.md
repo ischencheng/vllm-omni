@@ -14,3 +14,6 @@ Branch under test: `fix/duplex-stats-ttfp` (`de10ef8f2`) on vllm-project/vllm-om
   the per-request rows with `stats_ttfp_ms` and the flat `*_duplex_stats_ttfp_ms` keys; `br/c*/stats/` the raw
   `session.stats` per sample; `br/c*/bench.log` the printed summary; `br/c*/responses/` the returned text;
   `br/c*/audio/` the reply audio; `br/server.log` the server log.
+- `u36-unit-de10ef8f2/`: CPU unit run (`u36_stats_ttfp1207.py`): `tests/benchmarks/`, `tests/clients/` and two
+  `tests/e2e/features/fullduplex/` client tests on the branch (`unit-br.xml`) and on main `62a25c33d` (`unit-main.xml`)
+  in one `vllm/vllm-openai:v0.34.0` CPU container; `driver.log` is the pytest output.
