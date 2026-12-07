@@ -22,3 +22,5 @@ Branch under test: `fix/duplex-stats-ttfp` on vllm-project/vllm-omni main `62a25
   response's-own-turn rule, on the a7/a8 runs and on `s1-smoke-de10ef8f2/` (`python3 offline/rule_compare.py <checkout> <run dir>...`).
 - `u38-unit-bcffba56a/`: `redgreen-old.xml` runs the new previous-turn test on `de10ef8f2` (fails 6030 != 7030),
   `redgreen-br.xml` on `bcffba56a` (passes); `unit-br.xml` / `unit-main.xml` the same suites as `u36` on `bcffba56a` and main.
+- `u41-unit-a9480053d/`: the same suites on `a9480053d` (the branch rebased onto main `43fafa6c5`) and on `43fafa6c5`,
+  plus the previous-turn test on the branch (`redgreen-br.xml`).
