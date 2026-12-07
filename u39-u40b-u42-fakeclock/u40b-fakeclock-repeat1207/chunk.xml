@@ -1,0 +1,465 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="19" skipped="0" tests="90" time="159.743" timestamp="2026-12-07T11:47:23.281311+00:00" hostname="modal"><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[1-30]" time="0.264"><failure message="ValueError: not enough values to unpack (expected 1, got 0)">@pytest.mark.usefixtures("input_clock_model")
+    async def test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit() -&gt; None:
+        h, now = await _open_with_fake_time(extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _speaking_unit(h)
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            h.runner._input_clock.note_progress()
+&gt;           (ack,) = _acks(await _check_timeouts(h))
+            ^^^^^^
+E           ValueError: not enough values to unpack (expected 1, got 0)
+
+tests/engine/duplex/test_session_runner_model_time.py:1203: ValueError</failure></testcase><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[2-30]" time="0.514" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[3-30]" time="0.513" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[4-30]" time="0.508" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[5-30]" time="0.255"><failure message="ValueError: not enough values to unpack (expected 1, got 0)">@pytest.mark.usefixtures("input_clock_model")
+    async def test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit() -&gt; None:
+        h, now = await _open_with_fake_time(extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _speaking_unit(h)
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            h.runner._input_clock.note_progress()
+&gt;           (ack,) = _acks(await _check_timeouts(h))
+            ^^^^^^
+E           ValueError: not enough values to unpack (expected 1, got 0)
+
+tests/engine/duplex/test_session_runner_model_time.py:1203: ValueError</failure></testcase><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[6-30]" time="0.505" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[7-30]" time="0.507" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[8-30]" time="0.507" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[9-30]" time="0.509" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[10-30]" time="0.501" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[11-30]" time="0.510" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[12-30]" time="0.506" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[13-30]" time="0.256"><failure message="ValueError: not enough values to unpack (expected 1, got 0)">@pytest.mark.usefixtures("input_clock_model")
+    async def test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit() -&gt; None:
+        h, now = await _open_with_fake_time(extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _speaking_unit(h)
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            h.runner._input_clock.note_progress()
+&gt;           (ack,) = _acks(await _check_timeouts(h))
+            ^^^^^^
+E           ValueError: not enough values to unpack (expected 1, got 0)
+
+tests/engine/duplex/test_session_runner_model_time.py:1203: ValueError</failure></testcase><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[14-30]" time="0.259"><failure message="ValueError: not enough values to unpack (expected 1, got 0)">@pytest.mark.usefixtures("input_clock_model")
+    async def test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit() -&gt; None:
+        h, now = await _open_with_fake_time(extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _speaking_unit(h)
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            h.runner._input_clock.note_progress()
+&gt;           (ack,) = _acks(await _check_timeouts(h))
+            ^^^^^^
+E           ValueError: not enough values to unpack (expected 1, got 0)
+
+tests/engine/duplex/test_session_runner_model_time.py:1203: ValueError</failure></testcase><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[15-30]" time="0.272"><failure message="ValueError: not enough values to unpack (expected 1, got 0)">@pytest.mark.usefixtures("input_clock_model")
+    async def test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit() -&gt; None:
+        h, now = await _open_with_fake_time(extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _speaking_unit(h)
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            h.runner._input_clock.note_progress()
+&gt;           (ack,) = _acks(await _check_timeouts(h))
+            ^^^^^^
+E           ValueError: not enough values to unpack (expected 1, got 0)
+
+tests/engine/duplex/test_session_runner_model_time.py:1203: ValueError</failure></testcase><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[16-30]" time="0.536" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[17-30]" time="0.521" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[18-30]" time="0.510" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[19-30]" time="0.513" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[20-30]" time="0.252"><failure message="ValueError: not enough values to unpack (expected 1, got 0)">@pytest.mark.usefixtures("input_clock_model")
+    async def test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit() -&gt; None:
+        h, now = await _open_with_fake_time(extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _speaking_unit(h)
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            h.runner._input_clock.note_progress()
+&gt;           (ack,) = _acks(await _check_timeouts(h))
+            ^^^^^^
+E           ValueError: not enough values to unpack (expected 1, got 0)
+
+tests/engine/duplex/test_session_runner_model_time.py:1203: ValueError</failure></testcase><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[21-30]" time="0.512" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[22-30]" time="0.259"><failure message="ValueError: not enough values to unpack (expected 1, got 0)">@pytest.mark.usefixtures("input_clock_model")
+    async def test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit() -&gt; None:
+        h, now = await _open_with_fake_time(extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _speaking_unit(h)
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            h.runner._input_clock.note_progress()
+&gt;           (ack,) = _acks(await _check_timeouts(h))
+            ^^^^^^
+E           ValueError: not enough values to unpack (expected 1, got 0)
+
+tests/engine/duplex/test_session_runner_model_time.py:1203: ValueError</failure></testcase><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[23-30]" time="0.509" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[24-30]" time="0.257"><failure message="ValueError: not enough values to unpack (expected 1, got 0)">@pytest.mark.usefixtures("input_clock_model")
+    async def test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit() -&gt; None:
+        h, now = await _open_with_fake_time(extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _speaking_unit(h)
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            h.runner._input_clock.note_progress()
+&gt;           (ack,) = _acks(await _check_timeouts(h))
+            ^^^^^^
+E           ValueError: not enough values to unpack (expected 1, got 0)
+
+tests/engine/duplex/test_session_runner_model_time.py:1203: ValueError</failure></testcase><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[25-30]" time="0.509" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[26-30]" time="0.257"><failure message="ValueError: not enough values to unpack (expected 1, got 0)">@pytest.mark.usefixtures("input_clock_model")
+    async def test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit() -&gt; None:
+        h, now = await _open_with_fake_time(extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _speaking_unit(h)
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            h.runner._input_clock.note_progress()
+&gt;           (ack,) = _acks(await _check_timeouts(h))
+            ^^^^^^
+E           ValueError: not enough values to unpack (expected 1, got 0)
+
+tests/engine/duplex/test_session_runner_model_time.py:1203: ValueError</failure></testcase><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[27-30]" time="0.502" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[28-30]" time="0.262"><failure message="ValueError: not enough values to unpack (expected 1, got 0)">@pytest.mark.usefixtures("input_clock_model")
+    async def test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit() -&gt; None:
+        h, now = await _open_with_fake_time(extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _speaking_unit(h)
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            h.runner._input_clock.note_progress()
+&gt;           (ack,) = _acks(await _check_timeouts(h))
+            ^^^^^^
+E           ValueError: not enough values to unpack (expected 1, got 0)
+
+tests/engine/duplex/test_session_runner_model_time.py:1203: ValueError</failure></testcase><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[29-30]" time="0.518" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[30-30]" time="0.515" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[1-30]" time="4.337"><failure message="AssertionError: assert [] == [('commit_abo..., 'evt-wait')]&#10;  &#10;  Right contains one more item: ('commit_aborted', 'evt-wait')&#10;  Use -v to get more diff">@pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -&gt; None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+            h.port.submit_gate = asyncio.Event()  # the re-submission stalls in Stage 0
+            h.deliver(
+                tts_output(request_id, samples=24000, text="hello", tts_is_last_chunk=True, finished=True),
+                segment_finished=True,
+            )
+            await asyncio.wait_for(h.port.submit_started.wait(), timeout=2.0)
+            await h.run(append_audio(samples=3200))
+            h.submit(commands.Commit(event_id="evt-wait"))
+            assert [e for e in await h.settle(timeout_s=0.3) if e.type == "error"] == []
+    
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            events = await h.settle(timeout_s=0.5)
+    
+&gt;           assert [(e.code, e.related_event_id) for e in events if e.type == "error"] == [("commit_aborted", "evt-wait")]
+E           AssertionError: assert [] == [('commit_abo..., 'evt-wait')]
+E             
+E             Right contains one more item: ('commit_aborted', 'evt-wait')
+E             Use -v to get more diff
+
+tests/engine/duplex/test_session_runner_model_time.py:1394: AssertionError</failure></testcase><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[2-30]" time="4.338" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[3-30]" time="4.350" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[4-30]" time="4.331" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[5-30]" time="0.514"><failure message="AttributeError: 'NoneType' object has no attribute 'set'">@pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -&gt; None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+&gt;           assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           IndexError: list index out of range
+
+tests/engine/duplex/test_session_runner_model_time.py:1380: IndexError
+
+During handling of the above exception, another exception occurred:
+
+    @pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -&gt; None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+            h.port.submit_gate = asyncio.Event()  # the re-submission stalls in Stage 0
+            h.deliver(
+                tts_output(request_id, samples=24000, text="hello", tts_is_last_chunk=True, finished=True),
+                segment_finished=True,
+            )
+            await asyncio.wait_for(h.port.submit_started.wait(), timeout=2.0)
+            await h.run(append_audio(samples=3200))
+            h.submit(commands.Commit(event_id="evt-wait"))
+            assert [e for e in await h.settle(timeout_s=0.3) if e.type == "error"] == []
+    
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            events = await h.settle(timeout_s=0.5)
+    
+            assert [(e.code, e.related_event_id) for e in events if e.type == "error"] == [("commit_aborted", "evt-wait")]
+            assert _acks(events), "the commit is acknowledged"
+        finally:
+&gt;           h.port.submit_gate.set()
+            ^^^^^^^^^^^^^^^^^^^^^^
+E           AttributeError: 'NoneType' object has no attribute 'set'
+
+tests/engine/duplex/test_session_runner_model_time.py:1397: AttributeError</failure></testcase><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[6-30]" time="0.581"><failure message="AttributeError: 'NoneType' object has no attribute 'set'">@pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -&gt; None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+&gt;           assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           IndexError: list index out of range
+
+tests/engine/duplex/test_session_runner_model_time.py:1380: IndexError
+
+During handling of the above exception, another exception occurred:
+
+    @pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -&gt; None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+            h.port.submit_gate = asyncio.Event()  # the re-submission stalls in Stage 0
+            h.deliver(
+                tts_output(request_id, samples=24000, text="hello", tts_is_last_chunk=True, finished=True),
+                segment_finished=True,
+            )
+            await asyncio.wait_for(h.port.submit_started.wait(), timeout=2.0)
+            await h.run(append_audio(samples=3200))
+            h.submit(commands.Commit(event_id="evt-wait"))
+            assert [e for e in await h.settle(timeout_s=0.3) if e.type == "error"] == []
+    
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            events = await h.settle(timeout_s=0.5)
+    
+            assert [(e.code, e.related_event_id) for e in events if e.type == "error"] == [("commit_aborted", "evt-wait")]
+            assert _acks(events), "the commit is acknowledged"
+        finally:
+&gt;           h.port.submit_gate.set()
+            ^^^^^^^^^^^^^^^^^^^^^^
+E           AttributeError: 'NoneType' object has no attribute 'set'
+
+tests/engine/duplex/test_session_runner_model_time.py:1397: AttributeError</failure></testcase><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[7-30]" time="0.556"><failure message="AttributeError: 'NoneType' object has no attribute 'set'">@pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -&gt; None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+&gt;           assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           IndexError: list index out of range
+
+tests/engine/duplex/test_session_runner_model_time.py:1380: IndexError
+
+During handling of the above exception, another exception occurred:
+
+    @pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -&gt; None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+            h.port.submit_gate = asyncio.Event()  # the re-submission stalls in Stage 0
+            h.deliver(
+                tts_output(request_id, samples=24000, text="hello", tts_is_last_chunk=True, finished=True),
+                segment_finished=True,
+            )
+            await asyncio.wait_for(h.port.submit_started.wait(), timeout=2.0)
+            await h.run(append_audio(samples=3200))
+            h.submit(commands.Commit(event_id="evt-wait"))
+            assert [e for e in await h.settle(timeout_s=0.3) if e.type == "error"] == []
+    
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            events = await h.settle(timeout_s=0.5)
+    
+            assert [(e.code, e.related_event_id) for e in events if e.type == "error"] == [("commit_aborted", "evt-wait")]
+            assert _acks(events), "the commit is acknowledged"
+        finally:
+&gt;           h.port.submit_gate.set()
+            ^^^^^^^^^^^^^^^^^^^^^^
+E           AttributeError: 'NoneType' object has no attribute 'set'
+
+tests/engine/duplex/test_session_runner_model_time.py:1397: AttributeError</failure></testcase><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[8-30]" time="0.510"><failure message="AttributeError: 'NoneType' object has no attribute 'set'">@pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -&gt; None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+&gt;           assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           IndexError: list index out of range
+
+tests/engine/duplex/test_session_runner_model_time.py:1380: IndexError
+
+During handling of the above exception, another exception occurred:
+
+    @pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -&gt; None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+            h.port.submit_gate = asyncio.Event()  # the re-submission stalls in Stage 0
+            h.deliver(
+                tts_output(request_id, samples=24000, text="hello", tts_is_last_chunk=True, finished=True),
+                segment_finished=True,
+            )
+            await asyncio.wait_for(h.port.submit_started.wait(), timeout=2.0)
+            await h.run(append_audio(samples=3200))
+            h.submit(commands.Commit(event_id="evt-wait"))
+            assert [e for e in await h.settle(timeout_s=0.3) if e.type == "error"] == []
+    
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            events = await h.settle(timeout_s=0.5)
+    
+            assert [(e.code, e.related_event_id) for e in events if e.type == "error"] == [("commit_aborted", "evt-wait")]
+            assert _acks(events), "the commit is acknowledged"
+        finally:
+&gt;           h.port.submit_gate.set()
+            ^^^^^^^^^^^^^^^^^^^^^^
+E           AttributeError: 'NoneType' object has no attribute 'set'
+
+tests/engine/duplex/test_session_runner_model_time.py:1397: AttributeError</failure></testcase><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[9-30]" time="4.431" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[10-30]" time="4.379" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[11-30]" time="4.443" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[12-30]" time="4.379" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[13-30]" time="4.341" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[14-30]" time="0.548"><failure message="AttributeError: 'NoneType' object has no attribute 'set'">@pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -&gt; None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+&gt;           assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: assert [] == [('timed_out', 'no_progress')]
+E             
+E             Right contains one more item: ('timed_out', 'no_progress')
+E             Use -v to get more diff
+
+tests/engine/duplex/test_session_runner_model_time.py:1380: AssertionError
+
+During handling of the above exception, another exception occurred:
+
+    @pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -&gt; None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+            h.port.submit_gate = asyncio.Event()  # the re-submission stalls in Stage 0
+            h.deliver(
+                tts_output(request_id, samples=24000, text="hello", tts_is_last_chunk=True, finished=True),
+                segment_finished=True,
+            )
+            await asyncio.wait_for(h.port.submit_started.wait(), timeout=2.0)
+            await h.run(append_audio(samples=3200))
+            h.submit(commands.Commit(event_id="evt-wait"))
+            assert [e for e in await h.settle(timeout_s=0.3) if e.type == "error"] == []
+    
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            events = await h.settle(timeout_s=0.5)
+    
+            assert [(e.code, e.related_event_id) for e in events if e.type == "error"] == [("commit_aborted", "evt-wait")]
+            assert _acks(events), "the commit is acknowledged"
+        finally:
+&gt;           h.port.submit_gate.set()
+            ^^^^^^^^^^^^^^^^^^^^^^
+E           AttributeError: 'NoneType' object has no attribute 'set'
+
+tests/engine/duplex/test_session_runner_model_time.py:1397: AttributeError</failure></testcase><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[15-30]" time="4.328" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[16-30]" time="4.370" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[17-30]" time="4.408" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[18-30]" time="4.398" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[19-30]" time="4.388" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[20-30]" time="4.353" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[21-30]" time="4.391" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[22-30]" time="4.337" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[23-30]" time="4.332" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[24-30]" time="4.322" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[25-30]" time="4.389" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[26-30]" time="4.332"><failure message="AssertionError: assert [] == [('commit_abo..., 'evt-wait')]&#10;  &#10;  Right contains one more item: ('commit_aborted', 'evt-wait')&#10;  Use -v to get more diff">@pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -&gt; None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+            h.port.submit_gate = asyncio.Event()  # the re-submission stalls in Stage 0
+            h.deliver(
+                tts_output(request_id, samples=24000, text="hello", tts_is_last_chunk=True, finished=True),
+                segment_finished=True,
+            )
+            await asyncio.wait_for(h.port.submit_started.wait(), timeout=2.0)
+            await h.run(append_audio(samples=3200))
+            h.submit(commands.Commit(event_id="evt-wait"))
+            assert [e for e in await h.settle(timeout_s=0.3) if e.type == "error"] == []
+    
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            events = await h.settle(timeout_s=0.5)
+    
+&gt;           assert [(e.code, e.related_event_id) for e in events if e.type == "error"] == [("commit_aborted", "evt-wait")]
+E           AssertionError: assert [] == [('commit_abo..., 'evt-wait')]
+E             
+E             Right contains one more item: ('commit_aborted', 'evt-wait')
+E             Use -v to get more diff
+
+tests/engine/duplex/test_session_runner_model_time.py:1394: AssertionError</failure></testcase><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[27-30]" time="4.344" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[28-30]" time="4.356" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[29-30]" time="4.340"><failure message="AssertionError: assert [] == [('commit_abo..., 'evt-wait')]&#10;  &#10;  Right contains one more item: ('commit_aborted', 'evt-wait')&#10;  Use -v to get more diff">@pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -&gt; None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+            h.port.submit_gate = asyncio.Event()  # the re-submission stalls in Stage 0
+            h.deliver(
+                tts_output(request_id, samples=24000, text="hello", tts_is_last_chunk=True, finished=True),
+                segment_finished=True,
+            )
+            await asyncio.wait_for(h.port.submit_started.wait(), timeout=2.0)
+            await h.run(append_audio(samples=3200))
+            h.submit(commands.Commit(event_id="evt-wait"))
+            assert [e for e in await h.settle(timeout_s=0.3) if e.type == "error"] == []
+    
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            events = await h.settle(timeout_s=0.5)
+    
+&gt;           assert [(e.code, e.related_event_id) for e in events if e.type == "error"] == [("commit_aborted", "evt-wait")]
+E           AssertionError: assert [] == [('commit_abo..., 'evt-wait')]
+E             
+E             Right contains one more item: ('commit_aborted', 'evt-wait')
+E             Use -v to get more diff
+
+tests/engine/duplex/test_session_runner_model_time.py:1394: AssertionError</failure></testcase><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[30-30]" time="4.343"><failure message="AssertionError: assert [] == [('commit_abo..., 'evt-wait')]&#10;  &#10;  Right contains one more item: ('commit_aborted', 'evt-wait')&#10;  Use -v to get more diff">@pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -&gt; None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+            h.port.submit_gate = asyncio.Event()  # the re-submission stalls in Stage 0
+            h.deliver(
+                tts_output(request_id, samples=24000, text="hello", tts_is_last_chunk=True, finished=True),
+                segment_finished=True,
+            )
+            await asyncio.wait_for(h.port.submit_started.wait(), timeout=2.0)
+            await h.run(append_audio(samples=3200))
+            h.submit(commands.Commit(event_id="evt-wait"))
+            assert [e for e in await h.settle(timeout_s=0.3) if e.type == "error"] == []
+    
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            events = await h.settle(timeout_s=0.5)
+    
+&gt;           assert [(e.code, e.related_event_id) for e in events if e.type == "error"] == [("commit_aborted", "evt-wait")]
+E           AssertionError: assert [] == [('commit_abo..., 'evt-wait')]
+E             
+E             Right contains one more item: ('commit_aborted', 'evt-wait')
+E             Use -v to get more diff
+
+tests/engine/duplex/test_session_runner_model_time.py:1394: AssertionError</failure></testcase><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[1-30]" time="0.720" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[2-30]" time="0.714" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[3-30]" time="0.711" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[4-30]" time="0.714" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[5-30]" time="0.710" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[6-30]" time="0.715" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[7-30]" time="0.713" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[8-30]" time="0.720" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[9-30]" time="0.716" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[10-30]" time="0.714" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[11-30]" time="0.711" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[12-30]" time="0.713" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[13-30]" time="0.704" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[14-30]" time="0.716" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[15-30]" time="0.709" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[16-30]" time="0.715" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[17-30]" time="0.708" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[18-30]" time="0.713" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[19-30]" time="0.714" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[20-30]" time="0.703" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[21-30]" time="0.711" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[22-30]" time="0.708" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[23-30]" time="0.709" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[24-30]" time="0.712" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[25-30]" time="0.715" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[26-30]" time="0.714" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[27-30]" time="0.715" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[28-30]" time="0.711" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[29-30]" time="0.709" /><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_a_cancel_after_a_deferred_turn_timed_out_does_not_submit_it[30-30]" time="0.708" /></testsuite></testsuites>

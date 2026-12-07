@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="11.550" timestamp="2026-12-07T11:00:32.751204+00:00" hostname="modal"><testcase classname="tests.engine.duplex.test_session_runner_model_time" name="test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit" time="0.269"><failure message="ValueError: not enough values to unpack (expected 1, got 0)">@pytest.mark.usefixtures("input_clock_model")
+    async def test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit() -&gt; None:
+        h, now = await _open_with_fake_time(extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _speaking_unit(h)
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            h.runner._input_clock.note_progress()
+&gt;           (ack,) = _acks(await _check_timeouts(h))
+            ^^^^^^
+E           ValueError: not enough values to unpack (expected 1, got 0)
+
+tests/engine/duplex/test_session_runner_model_time.py:1203: ValueError</failure></testcase></testsuite></testsuites>

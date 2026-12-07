@@ -1,0 +1,744 @@
+Running 90 items in this shard
+F...F.......FFF....F.F.F.F.F..F...FFFF.....F...........F..FF............ [ 80%]
+..................                                                       [100%]
+=================================== FAILURES ===================================
+_ test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[1-30] _
+
+    @pytest.mark.usefixtures("input_clock_model")
+    async def test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit() -> None:
+        h, now = await _open_with_fake_time(extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _speaking_unit(h)
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            h.runner._input_clock.note_progress()
+>           (ack,) = _acks(await _check_timeouts(h))
+            ^^^^^^
+E           ValueError: not enough values to unpack (expected 1, got 0)
+
+tests/engine/duplex/test_session_runner_model_time.py:1203: ValueError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[1-30]
+_ test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[5-30] _
+
+    @pytest.mark.usefixtures("input_clock_model")
+    async def test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit() -> None:
+        h, now = await _open_with_fake_time(extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _speaking_unit(h)
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            h.runner._input_clock.note_progress()
+>           (ack,) = _acks(await _check_timeouts(h))
+            ^^^^^^
+E           ValueError: not enough values to unpack (expected 1, got 0)
+
+tests/engine/duplex/test_session_runner_model_time.py:1203: ValueError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[5-30]
+_ test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[13-30] _
+
+    @pytest.mark.usefixtures("input_clock_model")
+    async def test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit() -> None:
+        h, now = await _open_with_fake_time(extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _speaking_unit(h)
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            h.runner._input_clock.note_progress()
+>           (ack,) = _acks(await _check_timeouts(h))
+            ^^^^^^
+E           ValueError: not enough values to unpack (expected 1, got 0)
+
+tests/engine/duplex/test_session_runner_model_time.py:1203: ValueError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[13-30]
+_ test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[14-30] _
+
+    @pytest.mark.usefixtures("input_clock_model")
+    async def test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit() -> None:
+        h, now = await _open_with_fake_time(extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _speaking_unit(h)
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            h.runner._input_clock.note_progress()
+>           (ack,) = _acks(await _check_timeouts(h))
+            ^^^^^^
+E           ValueError: not enough values to unpack (expected 1, got 0)
+
+tests/engine/duplex/test_session_runner_model_time.py:1203: ValueError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[14-30]
+_ test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[15-30] _
+
+    @pytest.mark.usefixtures("input_clock_model")
+    async def test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit() -> None:
+        h, now = await _open_with_fake_time(extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _speaking_unit(h)
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            h.runner._input_clock.note_progress()
+>           (ack,) = _acks(await _check_timeouts(h))
+            ^^^^^^
+E           ValueError: not enough values to unpack (expected 1, got 0)
+
+tests/engine/duplex/test_session_runner_model_time.py:1203: ValueError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[15-30]
+_ test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[20-30] _
+
+    @pytest.mark.usefixtures("input_clock_model")
+    async def test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit() -> None:
+        h, now = await _open_with_fake_time(extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _speaking_unit(h)
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            h.runner._input_clock.note_progress()
+>           (ack,) = _acks(await _check_timeouts(h))
+            ^^^^^^
+E           ValueError: not enough values to unpack (expected 1, got 0)
+
+tests/engine/duplex/test_session_runner_model_time.py:1203: ValueError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[20-30]
+_ test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[22-30] _
+
+    @pytest.mark.usefixtures("input_clock_model")
+    async def test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit() -> None:
+        h, now = await _open_with_fake_time(extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _speaking_unit(h)
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            h.runner._input_clock.note_progress()
+>           (ack,) = _acks(await _check_timeouts(h))
+            ^^^^^^
+E           ValueError: not enough values to unpack (expected 1, got 0)
+
+tests/engine/duplex/test_session_runner_model_time.py:1203: ValueError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[22-30]
+_ test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[24-30] _
+
+    @pytest.mark.usefixtures("input_clock_model")
+    async def test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit() -> None:
+        h, now = await _open_with_fake_time(extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _speaking_unit(h)
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            h.runner._input_clock.note_progress()
+>           (ack,) = _acks(await _check_timeouts(h))
+            ^^^^^^
+E           ValueError: not enough values to unpack (expected 1, got 0)
+
+tests/engine/duplex/test_session_runner_model_time.py:1203: ValueError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[24-30]
+_ test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[26-30] _
+
+    @pytest.mark.usefixtures("input_clock_model")
+    async def test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit() -> None:
+        h, now = await _open_with_fake_time(extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _speaking_unit(h)
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            h.runner._input_clock.note_progress()
+>           (ack,) = _acks(await _check_timeouts(h))
+            ^^^^^^
+E           ValueError: not enough values to unpack (expected 1, got 0)
+
+tests/engine/duplex/test_session_runner_model_time.py:1203: ValueError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[26-30]
+_ test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[28-30] _
+
+    @pytest.mark.usefixtures("input_clock_model")
+    async def test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit() -> None:
+        h, now = await _open_with_fake_time(extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _speaking_unit(h)
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            h.runner._input_clock.note_progress()
+>           (ack,) = _acks(await _check_timeouts(h))
+            ^^^^^^
+E           ValueError: not enough values to unpack (expected 1, got 0)
+
+tests/engine/duplex/test_session_runner_model_time.py:1203: ValueError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[28-30]
+_ test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[1-30] _
+
+    @pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -> None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+            h.port.submit_gate = asyncio.Event()  # the re-submission stalls in Stage 0
+            h.deliver(
+                tts_output(request_id, samples=24000, text="hello", tts_is_last_chunk=True, finished=True),
+                segment_finished=True,
+            )
+            await asyncio.wait_for(h.port.submit_started.wait(), timeout=2.0)
+            await h.run(append_audio(samples=3200))
+            h.submit(commands.Commit(event_id="evt-wait"))
+            assert [e for e in await h.settle(timeout_s=0.3) if e.type == "error"] == []
+    
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            events = await h.settle(timeout_s=0.5)
+    
+>           assert [(e.code, e.related_event_id) for e in events if e.type == "error"] == [("commit_aborted", "evt-wait")]
+E           AssertionError: assert [] == [('commit_abo..., 'evt-wait')]
+E             
+E             Right contains one more item: ('commit_aborted', 'evt-wait')
+E             Use -v to get more diff
+
+tests/engine/duplex/test_session_runner_model_time.py:1394: AssertionError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[1-30]
+------------------------------ Captured log call -------------------------------
+WARNING  vllm_omni.engine.duplex.session.input_clock:input_clock.py:949 input clock: speaking unit 1 settled after a timeout (no_progress). It keeps its place for its final-stage output: if that never comes, the speaking units after it in this epoch are acknowledged through their own timeouts (output stays correctly attributed)
+_ test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[5-30] _
+
+    @pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -> None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+>           assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           IndexError: list index out of range
+
+tests/engine/duplex/test_session_runner_model_time.py:1380: IndexError
+
+During handling of the above exception, another exception occurred:
+
+    @pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -> None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+            h.port.submit_gate = asyncio.Event()  # the re-submission stalls in Stage 0
+            h.deliver(
+                tts_output(request_id, samples=24000, text="hello", tts_is_last_chunk=True, finished=True),
+                segment_finished=True,
+            )
+            await asyncio.wait_for(h.port.submit_started.wait(), timeout=2.0)
+            await h.run(append_audio(samples=3200))
+            h.submit(commands.Commit(event_id="evt-wait"))
+            assert [e for e in await h.settle(timeout_s=0.3) if e.type == "error"] == []
+    
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            events = await h.settle(timeout_s=0.5)
+    
+            assert [(e.code, e.related_event_id) for e in events if e.type == "error"] == [("commit_aborted", "evt-wait")]
+            assert _acks(events), "the commit is acknowledged"
+        finally:
+>           h.port.submit_gate.set()
+            ^^^^^^^^^^^^^^^^^^^^^^
+E           AttributeError: 'NoneType' object has no attribute 'set'
+
+tests/engine/duplex/test_session_runner_model_time.py:1397: AttributeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[5-30]
+------------------------------ Captured log call -------------------------------
+WARNING  vllm_omni.engine.duplex.session.input_clock:input_clock.py:949 input clock: speaking unit 1 settled after a timeout (no_progress). It keeps its place for its final-stage output: if that never comes, the speaking units after it in this epoch are acknowledged through their own timeouts (output stays correctly attributed)
+_ test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[6-30] _
+
+    @pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -> None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+>           assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           IndexError: list index out of range
+
+tests/engine/duplex/test_session_runner_model_time.py:1380: IndexError
+
+During handling of the above exception, another exception occurred:
+
+    @pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -> None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+            h.port.submit_gate = asyncio.Event()  # the re-submission stalls in Stage 0
+            h.deliver(
+                tts_output(request_id, samples=24000, text="hello", tts_is_last_chunk=True, finished=True),
+                segment_finished=True,
+            )
+            await asyncio.wait_for(h.port.submit_started.wait(), timeout=2.0)
+            await h.run(append_audio(samples=3200))
+            h.submit(commands.Commit(event_id="evt-wait"))
+            assert [e for e in await h.settle(timeout_s=0.3) if e.type == "error"] == []
+    
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            events = await h.settle(timeout_s=0.5)
+    
+            assert [(e.code, e.related_event_id) for e in events if e.type == "error"] == [("commit_aborted", "evt-wait")]
+            assert _acks(events), "the commit is acknowledged"
+        finally:
+>           h.port.submit_gate.set()
+            ^^^^^^^^^^^^^^^^^^^^^^
+E           AttributeError: 'NoneType' object has no attribute 'set'
+
+tests/engine/duplex/test_session_runner_model_time.py:1397: AttributeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[6-30]
+------------------------------ Captured log call -------------------------------
+WARNING  vllm_omni.engine.duplex.session.input_clock:input_clock.py:949 input clock: speaking unit 1 settled after a timeout (no_progress). It keeps its place for its final-stage output: if that never comes, the speaking units after it in this epoch are acknowledged through their own timeouts (output stays correctly attributed)
+_ test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[7-30] _
+
+    @pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -> None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+>           assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           IndexError: list index out of range
+
+tests/engine/duplex/test_session_runner_model_time.py:1380: IndexError
+
+During handling of the above exception, another exception occurred:
+
+    @pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -> None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+            h.port.submit_gate = asyncio.Event()  # the re-submission stalls in Stage 0
+            h.deliver(
+                tts_output(request_id, samples=24000, text="hello", tts_is_last_chunk=True, finished=True),
+                segment_finished=True,
+            )
+            await asyncio.wait_for(h.port.submit_started.wait(), timeout=2.0)
+            await h.run(append_audio(samples=3200))
+            h.submit(commands.Commit(event_id="evt-wait"))
+            assert [e for e in await h.settle(timeout_s=0.3) if e.type == "error"] == []
+    
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            events = await h.settle(timeout_s=0.5)
+    
+            assert [(e.code, e.related_event_id) for e in events if e.type == "error"] == [("commit_aborted", "evt-wait")]
+            assert _acks(events), "the commit is acknowledged"
+        finally:
+>           h.port.submit_gate.set()
+            ^^^^^^^^^^^^^^^^^^^^^^
+E           AttributeError: 'NoneType' object has no attribute 'set'
+
+tests/engine/duplex/test_session_runner_model_time.py:1397: AttributeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[7-30]
+------------------------------ Captured log call -------------------------------
+WARNING  vllm_omni.engine.duplex.session.input_clock:input_clock.py:949 input clock: speaking unit 1 settled after a timeout (no_progress). It keeps its place for its final-stage output: if that never comes, the speaking units after it in this epoch are acknowledged through their own timeouts (output stays correctly attributed)
+_ test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[8-30] _
+
+    @pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -> None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+>           assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           IndexError: list index out of range
+
+tests/engine/duplex/test_session_runner_model_time.py:1380: IndexError
+
+During handling of the above exception, another exception occurred:
+
+    @pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -> None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+            h.port.submit_gate = asyncio.Event()  # the re-submission stalls in Stage 0
+            h.deliver(
+                tts_output(request_id, samples=24000, text="hello", tts_is_last_chunk=True, finished=True),
+                segment_finished=True,
+            )
+            await asyncio.wait_for(h.port.submit_started.wait(), timeout=2.0)
+            await h.run(append_audio(samples=3200))
+            h.submit(commands.Commit(event_id="evt-wait"))
+            assert [e for e in await h.settle(timeout_s=0.3) if e.type == "error"] == []
+    
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            events = await h.settle(timeout_s=0.5)
+    
+            assert [(e.code, e.related_event_id) for e in events if e.type == "error"] == [("commit_aborted", "evt-wait")]
+            assert _acks(events), "the commit is acknowledged"
+        finally:
+>           h.port.submit_gate.set()
+            ^^^^^^^^^^^^^^^^^^^^^^
+E           AttributeError: 'NoneType' object has no attribute 'set'
+
+tests/engine/duplex/test_session_runner_model_time.py:1397: AttributeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[8-30]
+------------------------------ Captured log call -------------------------------
+WARNING  vllm_omni.engine.duplex.session.input_clock:input_clock.py:949 input clock: speaking unit 1 settled after a timeout (no_progress). It keeps its place for its final-stage output: if that never comes, the speaking units after it in this epoch are acknowledged through their own timeouts (output stays correctly attributed)
+_ test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[14-30] _
+
+    @pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -> None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+>           assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: assert [] == [('timed_out', 'no_progress')]
+E             
+E             Right contains one more item: ('timed_out', 'no_progress')
+E             Use -v to get more diff
+
+tests/engine/duplex/test_session_runner_model_time.py:1380: AssertionError
+
+During handling of the above exception, another exception occurred:
+
+    @pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -> None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+            h.port.submit_gate = asyncio.Event()  # the re-submission stalls in Stage 0
+            h.deliver(
+                tts_output(request_id, samples=24000, text="hello", tts_is_last_chunk=True, finished=True),
+                segment_finished=True,
+            )
+            await asyncio.wait_for(h.port.submit_started.wait(), timeout=2.0)
+            await h.run(append_audio(samples=3200))
+            h.submit(commands.Commit(event_id="evt-wait"))
+            assert [e for e in await h.settle(timeout_s=0.3) if e.type == "error"] == []
+    
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            events = await h.settle(timeout_s=0.5)
+    
+            assert [(e.code, e.related_event_id) for e in events if e.type == "error"] == [("commit_aborted", "evt-wait")]
+            assert _acks(events), "the commit is acknowledged"
+        finally:
+>           h.port.submit_gate.set()
+            ^^^^^^^^^^^^^^^^^^^^^^
+E           AttributeError: 'NoneType' object has no attribute 'set'
+
+tests/engine/duplex/test_session_runner_model_time.py:1397: AttributeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[14-30]
+------------------------------ Captured log call -------------------------------
+WARNING  vllm_omni.engine.duplex.session.input_clock:input_clock.py:949 input clock: speaking unit 1 settled after a timeout (no_progress). It keeps its place for its final-stage output: if that never comes, the speaking units after it in this epoch are acknowledged through their own timeouts (output stays correctly attributed)
+_ test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[26-30] _
+
+    @pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -> None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+            h.port.submit_gate = asyncio.Event()  # the re-submission stalls in Stage 0
+            h.deliver(
+                tts_output(request_id, samples=24000, text="hello", tts_is_last_chunk=True, finished=True),
+                segment_finished=True,
+            )
+            await asyncio.wait_for(h.port.submit_started.wait(), timeout=2.0)
+            await h.run(append_audio(samples=3200))
+            h.submit(commands.Commit(event_id="evt-wait"))
+            assert [e for e in await h.settle(timeout_s=0.3) if e.type == "error"] == []
+    
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            events = await h.settle(timeout_s=0.5)
+    
+>           assert [(e.code, e.related_event_id) for e in events if e.type == "error"] == [("commit_aborted", "evt-wait")]
+E           AssertionError: assert [] == [('commit_abo..., 'evt-wait')]
+E             
+E             Right contains one more item: ('commit_aborted', 'evt-wait')
+E             Use -v to get more diff
+
+tests/engine/duplex/test_session_runner_model_time.py:1394: AssertionError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[26-30]
+------------------------------ Captured log call -------------------------------
+WARNING  vllm_omni.engine.duplex.session.input_clock:input_clock.py:949 input clock: speaking unit 1 settled after a timeout (no_progress). It keeps its place for its final-stage output: if that never comes, the speaking units after it in this epoch are acknowledged through their own timeouts (output stays correctly attributed)
+_ test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[29-30] _
+
+    @pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -> None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+            h.port.submit_gate = asyncio.Event()  # the re-submission stalls in Stage 0
+            h.deliver(
+                tts_output(request_id, samples=24000, text="hello", tts_is_last_chunk=True, finished=True),
+                segment_finished=True,
+            )
+            await asyncio.wait_for(h.port.submit_started.wait(), timeout=2.0)
+            await h.run(append_audio(samples=3200))
+            h.submit(commands.Commit(event_id="evt-wait"))
+            assert [e for e in await h.settle(timeout_s=0.3) if e.type == "error"] == []
+    
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            events = await h.settle(timeout_s=0.5)
+    
+>           assert [(e.code, e.related_event_id) for e in events if e.type == "error"] == [("commit_aborted", "evt-wait")]
+E           AssertionError: assert [] == [('commit_abo..., 'evt-wait')]
+E             
+E             Right contains one more item: ('commit_aborted', 'evt-wait')
+E             Use -v to get more diff
+
+tests/engine/duplex/test_session_runner_model_time.py:1394: AssertionError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[29-30]
+------------------------------ Captured log call -------------------------------
+WARNING  vllm_omni.engine.duplex.session.input_clock:input_clock.py:949 input clock: speaking unit 1 settled after a timeout (no_progress). It keeps its place for its final-stage output: if that never comes, the speaking units after it in this epoch are acknowledged through their own timeouts (output stays correctly attributed)
+_ test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[30-30] _
+
+    @pytest.mark.usefixtures("input_clock_model", "fast_input_clock_checks")
+    async def test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded() -> None:
+        """A deferred turn re-submitted into its timed-out slot still gets the maximum unit age as a deadline."""
+        h, now = await _open_with_fake_time(auto_response=False, extra_body=INPUT_CLOCK)
+        try:
+            request_id = await _defer_a_commit_behind_the_active_response(h)
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            await _check_timeouts(h)  # the speaking unit
+            now[0] += DEFAULT_UNIT_TIMEOUT_S
+            assert _units(_acks(await _check_timeouts(h))[-1]) == [("timed_out", "no_progress")]  # the turn's slot
+            h.port.submit_gate = asyncio.Event()  # the re-submission stalls in Stage 0
+            h.deliver(
+                tts_output(request_id, samples=24000, text="hello", tts_is_last_chunk=True, finished=True),
+                segment_finished=True,
+            )
+            await asyncio.wait_for(h.port.submit_started.wait(), timeout=2.0)
+            await h.run(append_audio(samples=3200))
+            h.submit(commands.Commit(event_id="evt-wait"))
+            assert [e for e in await h.settle(timeout_s=0.3) if e.type == "error"] == []
+    
+            now[0] += DEFAULT_UNIT_MAX_AGE_S
+            events = await h.settle(timeout_s=0.5)
+    
+>           assert [(e.code, e.related_event_id) for e in events if e.type == "error"] == [("commit_aborted", "evt-wait")]
+E           AssertionError: assert [] == [('commit_abo..., 'evt-wait')]
+E             
+E             Right contains one more item: ('commit_aborted', 'evt-wait')
+E             Use -v to get more diff
+
+tests/engine/duplex/test_session_runner_model_time.py:1394: AssertionError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[30-30]
+------------------------------ Captured log call -------------------------------
+WARNING  vllm_omni.engine.duplex.session.input_clock:input_clock.py:949 input clock: speaking unit 1 settled after a timeout (no_progress). It keeps its place for its final-stage output: if that never comes, the speaking units after it in this epoch are acknowledged through their own timeouts (output stays correctly attributed)
+=============================== warnings summary ===============================
+vllm_omni/protocol/realtime/audio.py:17
+  /opt/vllm-omni/vllm_omni/protocol/realtime/audio.py:17: DeprecationWarning: 'audioop' is deprecated and slated for removal in Python 3.13
+    from audioop import alaw2lin, lin2alaw, lin2ulaw, ulaw2lin
+
+../../usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/blackwell/blockscaled_contiguous_gather_grouped_gemm_act_fusion.py:3459
+  /usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/blackwell/blockscaled_contiguous_gather_grouped_gemm_act_fusion.py:3459: DeprecationWarning: cutlass.utils.LayoutEnum is deprecated; use cutlass.tensor_utils.LayoutEnum instead. It will be removed in a future release.
+    c_layout: utils.LayoutEnum,
+
+../../usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/blackwell/moe_w4a16_kernel.py:2639
+  /usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/blackwell/moe_w4a16_kernel.py:2639: DeprecationWarning: cutlass.utils.LayoutEnum is deprecated; use cutlass.tensor_utils.LayoutEnum instead. It will be removed in a future release.
+    c_layout: utils.LayoutEnum,
+
+../../usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/utils.py:29
+  /usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/utils.py:29: DeprecationWarning: cutlass.utils.LayoutEnum is deprecated; use cutlass.tensor_utils.LayoutEnum instead. It will be removed in a future release.
+    a_layout: utils.LayoutEnum,
+
+../../usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/utils.py:31
+  /usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/utils.py:31: DeprecationWarning: cutlass.utils.LayoutEnum is deprecated; use cutlass.tensor_utils.LayoutEnum instead. It will be removed in a future release.
+    b_layout: utils.LayoutEnum,
+
+../../usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/utils.py:34
+  /usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/utils.py:34: DeprecationWarning: cutlass.utils.LayoutEnum is deprecated; use cutlass.tensor_utils.LayoutEnum instead. It will be removed in a future release.
+    c_layout: utils.LayoutEnum,
+
+../../usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/contiguous_grouped_gemm_finalize_fusion.py:968
+  /usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/contiguous_grouped_gemm_finalize_fusion.py:968: DeprecationWarning: cutlass.utils.LayoutEnum is deprecated; use cutlass.tensor_utils.LayoutEnum instead. It will be removed in a future release.
+    a_layout: utils.LayoutEnum,
+
+../../usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/contiguous_grouped_gemm_finalize_fusion.py:970
+  /usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/contiguous_grouped_gemm_finalize_fusion.py:970: DeprecationWarning: cutlass.utils.LayoutEnum is deprecated; use cutlass.tensor_utils.LayoutEnum instead. It will be removed in a future release.
+    b_layout: utils.LayoutEnum,
+
+../../usr/local/lib/python3.12/dist-packages/flashinfer/gemm/kernels/grouped_gemm_masked_blackwell.py:427
+  /usr/local/lib/python3.12/dist-packages/flashinfer/gemm/kernels/grouped_gemm_masked_blackwell.py:427: DeprecationWarning: cutlass.utils.LayoutEnum is deprecated; use cutlass.tensor_utils.LayoutEnum instead. It will be removed in a future release.
+    epi_layout: utils.LayoutEnum,
+
+../../usr/local/lib/python3.12/dist-packages/flashinfer/gemm/kernels/grouped_gemm_masked_blackwell.py:2391
+  /usr/local/lib/python3.12/dist-packages/flashinfer/gemm/kernels/grouped_gemm_masked_blackwell.py:2391: DeprecationWarning: cutlass.utils.LayoutEnum is deprecated; use cutlass.tensor_utils.LayoutEnum instead. It will be removed in a future release.
+    c_layout: utils.LayoutEnum,
+
+../../usr/local/lib/python3.12/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:103
+  /usr/local/lib/python3.12/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:103: DeprecationWarning: cutlass.utils.smem_allocator.get_smem_capacity_in_bytes is deprecated; use cutlass.memory.get_smem_capacity_in_bytes instead. It will be removed in a future release.
+    _SMEM_CAPACITY_BYTES = cutlass.utils.get_smem_capacity_in_bytes("sm_100")
+
+../../usr/local/lib/python3.12/dist-packages/flashinfer/gemm/kernels/grouped_gemm_masked_rubin.py:218
+  /usr/local/lib/python3.12/dist-packages/flashinfer/gemm/kernels/grouped_gemm_masked_rubin.py:218: DeprecationWarning: cutlass.utils.LayoutEnum is deprecated; use cutlass.tensor_utils.LayoutEnum instead. It will be removed in a future release.
+    c_layout: utils.LayoutEnum,
+
+../../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95
+../../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95
+  /usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+../../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+  /usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55
+../../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55
+  /usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+=========================== short test summary info ============================
+FAILED tests/engine/duplex/test_session_runner_model_time.py::test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[1-30]
+FAILED tests/engine/duplex/test_session_runner_model_time.py::test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[5-30]
+FAILED tests/engine/duplex/test_session_runner_model_time.py::test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[13-30]
+FAILED tests/engine/duplex/test_session_runner_model_time.py::test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[14-30]
+FAILED tests/engine/duplex/test_session_runner_model_time.py::test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[15-30]
+FAILED tests/engine/duplex/test_session_runner_model_time.py::test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[20-30]
+FAILED tests/engine/duplex/test_session_runner_model_time.py::test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[22-30]
+FAILED tests/engine/duplex/test_session_runner_model_time.py::test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[24-30]
+FAILED tests/engine/duplex/test_session_runner_model_time.py::test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[26-30]
+FAILED tests/engine/duplex/test_session_runner_model_time.py::test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit[28-30]
+FAILED tests/engine/duplex/test_session_runner_model_time.py::test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[1-30]
+FAILED tests/engine/duplex/test_session_runner_model_time.py::test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[5-30]
+FAILED tests/engine/duplex/test_session_runner_model_time.py::test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[6-30]
+FAILED tests/engine/duplex/test_session_runner_model_time.py::test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[7-30]
+FAILED tests/engine/duplex/test_session_runner_model_time.py::test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[8-30]
+FAILED tests/engine/duplex/test_session_runner_model_time.py::test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[14-30]
+FAILED tests/engine/duplex/test_session_runner_model_time.py::test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[26-30]
+FAILED tests/engine/duplex/test_session_runner_model_time.py::test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[29-30]
+FAILED tests/engine/duplex/test_session_runner_model_time.py::test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded[30-30]
+19 failed, 71 passed, 17 warnings in 159.75s (0:02:39)
+===== chunk rc 1
+Running 90 items in this shard
+........................................................................ [ 80%]
+..................                                                       [100%]
+=============================== warnings summary ===============================
+vllm_omni/__init__.py:22
+  /opt/trees/main/vllm_omni/__init__.py:22: RuntimeWarning: Failed to import version from _version.py: No module named 'vllm_omni._version'
+  This typically happens in development mode before building.
+  Using fallback version 'dev'.
+    from .version import __version__, __version_tuple__  # isort:skip # noqa: F401
+
+vllm_omni/protocol/realtime/audio.py:17
+  /opt/trees/main/vllm_omni/protocol/realtime/audio.py:17: DeprecationWarning: 'audioop' is deprecated and slated for removal in Python 3.13
+    from audioop import alaw2lin, lin2alaw, lin2ulaw, ulaw2lin
+
+../../../usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/blackwell/blockscaled_contiguous_gather_grouped_gemm_act_fusion.py:3459
+  /usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/blackwell/blockscaled_contiguous_gather_grouped_gemm_act_fusion.py:3459: DeprecationWarning: cutlass.utils.LayoutEnum is deprecated; use cutlass.tensor_utils.LayoutEnum instead. It will be removed in a future release.
+    c_layout: utils.LayoutEnum,
+
+../../../usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/blackwell/moe_w4a16_kernel.py:2639
+  /usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/blackwell/moe_w4a16_kernel.py:2639: DeprecationWarning: cutlass.utils.LayoutEnum is deprecated; use cutlass.tensor_utils.LayoutEnum instead. It will be removed in a future release.
+    c_layout: utils.LayoutEnum,
+
+../../../usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/utils.py:29
+  /usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/utils.py:29: DeprecationWarning: cutlass.utils.LayoutEnum is deprecated; use cutlass.tensor_utils.LayoutEnum instead. It will be removed in a future release.
+    a_layout: utils.LayoutEnum,
+
+../../../usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/utils.py:31
+  /usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/utils.py:31: DeprecationWarning: cutlass.utils.LayoutEnum is deprecated; use cutlass.tensor_utils.LayoutEnum instead. It will be removed in a future release.
+    b_layout: utils.LayoutEnum,
+
+../../../usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/utils.py:34
+  /usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/utils.py:34: DeprecationWarning: cutlass.utils.LayoutEnum is deprecated; use cutlass.tensor_utils.LayoutEnum instead. It will be removed in a future release.
+    c_layout: utils.LayoutEnum,
+
+../../../usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/contiguous_grouped_gemm_finalize_fusion.py:968
+  /usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/contiguous_grouped_gemm_finalize_fusion.py:968: DeprecationWarning: cutlass.utils.LayoutEnum is deprecated; use cutlass.tensor_utils.LayoutEnum instead. It will be removed in a future release.
+    a_layout: utils.LayoutEnum,
+
+../../../usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/contiguous_grouped_gemm_finalize_fusion.py:970
+  /usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/contiguous_grouped_gemm_finalize_fusion.py:970: DeprecationWarning: cutlass.utils.LayoutEnum is deprecated; use cutlass.tensor_utils.LayoutEnum instead. It will be removed in a future release.
+    b_layout: utils.LayoutEnum,
+
+../../../usr/local/lib/python3.12/dist-packages/flashinfer/gemm/kernels/grouped_gemm_masked_blackwell.py:427
+  /usr/local/lib/python3.12/dist-packages/flashinfer/gemm/kernels/grouped_gemm_masked_blackwell.py:427: DeprecationWarning: cutlass.utils.LayoutEnum is deprecated; use cutlass.tensor_utils.LayoutEnum instead. It will be removed in a future release.
+    epi_layout: utils.LayoutEnum,
+
+../../../usr/local/lib/python3.12/dist-packages/flashinfer/gemm/kernels/grouped_gemm_masked_blackwell.py:2391
+  /usr/local/lib/python3.12/dist-packages/flashinfer/gemm/kernels/grouped_gemm_masked_blackwell.py:2391: DeprecationWarning: cutlass.utils.LayoutEnum is deprecated; use cutlass.tensor_utils.LayoutEnum instead. It will be removed in a future release.
+    c_layout: utils.LayoutEnum,
+
+../../../usr/local/lib/python3.12/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:103
+  /usr/local/lib/python3.12/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:103: DeprecationWarning: cutlass.utils.smem_allocator.get_smem_capacity_in_bytes is deprecated; use cutlass.memory.get_smem_capacity_in_bytes instead. It will be removed in a future release.
+    _SMEM_CAPACITY_BYTES = cutlass.utils.get_smem_capacity_in_bytes("sm_100")
+
+../../../usr/local/lib/python3.12/dist-packages/flashinfer/gemm/kernels/grouped_gemm_masked_rubin.py:218
+  /usr/local/lib/python3.12/dist-packages/flashinfer/gemm/kernels/grouped_gemm_masked_rubin.py:218: DeprecationWarning: cutlass.utils.LayoutEnum is deprecated; use cutlass.tensor_utils.LayoutEnum instead. It will be removed in a future release.
+    c_layout: utils.LayoutEnum,
+
+../../../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95
+../../../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95
+  /usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+../../../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+  /usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../../../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55
+../../../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55
+  /usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+90 passed, 18 warnings in 179.18s (0:02:59)
+===== main rc 0
