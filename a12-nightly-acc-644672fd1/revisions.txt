@@ -1,0 +1,8 @@
+branch: perf/minicpmo-duplex-kstep-graph 644672fd1 (main 62a25c33d merged into 6513a7897; no conflicts, code unchanged)
+main: 62a25c33d
+vLLM: 0.34.0 (vllm/vllm-openai:v0.34.0)
+GPU: 2x A100-80GB, one container; judge Qwen/Qwen2.5-VL-7B-Instruct on GPU 1
+Order: qwarm (branch, 16 sessions, throwaway, absorbs the first-start Stage-0 stall), qmain, qbr
+Case: the nightly Omni-DuplexEval case (minicpmo_4_5.yaml, max_sessions 8, collect_stats, 120 PR_correction ids,
+      question mix, 2 warm-ups, c8). No debug edit in this run, so no raw session.stats or reply audio dumps.
+Input media (mp4/mp3 under responses/) left out.

@@ -1,0 +1,698 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="20" skipped="0" tests="177" time="33.862" timestamp="2026-12-07T10:21:17.407801+00:00" hostname="modal"><testcase classname="tests.core.sched.test_minicpmo_terminal_cancel" name="test_abort_while_the_terminal_forward_is_in_flight" time="0.006" /><testcase classname="tests.core.sched.test_minicpmo_terminal_cancel" name="test_abort_before_the_terminal_forward_is_booked" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_cancel" name="test_abort_after_the_terminal_forward_finished_is_a_no_op" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_preempt" name="test_preemption_while_the_terminal_forward_is_in_flight" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_preempt" name="test_overlapping_recompute_chunks_after_preemption" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_preempt" name="test_stale_output_commits_the_final_token_after_preemption" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_preempt" name="test_negative_in_flight_count_is_logged" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_preempt" name="test_overlapping_recompute_publishes_the_recomputed_final_row" time="0.004"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">def test_overlapping_recompute_publishes_the_recomputed_final_row():
+        """The overlap case through real schedule() and the published outputs (output cache off).
+    
+        Stale and recomputed rows carry different hidden states; the length stop must
+        publish the recomputed final token's own row.
+        """
+        from vllm.v1.engine import FinishReason
+    
+        from tests.core.sched.test_minicpmo_terminal_prefix_hit import (
+            DRAFT_ID,
+            FINAL,
+            NUM_BLOCKS,
+            PROMPT,
+            RECOMPUTED,
+            STALE,
+            _booked,
+            _publish,
+            _request,
+            _rows_of,
+            _scheduler,
+        )
+    
+&gt;       scheduler = _scheduler(False, num_spec=0)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_minicpmo_terminal_preempt.py:203: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:71: in _scheduler
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_readmitted_terminal_forward_is_draft_free[prefix_hit]" time="0.002"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">prefix_caching = True
+
+    @pytest.mark.parametrize("prefix_caching", [True, False], ids=["prefix_hit", "cold"])
+    def test_readmitted_terminal_forward_is_draft_free(prefix_caching):
+&gt;       scheduler = _scheduler(prefix_caching)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:170: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:71: in _scheduler
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_readmitted_terminal_forward_is_draft_free[cold]" time="0.003"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">prefix_caching = False
+
+    @pytest.mark.parametrize("prefix_caching", [True, False], ids=["prefix_hit", "cold"])
+    def test_readmitted_terminal_forward_is_draft_free(prefix_caching):
+&gt;       scheduler = _scheduler(prefix_caching)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:170: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:71: in _scheduler
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_ordinary_readmission_keeps_its_draft_slots" time="0.002"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">def test_ordinary_readmission_keeps_its_draft_slots():
+&gt;       scheduler = _scheduler(True)
+                    ^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:203: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:71: in _scheduler
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_recompute_after_the_emitted_own_row[stale_row_emitted-prefix_hit]" time="0.003"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">prefix_caching = True, stale_row = True
+
+    @pytest.mark.parametrize("prefix_caching", [True, False], ids=["prefix_hit", "cold"])
+    @pytest.mark.parametrize("stale_row", [True, False], ids=["stale_row_emitted", "stale_row_dropped"])
+    def test_recompute_after_the_emitted_own_row(prefix_caching, stale_row):
+        """Drafts off: the terminal forward is preempted in flight and its stale output returns.
+    
+        With the stage-0 prefix cache the recompute carries no rows (all were delivered);
+        the stop holds only if the stale output ended at the own row.
+        """
+&gt;       scheduler = _scheduler(prefix_caching, num_spec=0)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:243: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:71: in _scheduler
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_recompute_after_the_emitted_own_row[stale_row_emitted-cold]" time="0.002"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">prefix_caching = False, stale_row = True
+
+    @pytest.mark.parametrize("prefix_caching", [True, False], ids=["prefix_hit", "cold"])
+    @pytest.mark.parametrize("stale_row", [True, False], ids=["stale_row_emitted", "stale_row_dropped"])
+    def test_recompute_after_the_emitted_own_row(prefix_caching, stale_row):
+        """Drafts off: the terminal forward is preempted in flight and its stale output returns.
+    
+        With the stage-0 prefix cache the recompute carries no rows (all were delivered);
+        the stop holds only if the stale output ended at the own row.
+        """
+&gt;       scheduler = _scheduler(prefix_caching, num_spec=0)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:243: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:71: in _scheduler
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_recompute_after_the_emitted_own_row[stale_row_dropped-prefix_hit]" time="0.002"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">prefix_caching = True, stale_row = False
+
+    @pytest.mark.parametrize("prefix_caching", [True, False], ids=["prefix_hit", "cold"])
+    @pytest.mark.parametrize("stale_row", [True, False], ids=["stale_row_emitted", "stale_row_dropped"])
+    def test_recompute_after_the_emitted_own_row(prefix_caching, stale_row):
+        """Drafts off: the terminal forward is preempted in flight and its stale output returns.
+    
+        With the stage-0 prefix cache the recompute carries no rows (all were delivered);
+        the stop holds only if the stale output ended at the own row.
+        """
+&gt;       scheduler = _scheduler(prefix_caching, num_spec=0)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:243: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:71: in _scheduler
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_recompute_after_the_emitted_own_row[stale_row_dropped-cold]" time="0.002"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">prefix_caching = False, stale_row = False
+
+    @pytest.mark.parametrize("prefix_caching", [True, False], ids=["prefix_hit", "cold"])
+    @pytest.mark.parametrize("stale_row", [True, False], ids=["stale_row_emitted", "stale_row_dropped"])
+    def test_recompute_after_the_emitted_own_row(prefix_caching, stale_row):
+        """Drafts off: the terminal forward is preempted in flight and its stale output returns.
+    
+        With the stage-0 prefix cache the recompute carries no rows (all were delivered);
+        the stop holds only if the stale output ended at the own row.
+        """
+&gt;       scheduler = _scheduler(prefix_caching, num_spec=0)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:243: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:71: in _scheduler
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_empty_recompute_is_accepted_only_after_this_rows_emission[stale_row_other_position]" time="0.002"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">damage = 'stale_row_other_position'
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x2b4d60951cd0&gt;
+
+    @pytest.mark.parametrize(
+        "damage",
+        ["stale_row_other_position", "empty_without_prefix_cache", "empty_without_output_cache", "reused_request_id"],
+    )
+    def test_empty_recompute_is_accepted_only_after_this_rows_emission(damage, monkeypatch):
+        """The record is tied to the stop's token and position, to the prefix-cache trim, and to one request."""
+        prefix_caching = damage != "empty_without_prefix_cache"
+&gt;       scheduler = _scheduler(prefix_caching, num_spec=0)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:282: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:71: in _scheduler
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_empty_recompute_is_accepted_only_after_this_rows_emission[empty_without_prefix_cache]" time="0.002"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">damage = 'empty_without_prefix_cache'
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x2b4d60952ab0&gt;
+
+    @pytest.mark.parametrize(
+        "damage",
+        ["stale_row_other_position", "empty_without_prefix_cache", "empty_without_output_cache", "reused_request_id"],
+    )
+    def test_empty_recompute_is_accepted_only_after_this_rows_emission(damage, monkeypatch):
+        """The record is tied to the stop's token and position, to the prefix-cache trim, and to one request."""
+        prefix_caching = damage != "empty_without_prefix_cache"
+&gt;       scheduler = _scheduler(prefix_caching, num_spec=0)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:282: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:71: in _scheduler
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_empty_recompute_is_accepted_only_after_this_rows_emission[empty_without_output_cache]" time="0.002"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">damage = 'empty_without_output_cache'
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x2b4d60953a40&gt;
+
+    @pytest.mark.parametrize(
+        "damage",
+        ["stale_row_other_position", "empty_without_prefix_cache", "empty_without_output_cache", "reused_request_id"],
+    )
+    def test_empty_recompute_is_accepted_only_after_this_rows_emission(damage, monkeypatch):
+        """The record is tied to the stop's token and position, to the prefix-cache trim, and to one request."""
+        prefix_caching = damage != "empty_without_prefix_cache"
+&gt;       scheduler = _scheduler(prefix_caching, num_spec=0)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:282: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:71: in _scheduler
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_empty_recompute_is_accepted_only_after_this_rows_emission[reused_request_id]" time="0.002"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">damage = 'reused_request_id'
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x2b4d609555b0&gt;
+
+    @pytest.mark.parametrize(
+        "damage",
+        ["stale_row_other_position", "empty_without_prefix_cache", "empty_without_output_cache", "reused_request_id"],
+    )
+    def test_empty_recompute_is_accepted_only_after_this_rows_emission(damage, monkeypatch):
+        """The record is tied to the stop's token and position, to the prefix-cache trim, and to one request."""
+        prefix_caching = damage != "empty_without_prefix_cache"
+&gt;       scheduler = _scheduler(prefix_caching, num_spec=0)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:282: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:71: in _scheduler
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_output_cache_opt_in[llm-turn-False-True]" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_output_cache_opt_in[llm-turn-True-False]" time="0.013" /><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_output_cache_opt_in[llm-duplex-False-False]" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_output_cache_opt_in[tts-turn-False-False]" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_running_prefix_cache_reset_keeps_the_final_row[stale_then_readmit-output_cache]" time="0.002"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">prefix_caching = True, stale_first = True
+
+    @pytest.mark.parametrize("prefix_caching", [True, False], ids=["output_cache", "cold"])
+    @pytest.mark.parametrize("stale_first", [True, False], ids=["stale_then_readmit", "readmit_then_stale"])
+    def test_running_prefix_cache_reset_keeps_the_final_row(prefix_caching, stale_first):
+        """Drafts off: reset_prefix_cache(reset_running_requests=True) preempts the terminal forward in flight.
+    
+        Its stale output is dropped, while the worker's delivery watermark already counts the row,
+        so with the output cache the recompute carries no rows. The final row must still reach the
+        Talker exactly once and the request must keep its length stop.
+        """
+&gt;       scheduler = _scheduler(prefix_caching, num_spec=0)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:390: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:71: in _scheduler
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_running_prefix_cache_reset_keeps_the_final_row[stale_then_readmit-cold]" time="0.002"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">prefix_caching = False, stale_first = True
+
+    @pytest.mark.parametrize("prefix_caching", [True, False], ids=["output_cache", "cold"])
+    @pytest.mark.parametrize("stale_first", [True, False], ids=["stale_then_readmit", "readmit_then_stale"])
+    def test_running_prefix_cache_reset_keeps_the_final_row(prefix_caching, stale_first):
+        """Drafts off: reset_prefix_cache(reset_running_requests=True) preempts the terminal forward in flight.
+    
+        Its stale output is dropped, while the worker's delivery watermark already counts the row,
+        so with the output cache the recompute carries no rows. The final row must still reach the
+        Talker exactly once and the request must keep its length stop.
+        """
+&gt;       scheduler = _scheduler(prefix_caching, num_spec=0)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:390: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:71: in _scheduler
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_running_prefix_cache_reset_keeps_the_final_row[readmit_then_stale-output_cache]" time="0.002"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">prefix_caching = True, stale_first = False
+
+    @pytest.mark.parametrize("prefix_caching", [True, False], ids=["output_cache", "cold"])
+    @pytest.mark.parametrize("stale_first", [True, False], ids=["stale_then_readmit", "readmit_then_stale"])
+    def test_running_prefix_cache_reset_keeps_the_final_row(prefix_caching, stale_first):
+        """Drafts off: reset_prefix_cache(reset_running_requests=True) preempts the terminal forward in flight.
+    
+        Its stale output is dropped, while the worker's delivery watermark already counts the row,
+        so with the output cache the recompute carries no rows. The final row must still reach the
+        Talker exactly once and the request must keep its length stop.
+        """
+&gt;       scheduler = _scheduler(prefix_caching, num_spec=0)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:390: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:71: in _scheduler
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_running_prefix_cache_reset_keeps_the_final_row[readmit_then_stale-cold]" time="0.003"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">prefix_caching = False, stale_first = False
+
+    @pytest.mark.parametrize("prefix_caching", [True, False], ids=["output_cache", "cold"])
+    @pytest.mark.parametrize("stale_first", [True, False], ids=["stale_then_readmit", "readmit_then_stale"])
+    def test_running_prefix_cache_reset_keeps_the_final_row(prefix_caching, stale_first):
+        """Drafts off: reset_prefix_cache(reset_running_requests=True) preempts the terminal forward in flight.
+    
+        Its stale output is dropped, while the worker's delivery watermark already counts the row,
+        so with the output cache the recompute carries no rows. The final row must still reach the
+        Talker exactly once and the request must keep its length stop.
+        """
+&gt;       scheduler = _scheduler(prefix_caching, num_spec=0)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:390: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:71: in _scheduler
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_length_stop_leaves_the_final_token_unconsumed[ordinary]" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_length_stop_leaves_the_final_token_unconsumed[correction]" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_length_stop_leaves_the_final_token_unconsumed[bonus]" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_length_stop_consumes_the_final_token_before_finishing[ordinary]" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_length_stop_consumes_the_final_token_before_finishing[correction]" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_length_stop_consumes_the_final_token_before_finishing[bonus]" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_terminal_forward_must_return_the_committed_own_row[id]" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_terminal_forward_must_return_the_committed_own_row[position]" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_terminal_forward_must_return_the_committed_own_row[absent]" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_terminal_forward_must_return_the_committed_own_row[extra-row]" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_eos_stop_finishes_without_a_terminal_forward[151645]" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_eos_stop_finishes_without_a_terminal_forward[151704]" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_end_token_at_the_length_limit_stops_without_a_terminal_forward" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_length_stop_after_an_end_token_outside_the_stop_list_ends_length_capped" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_length_limit_inside_accepted_drafts_finishes_without_a_terminal_forward" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_length_stop_is_unchanged_outside_ordinary_turn_minicpmo[other-model]" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_length_stop_is_unchanged_outside_ordinary_turn_minicpmo[duplex]" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_step_that_may_end_the_reply_holds_the_next_schedule" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_step_far_from_the_limit_is_not_held" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_terminal_forward_is_draft_free_and_never_scheduled_twice" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_other_models_are_never_held" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_context_limit_stop_keeps_the_length_finish[ordinary]" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_context_limit_stop_keeps_the_length_finish[correction]" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_release_keeps_an_eligible_step_written_during_schedule" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_resumable_session_keeps_the_existing_length_stop" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_own_row_check_needs_consecutive_rows_ending_at_the_final_token[single]" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_own_row_check_needs_consecutive_rows_ending_at_the_final_token[recompute]" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_own_row_check_needs_consecutive_rows_ending_at_the_final_token[draft-after]" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_own_row_check_needs_consecutive_rows_ending_at_the_final_token[row-count]" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_own_row_check_needs_consecutive_rows_ending_at_the_final_token[wrong-id]" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_own_row_check_needs_consecutive_rows_ending_at_the_final_token[duplicate]" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_text_only_length_stop_finishes_without_a_terminal_forward[ordinary]" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_text_only_length_stop_finishes_without_a_terminal_forward[correction]" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_text_only_length_stop_finishes_without_a_terminal_forward[bonus]" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_returned_stage_payload_still_takes_the_terminal_forward" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_terminal_hold_needs_a_row_consumer[none]" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_terminal_hold_needs_a_row_consumer[text_only]" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_row" name="test_terminal_hold_needs_a_row_consumer[returns_stage_payload]" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_schedule" name="test_schedule_skips_a_held_decode_and_restores_its_step" time="0.002"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x2b4d609451f0&gt;
+
+    def test_schedule_skips_a_held_decode_and_restores_its_step(monkeypatch):
+&gt;       scheduler = _real_scheduler(num_blocks=8)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_minicpmo_terminal_schedule.py:22: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/core/sched/test_omni_recompute_preemption.py:30: in _scheduler
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_native_talker_waiting_for_prompt_consumes_boundary_without_decode[False]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_native_talker_waiting_for_prompt_consumes_boundary_without_decode[True]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_ordinary_native_talker_prefills_when_first_chunk_and_terminal_coalesce" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_post_step_drafts_do_not_cross_streaming_segment[WAITING_FOR_STREAMING_REQ-3-expected0]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_post_step_drafts_do_not_cross_streaming_segment[WAITING-2-expected1]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_post_step_drafts_do_not_cross_streaming_segment[RUNNING-3-expected2]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_resumable_segment_stop_reconciles_async_placeholders[0]" time="0.011" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_resumable_segment_stop_reconciles_async_placeholders[1]" time="0.011" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_resumable_segment_stop_reconciles_async_placeholders[2]" time="0.011" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_resumable_session_terminal_is_not_marked_as_segment_boundary" time="0.011" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_update_from_output_settles_in_flight_tokens" time="0.011" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_resumable_segment_boundary_keeps_pre_transition_send_watermark" time="0.013" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_dflash_boundary_send_keeps_the_previous_prompt" time="0.012" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_running_decode_step_without_inter_stage_payload_does_not_raise[downstream-no_tokens-no_opt_in]" time="0.011" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_running_decode_step_without_inter_stage_payload_does_not_raise[downstream-no_tokens-cosyvoice3]" time="0.011" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_running_decode_step_without_inter_stage_payload_does_not_raise[downstream-no_tokens-full_token_history]" time="0.010" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_running_decode_step_without_inter_stage_payload_does_not_raise[downstream-sampled_token-no_opt_in]" time="0.010" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_running_decode_step_without_inter_stage_payload_does_not_raise[downstream-sampled_token-cosyvoice3]" time="0.012" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_running_decode_step_without_inter_stage_payload_does_not_raise[downstream-sampled_token-full_token_history]" time="0.610" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_running_decode_step_without_inter_stage_payload_does_not_raise[stage0_final-no_tokens-no_opt_in]" time="0.011" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_running_decode_step_without_inter_stage_payload_does_not_raise[stage0_final-no_tokens-cosyvoice3]" time="0.010" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_running_decode_step_without_inter_stage_payload_does_not_raise[stage0_final-no_tokens-full_token_history]" time="0.009" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_running_decode_step_without_inter_stage_payload_does_not_raise[stage0_final-sampled_token-no_opt_in]" time="0.012" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_running_decode_step_without_inter_stage_payload_does_not_raise[stage0_final-sampled_token-cosyvoice3]" time="0.011" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_running_decode_step_without_inter_stage_payload_does_not_raise[stage0_final-sampled_token-full_token_history]" time="0.010" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_queued_streaming_update_on_async_stop_fences_in_flight_once" time="0.011" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stale_async_frame_is_dropped_before_output_processing" time="0.013" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_legacy_stale_async_marker_bypasses_real_placeholder_accounting" time="0.005" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_streaming_update_discards_outstanding_async_placeholder_token" time="0.002" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_streaming_update_keeps_all_computed_tokens_without_placeholder" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_plain_streaming_update_keeps_the_first_chunk_text" time="0.002" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_replace_flag_in_additional_information_replaces_the_prompt[text-nested]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_replace_flag_in_additional_information_replaces_the_prompt[text-wire-key]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_replace_flag_in_additional_information_replaces_the_prompt[blank-text-nested]" time="0.004" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_replace_flag_in_additional_information_replaces_the_prompt[blank-text-wire-key]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_qwen3_tts_stage0_check_accepts_only_text_a_plain_update_keeps[info-text]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_qwen3_tts_stage0_check_accepts_only_text_a_plain_update_keeps[info-text-ids]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_qwen3_tts_stage0_check_accepts_only_text_a_plain_update_keeps[info-and-buffer-text]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_qwen3_tts_stage0_check_accepts_only_text_a_plain_update_keeps[buffer-only-text]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_streaming_update_keeps_full_hash_block" time="0.002" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage_without_window_policy_leaves_duplex_append_to_upstream" time="0.002" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_basic_window_rebuilds_below_low_watermark" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_context_window_compacts_dropped_speech" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_window_uses_confirmed_span_and_terminator[0-False-off]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_window_uses_confirmed_span_and_terminator[0-False-basic]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_window_uses_confirmed_span_and_terminator[0-True-off]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_window_uses_confirmed_span_and_terminator[0-True-basic]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_window_uses_confirmed_span_and_terminator[1-False-off]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_window_uses_confirmed_span_and_terminator[1-False-basic]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_window_uses_confirmed_span_and_terminator[1-True-off]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_window_uses_confirmed_span_and_terminator[1-True-basic]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_window_rebuild_that_overflows_max_model_len_finishes_the_session" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_window_rebuild_that_leaves_room_to_sample_replaces_the_prompt" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_window_open_start_zero_is_not_replaced_by_the_context_reserve" time="0.002" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_window_open_start_falls_back_to_the_context_reserve_when_unset" time="0.002" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_serialized_joyai_meta_is_a_replace_flag" time="0.002" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_joyai_serialized_payload_replaces_talker_codec_instead_of_appending" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_talker_update_without_replace_flag_keeps_old_codec" time="0.002" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_explicit_streaming_payload_replaces_placeholder_prompt" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_explicit_model_intermediate_prompt_replacement_releases_cache_and_watermark" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_talker_capacity_exact_fit_extends_from_declared_length_without_ids_prompt" time="0.002" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_talker_first_update_seeds_sender_condition_tracking" time="0.002" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_talker_first_sliding_update_recomputes_from_seeded_condition" time="0.004" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_talker_invalid_condition_sequence_does_not_advance_tracking[None-missing streaming_condition_seq]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_talker_invalid_condition_sequence_does_not_advance_tracking[0-expected=1, received=0]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_talker_invalid_condition_sequence_does_not_advance_tracking[2-expected=1, received=2]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_talker_first_update_that_cannot_fit_window_is_request_local" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_talker_capacity_overflow_recomputes_then_resumes_accumulation" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_talker_invalid_capacity_update_is_reported_per_request" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_ready_async_chunk_prompt_replacement_releases_stale_kv_once" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_chunk_segment_cleanup_keeps_requeued_resumable_receiver" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_chunk_segment_cleanup_keeps_explicit_update_stage_parked[False-duplex]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_chunk_segment_cleanup_keeps_explicit_update_stage_parked[True-turn]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_streaming_update_that_overflows_max_model_len_finishes_the_session" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_late_append_cannot_recreate_an_overflowed_session_before_abort" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_overflow_guard_survives_eager_abort_until_fifo_cleanup[False]" time="0.009" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_overflow_guard_survives_eager_abort_until_fifo_cleanup[True]" time="0.007" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_streaming_update_that_fills_max_model_len_exactly_finishes_the_session" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_streaming_update_that_leaves_room_to_sample_is_applied" time="0.002" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_streaming_update_keeps_room_for_every_token_sampled_per_step" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_stage0_streaming_update_overflow_counts_an_uncomputed_prompt" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_queued_streaming_update_that_overflows_does_not_return_to_admission" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_queued_overflow_releases_carry_snapshot" time="0.011"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">tmp_path = PosixPath('/tmp/pytest-of-root/pytest-2/test_queued_overflow_releases_0')
+
+    def test_queued_overflow_releases_carry_snapshot(tmp_path: Path) -&gt; None:
+&gt;       sched = make_engine_duplex_scheduler(tmp_path, max_model_len=64, sliding_window=64)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_omni_ar_scheduler_streaming.py:2021: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/helpers/duplex_scheduler.py:57: in make_engine_duplex_scheduler
+    vllm_config = VllmConfig(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_queued_streaming_update_that_fits_still_resumes_the_session" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_text_input_wait_reserves_capacity_without_blocking_another_request[False]" time="23.393" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_text_input_wait_reserves_capacity_without_blocking_another_request[True]" time="0.010" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_text_input_wait_restores_queues_and_limits_after_upstream_failure[False]" time="0.009" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_text_input_wait_restores_queues_and_limits_after_upstream_failure[True]" time="0.009" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_text_input_updates_continue_without_readmission[False]" time="0.010" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_text_input_updates_continue_without_readmission[True]" time="0.010" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_text_input_can_finish_on_the_first_drain_step" time="0.009" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_text_input_preemption_resends_latest_input[False]" time="0.010" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_text_input_preemption_resends_latest_input[True]" time="0.011" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_text_input_timeout_releases_kv_and_seat_with_one_error[False]" time="0.009" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_text_input_timeout_releases_kv_and_seat_with_one_error[True]" time="0.012" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_new_text_and_eof_clear_only_the_actual_input_wait" time="0.008" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_last_text_wait_timeout_emits_error_without_any_model_step" time="0.011" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_async_text_gate_counts_authorized_steps_before_outputs_arrive" time="0.009" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_async_text_gate_handles_split_prefill_and_updates_while_output_is_pending" time="0.008" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_async_real_preemption_drains_inflight_output_before_readmission" time="0.010" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_async_cancel_with_inflight_output_does_not_resurrect_input" time="0.007" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_queued_stop_with_a_recorded_overflow_still_leaves_admission" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_parked_stop_with_a_recorded_overflow_keeps_the_streaming_counter_balanced" time="0.002" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_context_overflow_emits_an_error_output_with_the_reason" time="0.002" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_duplex_session_samples_its_last_frame_at_max_model_len_then_fails_cleanly" time="0.008"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">tmp_path = PosixPath('/tmp/pytest-of-root/pytest-2/test_duplex_session_samples_it0')
+
+    def test_duplex_session_samples_its_last_frame_at_max_model_len_then_fails_cleanly(tmp_path) -&gt; None:
+        """A PersonaPlex-shaped session (one placeholder per 80 ms frame, one
+        greedy token per frame) through the real scheduler and KV manager: the last
+        frame it may run is the one whose sample lands exactly on max_model_len;
+        the next append fails only that session, with an explicit error, and a
+        concurrent session keeps running on the same engine."""
+&gt;       sched = make_engine_duplex_scheduler(tmp_path)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_omni_ar_scheduler_streaming.py:2594: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/helpers/duplex_scheduler.py:57: in make_engine_duplex_scheduler
+    vllm_config = VllmConfig(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_duplex_session_without_the_sample_reserve_crashes_on_the_exact_fill" time="0.008"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">tmp_path = PosixPath('/tmp/pytest-of-root/pytest-2/test_duplex_session_without_th0')
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x2b4d619d3920&gt;
+
+    def test_duplex_session_without_the_sample_reserve_crashes_on_the_exact_fill(tmp_path, monkeypatch) -&gt; None:
+        """Root cause of ``Sampled token IDs exceed the max model length. Total
+        number of tokens: 3001 &gt; max_model_len: 3000`` on builds before the
+        streaming overflow guard: nothing stopped the append whose prompt fills
+        max_model_len exactly, and the token that frame samples is position 3001.
+        The guard therefore has to reserve the sampled token, not only the prompt
+        (the test above)."""
+        monkeypatch.setattr(OmniARScheduler, "_streaming_update_overflows", lambda *_args, **_kwargs: False)
+&gt;       sched = make_engine_duplex_scheduler(tmp_path)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_omni_ar_scheduler_streaming.py:2631: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/helpers/duplex_scheduler.py:57: in make_engine_duplex_scheduler
+    vllm_config = VllmConfig(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_async_chunk_reserves_parked_slots_during_ar_admission[True]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_async_chunk_reserves_parked_slots_during_ar_admission[False]" time="0.002" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_mrv2_talker_reuses_confirmed_prompt_window[full_attention-70-True]" time="0.034" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_mrv2_talker_reuses_confirmed_prompt_window[full_attention-20-False]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_mrv2_talker_reuses_confirmed_prompt_window[sliding_recompute-20-True]" time="0.003" /></testsuite></testsuites>
