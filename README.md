@@ -42,3 +42,7 @@ Branch under test: `fix/duplex-stats-ttfp` on vllm-project/vllm-omni main `62a25
   `offline/s4_check.txt` is `s2_check.py` on it. `u45-unit-9c8359c48/`: as `u44`, on `9c8359c48`, with the overlap
   test added to the red/green run. `offline/late_withhold_count.txt` now names both trees in its first lines
   (`a9480053d` and `9c8359c48`) and covers `s1`-`s4` and the a7/a8 runs.
+- `u46-unit-22fb0fb0f/`: `tests/benchmarks/test_duplex_session_metrics.py` on `22fb0fb0f` (adds the two-epoch case) and
+  main `43fafa6c5`, plus that case on a copy of the branch with the epoch filter removed (`mutant-no-epoch-filter.xml`).
+- `offline/guard_only_count.txt`: `late_withhold_count.py` with `470c648ac` as the old tree and `22fb0fb0f` as the new
+  one, so only the overlap guard differs; no row changes.

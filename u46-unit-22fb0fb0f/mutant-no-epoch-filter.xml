@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="0.369" timestamp="2026-12-08T11:29:15.342469+00:00" hostname="modal"><testcase classname="tests.benchmarks.test_duplex_session_metrics" name="test_stats_ttfp_looks_only_at_the_response_epoch" time="0.010"><failure message="AssertionError: assert [None, 2600.0] == [None, 600.0]&#10;  &#10;  At index 1 diff: 2600.0 != 600.0&#10;  &#10;  Full diff:&#10;    [&#10;        None,&#10;  -     600.0,...&#10;  &#10;  ...Full output truncated (3 lines hidden), use '-vv' to show">def test_stats_ttfp_looks_only_at_the_response_epoch() -&gt; None:
+        """A barge-in starts epoch 1: the cancelled epoch-0 turn's audio and Code2Wav work are not r_new's."""
+        cancelled = {
+            "epoch": 0,
+            "turn_id": 0,
+            "status": "cancelled",
+            "final": False,
+            "response_ids": ["r_old"],
+            "chunks": [_stats_chunk(1, 0, 280, {2: [(230, 40)]}), _stats_chunk(2, 1000, 1500, {2: [(1450, 40)]})],
+            "audio": [{"response_id": "r_old", "emitted_ns": 400 * _MS, "duration_ms": 100.0}],
+        }
+        spoken = {
+            "epoch": 1,
+            "turn_id": 0,
+            "status": "done",
+            "final": True,
+            "response_ids": ["r_new"],
+            "chunks": [_stats_chunk(3, 3000, 3550, {2: [(3500, 40)]})],
+            "audio": [{"response_id": "r_new", "emitted_ns": 3600 * _MS, "duration_ms": 100.0}],
+        }
+        rows: list[dict[str, object]] = [{"response_id": "r_old"}, {"response_id": "r_new"}]
+        apply_session_stats_to_request_metrics(
+            rows, {"stages": [{"stage_id": 0}, {"stage_id": 2}], "turns": [cancelled, spoken]}
+        )
+&gt;       assert [row["stats_ttfp_ms"] for row in rows] == [None, 600.0]
+E       AssertionError: assert [None, 2600.0] == [None, 600.0]
+E         
+E         At index 1 diff: 2600.0 != 600.0
+E         
+E         Full diff:
+E           [
+E               None,
+E         -     600.0,...
+E         
+E         ...Full output truncated (3 lines hidden), use '-vv' to show
+
+/opt/vllm-omni/tests/benchmarks/test_duplex_session_metrics.py:601: AssertionError</failure></testcase></testsuite></testsuites>

@@ -1,0 +1,110 @@
+Running 34 items in this shard
+..................................                                       [100%]
+=============================== warnings summary ===============================
+vllm_omni/protocol/realtime/audio.py:17
+  /opt/vllm-omni/vllm_omni/protocol/realtime/audio.py:17: DeprecationWarning: 'audioop' is deprecated and slated for removal in Python 3.13
+    from audioop import alaw2lin, lin2alaw, lin2ulaw, ulaw2lin
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+34 passed, 1 warning in 0.72s
+===== unit-br rc 0
+Running 17 items in this shard
+.................                                                        [100%]
+=============================== warnings summary ===============================
+vllm_omni/__init__.py:22
+  /opt/trees/main/vllm_omni/__init__.py:22: RuntimeWarning: Failed to import version from _version.py: No module named 'vllm_omni._version'
+  This typically happens in development mode before building.
+  Using fallback version 'dev'.
+    from .version import __version__, __version_tuple__  # isort:skip # noqa: F401
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+17 passed, 1 warning in 0.26s
+===== unit-main rc 0
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.7.0 -- /usr/bin/python
+rootdir: /tmp/mutant
+configfile: pyproject.toml
+plugins: platformdirs-4.14.9, cov-7.1.0, shard-0.1.2, asyncio-1.4.0, xdist-3.8.0, anyio-4.16.0, mock-3.15.1
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 34 items / 33 deselected / 1 selected
+Running 1 items in this shard: tests/benchmarks/test_duplex_session_metrics.py::test_stats_ttfp_looks_only_at_the_response_epoch
+
+tests/benchmarks/test_duplex_session_metrics.py::test_stats_ttfp_looks_only_at_the_response_epoch FAILED [100%]
+
+=================================== FAILURES ===================================
+_______________ test_stats_ttfp_looks_only_at_the_response_epoch _______________
+
+    def test_stats_ttfp_looks_only_at_the_response_epoch() -> None:
+        """A barge-in starts epoch 1: the cancelled epoch-0 turn's audio and Code2Wav work are not r_new's."""
+        cancelled = {
+            "epoch": 0,
+            "turn_id": 0,
+            "status": "cancelled",
+            "final": False,
+            "response_ids": ["r_old"],
+            "chunks": [_stats_chunk(1, 0, 280, {2: [(230, 40)]}), _stats_chunk(2, 1000, 1500, {2: [(1450, 40)]})],
+            "audio": [{"response_id": "r_old", "emitted_ns": 400 * _MS, "duration_ms": 100.0}],
+        }
+        spoken = {
+            "epoch": 1,
+            "turn_id": 0,
+            "status": "done",
+            "final": True,
+            "response_ids": ["r_new"],
+            "chunks": [_stats_chunk(3, 3000, 3550, {2: [(3500, 40)]})],
+            "audio": [{"response_id": "r_new", "emitted_ns": 3600 * _MS, "duration_ms": 100.0}],
+        }
+        rows: list[dict[str, object]] = [{"response_id": "r_old"}, {"response_id": "r_new"}]
+        apply_session_stats_to_request_metrics(
+            rows, {"stages": [{"stage_id": 0}, {"stage_id": 2}], "turns": [cancelled, spoken]}
+        )
+>       assert [row["stats_ttfp_ms"] for row in rows] == [None, 600.0]
+E       AssertionError: assert [None, 2600.0] == [None, 600.0]
+E         
+E         At index 1 diff: 2600.0 != 600.0
+E         
+E         Full diff:
+E           [
+E               None,
+E         -     600.0,...
+E         
+E         ...Full output truncated (3 lines hidden), use '-vv' to show
+
+/opt/vllm-omni/tests/benchmarks/test_duplex_session_metrics.py:601: AssertionError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_stats_ttfp_looks_only_at_the_response_epoch
+=============================== warnings summary ===============================
+vllm_omni/protocol/realtime/audio.py:17
+  /tmp/mutant/vllm_omni/protocol/realtime/audio.py:17: DeprecationWarning: 'audioop' is deprecated and slated for removal in Python 3.13
+    from audioop import alaw2lin, lin2alaw, lin2ulaw, ulaw2lin
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+----------- generated xml file: /work/out/mutant-no-epoch-filter.xml -----------
+--- Running Summary
+=========================== short test summary info ============================
+FAILED tests/benchmarks/test_duplex_session_metrics.py::test_stats_ttfp_looks_only_at_the_response_epoch
+================= 1 failed, 33 deselected, 1 warning in 0.37s ==================
+===== mutant-no-epoch-filter rc 1
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.7.0 -- /usr/bin/python
+rootdir: /opt/vllm-omni
+configfile: pyproject.toml
+plugins: platformdirs-4.14.9, cov-7.1.0, shard-0.1.2, asyncio-1.4.0, xdist-3.8.0, anyio-4.16.0, mock-3.15.1
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 34 items / 33 deselected / 1 selected
+Running 1 items in this shard: tests/benchmarks/test_duplex_session_metrics.py::test_stats_ttfp_looks_only_at_the_response_epoch
+
+tests/benchmarks/test_duplex_session_metrics.py::test_stats_ttfp_looks_only_at_the_response_epoch PASSED [100%]
+
+=============================== warnings summary ===============================
+vllm_omni/protocol/realtime/audio.py:17
+  /opt/vllm-omni/vllm_omni/protocol/realtime/audio.py:17: DeprecationWarning: 'audioop' is deprecated and slated for removal in Python 3.13
+    from audioop import alaw2lin, lin2alaw, lin2ulaw, ulaw2lin
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+------------- generated xml file: /work/out/branch-epoch-case.xml --------------
+--- Running Summary
+================= 1 passed, 33 deselected, 1 warning in 0.33s ==================
+===== branch-epoch-case rc 0
