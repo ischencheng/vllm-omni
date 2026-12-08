@@ -9,3 +9,23 @@
 | `chat-template-check.log` | The checkpoint's chat template and `minicpmo45_native.jinja` rendered on the same two-turn prompt (CPU). | main `5dd51173a` | CPU |
 
 `pc3_ab.py` is the driver (start one server per arm, warm it, run the workloads), `analyze.py` builds the table, `probe_template.py` renders the templates.
+
+## 2026-12-08: assistant text after `<|tts_bos|>`
+
+Branch head `7c9b2f664` = main `921db6647` merged in (`01eebda7e`), the scheduler bound (`9ac6adb5a`) and one test
+assertion from #11326 updated (`7c9b2f664`). vLLM 0.34.0.
+
+- `prefill-repeat-9ac6adb5a/` (1x H100, `pf_prefill.py` with `pc3_ab.py` from the A/B as its helper): two servers one
+  after the other in one container, each with that tree's `minicpmo_4_5_turn.yaml` as shipped and a chat template
+  that is `minicpmo45_native.jinja` plus a fixed ~70-token assistant prefill after `<|tts_bos|>`. `prefix/` is the
+  branch merged with main before the bound (`01eebda7e`), `fix/` is `9ac6adb5a`. `repeat`: the same request three
+  times; `multi`: 2 conversations x 3 turns. Each arm's `results.json` holds per request the prompt tokens, the
+  stage-0 `prefix_cache_hits_total` delta, the reply text, audio length, Whisper transcript and WER (reference =
+  prefill + reply text), the rendered prompt's reply start, and the server log lines with "Thinker rows stop".
+  The hit delta is read from `/metrics` right after each request and can land on the next request.
+- `prefill-short-9ac6adb5a/`: the same with a ~25-token prefill: the 64-token block hit stops before the reply
+  start in both arms, so it shows no difference.
+- `sched-unit-l4-7c9b2f664/` (1x L4, `u8_sched_gpu.py`): the real-scheduler tests need a device for `VllmConfig()`.
+  `unit-red-prefix.xml` runs the new tests on `01eebda7e` with only `handoff.py` and the test file copied in,
+  `unit-green-fix.xml` on the branch; `unit-fix.xml` / `unit-main.xml` run the scheduler test file,
+  `test_config_factory.py`, `test_realtime_venus_config.py` and `test_thinker_mrv2.py` on the branch and main.

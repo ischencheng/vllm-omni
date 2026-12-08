@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="10" time="0.693" timestamp="2026-12-08T09:59:33.392782+00:00" hostname="modal"><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_repeated_prefilled_speech_request_keeps_its_reply_rows[draft]" time="0.378"><failure message="AssertionError: assert (None, 12) == (9, 8)&#10;  &#10;  At index 0 diff: None != 9&#10;  &#10;  Full diff:&#10;    (&#10;  +     None,&#10;  -     9,...&#10;  &#10;  ...Full output truncated (5 lines hidden), use '-vv' to show">num_spec = 3
+
+    @pytest.mark.parametrize("num_spec", [NUM_SPEC, 0], ids=["draft", "no_draft"])
+    def test_repeated_prefilled_speech_request_keeps_its_reply_rows(num_spec):
+        """A native hit must not cover assistant text after &lt;|tts_bos|&gt;: llm2tts needs those rows."""
+        from vllm_omni.model_executor.stage_input_processors.minicpmo_4_5_omni import _turn_hidden_rows
+    
+        scheduler = _scheduler(True, num_spec=num_spec)
+        b, start, payload = _repeat(scheduler, PREFILLED)
+        reply = PREFILLED.index(TTS_BOS) + 1
+        rows = _turn_hidden_rows(payload, payload["latent"], PREFILLED, reply, len(PREFILLED), "B")
+        if num_spec:
+            # Drafts turn the output cache off: the hit stops at the block before the reply.
+&gt;           assert (b.prefix_cache_hit_limit, start) == (reply, reply // BLOCK * BLOCK)
+E           AssertionError: assert (None, 12) == (9, 8)
+E             
+E             At index 0 diff: None != 9
+E             
+E             Full diff:
+E               (
+E             +     None,
+E             -     9,...
+E             
+E             ...Full output truncated (5 lines hidden), use '-vv' to show
+
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:467: AssertionError</failure></testcase><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_repeated_prefilled_speech_request_keeps_its_reply_rows[no_draft]" time="0.007" /><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_reply_bound_leaves_other_hits_alone[reply_opens_at_prompt_end]" time="0.006" /><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_reply_bound_leaves_other_hits_alone[text_only]" time="0.006" /><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_turn_reply_hit_limit[prompt0-None]" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_turn_reply_hit_limit[prompt1-None]" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_turn_reply_hit_limit[prompt2-None]" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_turn_reply_hit_limit[prompt3-None]" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_turn_reply_hit_limit[prompt4-2]" time="0.003" /><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_turn_reply_hit_limit[prompt5-3]" time="0.041" /></testsuite></testsuites>
