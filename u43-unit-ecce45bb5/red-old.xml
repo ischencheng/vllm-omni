@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="3" time="0.535" timestamp="2026-12-08T09:44:52.286797+00:00" hostname="modal"><testcase classname="tests.benchmarks.test_duplex_session_metrics" name="test_stats_ttfp_with_the_speak_open_span_reaching_a_finalized_previous_turn[before_final]" time="0.011" /><testcase classname="tests.benchmarks.test_duplex_session_metrics" name="test_stats_ttfp_with_the_speak_open_span_reaching_a_finalized_previous_turn[after_final]" time="0.003"><failure message="assert [300.0, 400.0] == [300.0, None]&#10;  &#10;  At index 1 diff: 400.0 != None&#10;  &#10;  Full diff:&#10;    [&#10;        300.0,&#10;  -     None,&#10;  +     400.0,&#10;    ]">late = True
+
+    @pytest.mark.parametrize("late", [False, True], ids=["before_final", "after_final"])
+    def test_stats_ttfp_with_the_speak_open_span_reaching_a_finalized_previous_turn(late) -&gt; None:
+        """Backlog through the real ledger: chunk 2 joins turn 0, and its Code2Wav work opens r1.
+    
+        If that span arrives after turn 0 became final, the ledger drops it into ``late_spans`` and the
+        next chunk with Code2Wav work (chunk 3) would read 1000 ms short, so r1 is withheld instead.
+        """
+        now = [0]
+    
+        def at(ms):
+            now[0] = ms * _MS
+    
+        ledger = SessionPerfLedger(stages=[(0, "llm"), (1, "tts"), (2, "code2wav")], opened_at_ns=0, clock=lambda: now[0])
+        ledger.bind_response(epoch=0, turn_id=0, response_id="r0")
+        c1 = ledger.open_chunk(epoch=0, seq=1, turn_id=0, turn_seq=0, submitted_ns=0)
+        ledger.record_stage_work(
+            [(0, *c1, 10 * _MS, 100 * _MS), (1, *c1, 120 * _MS, 100 * _MS), (2, *c1, 230 * _MS, 40 * _MS)]
+        )
+        at(280)
+        ledger.mark_handled([c1])
+        at(300)
+        ledger.record_audio(response_id="r0", duration_ms=1000.0)
+        c2 = ledger.open_chunk(epoch=0, seq=2, turn_id=0, turn_seq=1, submitted_ns=1000 * _MS)
+        ledger.record_stage_work([(0, *c2, 1010 * _MS, 100 * _MS)])
+        at(1110)
+        ledger.mark_handled([c2])
+        r1_open = [(1, *c2, 1300 * _MS, 150 * _MS), (2, *c2, 1500 * _MS, 50 * _MS)]
+        if not late:
+            ledger.record_stage_work(r1_open)
+        ledger.close_turns(epoch=0, up_to_turn_id=0)
+        ledger.end_response("r0")
+        if late:
+            ledger.record_stage_work(r1_open)
+        ledger.bind_response(epoch=0, turn_id=1, response_id="r1")
+        c3 = ledger.open_chunk(epoch=0, seq=3, turn_id=1, turn_seq=0, submitted_ns=2000 * _MS)
+        ledger.record_stage_work(
+            [(0, *c3, 2010 * _MS, 100 * _MS), (1, *c3, 2120 * _MS, 150 * _MS), (2, *c3, 2300 * _MS, 50 * _MS)]
+        )
+        at(2360)
+        ledger.mark_handled([c3])
+        at(2400)
+        ledger.record_audio(response_id="r1", duration_ms=1000.0)
+        ledger.close_turns(epoch=0, up_to_turn_id=1)
+        ledger.end_response("r1")
+        stats = ledger.snapshot()
+        assert [(t["final"], t["late_spans"]) for t in stats["turns"]] == [(True, 2 if late else 0), (True, 0)]
+    
+        rows: list[dict[str, object]] = [
+            {"response_id": "r0", "ttfp_ms": 300.0},
+            {"response_id": "r1", "ttfp_ms": 400.0},
+        ]
+        apply_session_stats_to_request_metrics(rows, stats)
+    
+&gt;       assert [row["stats_ttfp_ms"] for row in rows] == [300.0, None if late else 1400.0]
+E       assert [300.0, 400.0] == [300.0, None]
+E         
+E         At index 1 diff: 400.0 != None
+E         
+E         Full diff:
+E           [
+E               300.0,
+E         -     None,
+E         +     400.0,
+E           ]
+
+tests/benchmarks/test_duplex_session_metrics.py:501: AssertionError</failure></testcase><testcase classname="tests.benchmarks.test_duplex_session_metrics" name="test_stats_ttfp_keeps_a_previous_turn_whose_late_spans_follow_its_audio_work" time="0.002" /></testsuite></testsuites>

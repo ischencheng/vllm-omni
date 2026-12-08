@@ -24,3 +24,13 @@ Branch under test: `fix/duplex-stats-ttfp` on vllm-project/vllm-omni main `62a25
   `redgreen-br.xml` on `bcffba56a` (passes); `unit-br.xml` / `unit-main.xml` the same suites as `u36` on `bcffba56a` and main.
 - `u41-unit-a9480053d/`: the same suites on `a9480053d` (the branch rebased onto main `43fafa6c5`) and on `43fafa6c5`,
   plus the previous-turn test on the branch (`redgreen-br.xml`).
+- `s2-smoke-ecce45bb5/`: the same 1x H100 serving run as `s1-smoke-de10ef8f2/` on `ecce45bb5` (the late-span rule),
+  see its `revisions.txt`. `offline/s2_check.py` / `s2_check.txt` check every row's `stats_ttfp_ms` in its result
+  JSON against the head's function on the dumped raw stats, list the rows the late-span rule withholds (with the value
+  the function gives without that rule) and the replies over 1 s (`python3 offline/s2_check.py <checkout> s2-smoke-ecce45bb5`).
+- `u43-unit-ecce45bb5/`: `red-old.xml` runs the two new `SessionPerfLedger` tests on `a9480053d` (the `after_final` case
+  reads 400 ms instead of being withheld), `green-br.xml` on `ecce45bb5`; `unit-br.xml` / `unit-main.xml` run
+  `tests/benchmarks/`, `tests/clients/`, `tests/engine/duplex/` and the two client tests on `ecce45bb5` and main `43fafa6c5`.
+- `offline/late_withhold_count.py` / `.txt`: the function on `a9480053d` and on `ecce45bb5` over the saved raw stats of
+  `s1-smoke-de10ef8f2/` and the a7/a8 runs, with every row whose value changes
+  (`python3 offline/late_withhold_count.py <new checkout> <old checkout> <stats dir>...`).
