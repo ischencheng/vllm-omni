@@ -1,8 +1,8 @@
-"""#11799 (2026-12-08): how often the late-span rule withholds stats_ttfp_ms, on saved raw session.stats.
+"""#11799 (2026-12-08): how often the withholding rules change stats_ttfp_ms, on saved raw session.stats.
 
 python3 late_withhold_count.py <new tree> <old tree> <stats dir>...
 Per stats dir: final single-response turns, rows with the key on the old head (a9480053d) and on the new
-head (ecce45bb5), and every row whose value changed.
+head, and every row whose value changed.
 """
 
 import glob
@@ -28,6 +28,10 @@ def load(tree, tag):
 
 
 new, old = load(sys.argv[1], "dsm_new"), load(sys.argv[2], "dsm_old")
+for label, tree in (("new", sys.argv[1]), ("old", sys.argv[2])):
+    sha = os.environ.get(f"TREE_{label.upper()}_SHA") or __import__("subprocess").run(
+        ["git", "-C", tree, "rev-parse", "--short=9", "HEAD"], capture_output=True, text=True).stdout.strip()
+    print(f"{label} tree: {sha or tree}")
 for d in sys.argv[3:]:
     n = have_old = have_new = 0
     changed = []

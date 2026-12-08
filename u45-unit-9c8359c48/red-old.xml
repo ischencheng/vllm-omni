@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="3" skipped="0" tests="5" time="0.870" timestamp="2026-12-08T10:58:14.076293+00:00" hostname="modal"><testcase classname="tests.benchmarks.test_duplex_session_metrics" name="test_stats_ttfp_with_the_speak_open_span_reaching_a_finalized_previous_turn[before_final]" time="0.017" /><testcase classname="tests.benchmarks.test_duplex_session_metrics" name="test_stats_ttfp_with_the_speak_open_span_reaching_a_finalized_previous_turn[after_final]" time="0.004"><failure message="assert [300.0, 400.0] == [300.0, None]&#10;  &#10;  At index 1 diff: 400.0 != None&#10;  &#10;  Full diff:&#10;    [&#10;        300.0,&#10;  -     None,&#10;  +     400.0,&#10;    ]">late = True
+
+    @pytest.mark.parametrize("late", [False, True], ids=["before_final", "after_final"])
+    def test_stats_ttfp_with_the_speak_open_span_reaching_a_finalized_previous_turn(late) -&gt; None:
+        """Backlog through the real ledger: chunk 2 joins turn 0, and its Code2Wav work opens r1.
+    
+        If that span arrives after turn 0 became final, the ledger drops it into ``late_spans`` and the
+        next chunk with Code2Wav work (chunk 3) would read 1000 ms short, so r1 is withheld instead.
+        """
+        now = [0]
+    
+        def at(ms):
+            now[0] = ms * _MS
+    
+        ledger = SessionPerfLedger(stages=[(0, "llm"), (1, "tts"), (2, "code2wav")], opened_at_ns=0, clock=lambda: now[0])
+        ledger.bind_response(epoch=0, turn_id=0, response_id="r0")
+        c1 = ledger.open_chunk(epoch=0, seq=1, turn_id=0, turn_seq=0, submitted_ns=0)
+        ledger.record_stage_work(
+            [(0, *c1, 10 * _MS, 100 * _MS), (1, *c1, 120 * _MS, 100 * _MS), (2, *c1, 230 * _MS, 40 * _MS)]
+        )
+        at(280)
+        ledger.mark_handled([c1])
+        at(300)
+        ledger.record_audio(response_id="r0", duration_ms=1000.0)
+        c2 = ledger.open_chunk(epoch=0, seq=2, turn_id=0, turn_seq=1, submitted_ns=1000 * _MS)
+        ledger.record_stage_work([(0, *c2, 1010 * _MS, 100 * _MS)])
+        at(1110)
+        ledger.mark_handled([c2])
+        r1_open = [(1, *c2, 1300 * _MS, 150 * _MS), (2, *c2, 1500 * _MS, 50 * _MS)]
+        if not late:
+            ledger.record_stage_work(r1_open)
+        ledger.close_turns(epoch=0, up_to_turn_id=0)
+        ledger.end_response("r0")
+        if late:
+            ledger.record_stage_work(r1_open)
+        ledger.bind_response(epoch=0, turn_id=1, response_id="r1")
+        c3 = ledger.open_chunk(epoch=0, seq=3, turn_id=1, turn_seq=0, submitted_ns=2000 * _MS)
+        ledger.record_stage_work(
+            [(0, *c3, 2010 * _MS, 100 * _MS), (1, *c3, 2120 * _MS, 150 * _MS), (2, *c3, 2300 * _MS, 50 * _MS)]
+        )
+        at(2360)
+        ledger.mark_handled([c3])
+        at(2400)
+        ledger.record_audio(response_id="r1", duration_ms=1000.0)
+        ledger.close_turns(epoch=0, up_to_turn_id=1)
+        ledger.end_response("r1")
+        stats = ledger.snapshot()
+        assert [(t["final"], t["late_spans"]) for t in stats["turns"]] == [(True, 2 if late else 0), (True, 0)]
+    
+        rows: list[dict[str, object]] = [
+            {"response_id": "r0", "ttfp_ms": 300.0},
+            {"response_id": "r1", "ttfp_ms": 400.0},
+        ]
+        apply_session_stats_to_request_metrics(rows, stats)
+    
+&gt;       assert [row["stats_ttfp_ms"] for row in rows] == [300.0, None if late else 1400.0]
+E       assert [300.0, 400.0] == [300.0, None]
+E         
+E         At index 1 diff: 400.0 != None
+E         
+E         Full diff:
+E           [
+E               300.0,
+E         -     None,
+E         +     400.0,
+E           ]
+
+tests/benchmarks/test_duplex_session_metrics.py:501: AssertionError</failure></testcase><testcase classname="tests.benchmarks.test_duplex_session_metrics" name="test_stats_ttfp_withholds_only_the_response_a_dropped_span_could_open" time="0.003"><failure message="AssertionError: assert [300.0, 400.0, 400.0] == [300.0, None, 400.0]&#10;  &#10;  At index 1 diff: 400.0 != None&#10;  &#10;  Full diff:&#10;    [&#10;        300.0,&#10;  -     None,...&#10;  &#10;  ...Full output truncated (3 lines hidden), use '-vv' to show">def test_stats_ttfp_withholds_only_the_response_a_dropped_span_could_open() -&gt; None:
+        """Turn 0 ends with a listening chunk and has a late span: only r1 could have opened there.
+    
+        r2's speak-open work starts after r1's audio, and chunks are handled in order, so a chunk submitted
+        before r1's Code2Wav work cannot open r2.
+        """
+    
+        def spoken(turn_id, rid, chunks, audio_ms):
+            return {
+                "epoch": 0,
+                "turn_id": turn_id,
+                "status": "done",
+                "final": True,
+                "late_spans": 1,
+                "response_ids": [rid],
+                "chunks": chunks,
+                "audio": [{"response_id": rid, "emitted_ns": ms * _MS, "duration_ms": 100.0} for ms in audio_ms],
+            }
+    
+        turns = [
+            spoken(
+                0, "r0", [_stats_chunk(1, 0, 280, {2: [(230, 40)]}), _stats_chunk(2, 1000, 1100, {0: [(1010, 90)]})], [300]
+            ),
+            spoken(1, "r1", [_stats_chunk(3, 2000, 2350, {2: [(2300, 40)]})], [2400, 2500]),
+            spoken(
+                2,
+                "r2",
+                [_stats_chunk(4, 3000, 3100, {0: [(3010, 90)]}), _stats_chunk(5, 4000, 4350, {2: [(4300, 40)]})],
+                [4400],
+            ),
+        ]
+        rows: list[dict[str, object]] = [{"response_id": rid} for rid in ("r0", "r1", "r2")]
+        apply_session_stats_to_request_metrics(rows, {"stages": [{"stage_id": 0}, {"stage_id": 2}], "turns": turns})
+&gt;       assert [row["stats_ttfp_ms"] for row in rows] == [300.0, None, 400.0]
+E       AssertionError: assert [300.0, 400.0, 400.0] == [300.0, None, 400.0]
+E         
+E         At index 1 diff: 400.0 != None
+E         
+E         Full diff:
+E           [
+E               300.0,
+E         -     None,...
+E         
+E         ...Full output truncated (3 lines hidden), use '-vv' to show
+
+tests/benchmarks/test_duplex_session_metrics.py:541: AssertionError</failure></testcase><testcase classname="tests.benchmarks.test_duplex_session_metrics" name="test_stats_ttfp_is_withheld_when_the_candidate_also_worked_for_the_previous_audio" time="0.003"><failure message="assert [300.0, 600.0] == [300.0, None]&#10;  &#10;  At index 1 diff: 600.0 != None&#10;  &#10;  Full diff:&#10;    [&#10;        300.0,&#10;  -     None,&#10;  +     600.0,&#10;    ]">def test_stats_ttfp_is_withheld_when_the_candidate_also_worked_for_the_previous_audio() -&gt; None:
+        """r0's draining chunk 2 has Code2Wav work on both sides of r0's last audio: it is not r1's speak-open chunk."""
+        first = {
+            "epoch": 0,
+            "turn_id": 0,
+            "status": "done",
+            "final": True,
+            "response_ids": ["r0"],
+            "chunks": [
+                _stats_chunk(1, 0, 280, {2: [(230, 40)]}),
+                _stats_chunk(2, 1000, 1600, {2: [(1230, 40), (1550, 40)]}),
+            ],
+            "audio": [
+                {"response_id": "r0", "emitted_ns": 300 * _MS, "duration_ms": 100.0},
+                {"response_id": "r0", "emitted_ns": 1300 * _MS, "duration_ms": 100.0},
+            ],
+        }
+        second = {
+            "epoch": 0,
+            "turn_id": 1,
+            "status": "done",
+            "final": True,
+            "response_ids": ["r1"],
+            "chunks": [_stats_chunk(3, 2000, 2350, {2: [(2300, 40)]})],
+            "audio": [{"response_id": "r1", "emitted_ns": 1600 * _MS, "duration_ms": 100.0}],
+        }
+        rows: list[dict[str, object]] = [{"response_id": "r0"}, {"response_id": "r1"}]
+        apply_session_stats_to_request_metrics(
+            rows, {"stages": [{"stage_id": 0}, {"stage_id": 2}], "turns": [first, second]}
+        )
+&gt;       assert [row["stats_ttfp_ms"] for row in rows] == [300.0, None]
+E       assert [300.0, 600.0] == [300.0, None]
+E         
+E         At index 1 diff: 600.0 != None
+E         
+E         Full diff:
+E           [
+E               300.0,
+E         -     None,
+E         +     600.0,
+E           ]
+
+tests/benchmarks/test_duplex_session_metrics.py:574: AssertionError</failure></testcase><testcase classname="tests.benchmarks.test_duplex_session_metrics" name="test_stats_ttfp_keeps_a_previous_turn_whose_late_spans_follow_its_audio_work" time="0.003" /></testsuite></testsuites>

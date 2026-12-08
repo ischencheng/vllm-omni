@@ -1,0 +1,8 @@
+vllm-omni: fix/duplex-stats-ttfp 9c8359c48 (main 43fafa6c5), plus the debug-only bench edit in apply_debug_audio.py
+(dumps raw session.stats to c*/stats/<sample id>.json and reply audio to c*/audio/<sample id>.wav; not in the PR)
+vLLM: 0.34.0 (vllm/vllm-openai:v0.34.0)
+GPU: 1x H100 80GB
+Server: minicpmo_4_5.yaml + duplex_session {max_sessions: 16, collect_stats: true} (br/overlay.yaml)
+Bench: vllm bench serve --omni --backend openai-realtime-duplex --dataset-name omni-duplex-eval
+       --duplex-eval-split all --duplex-eval-mix soundtrack, nightly C8 ids, c1 8 sessions then c8 24 (audit3.py, phase br)
+Input media (mp4/mp3 under responses/) left out; they come from the Hothan/Omni-DuplexEval dataset.

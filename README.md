@@ -38,3 +38,7 @@ Branch under test: `fix/duplex-stats-ttfp` on vllm-project/vllm-omni main `62a25
   `offline/s3_check.txt` is `s2_check.py` on it (`python3 offline/s2_check.py <checkout at 470c648ac> s3-smoke-470c648ac`).
 - `u44-unit-470c648ac/`: as `u43`, on `470c648ac`, with the three-response test added to the red/green run.
 - `offline/late_withhold_count.txt` now compares `a9480053d` with `470c648ac` over the saved stats of `s1`, `s2`, `s3` and the a7/a8 runs.
+- `s4-smoke-9c8359c48/`: the same serving run on the final head `9c8359c48` (late-span bound and overlap guard);
+  `offline/s4_check.txt` is `s2_check.py` on it. `u45-unit-9c8359c48/`: as `u44`, on `9c8359c48`, with the overlap
+  test added to the red/green run. `offline/late_withhold_count.txt` now names both trees in its first lines
+  (`a9480053d` and `9c8359c48`) and covers `s1`-`s4` and the a7/a8 runs.
