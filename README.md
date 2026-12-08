@@ -34,3 +34,9 @@ assertion from #11326 updated (`7c9b2f664`). vLLM 0.34.0.
   on `9ac6adb5a` and main `921db6647`. The real-scheduler tests can't build `VllmConfig()` without a device there and
   fail on both trees (see `sched-unit-l4-7c9b2f664/` for them); the one other branch-only failure,
   `test_minicpmo_cuda_defaults_need_no_tuning_overlay[turn]`, is the assertion `7c9b2f664` updates.
+- `ab-head-a960b49c5/` (1x H100, `pc4_ab.py` on `pc3_ab.py`): the A/B again on the branch head `a960b49c5` (main
+  `921db6647` merged in, the reply-start bound), one container, off, on, on, off. `off` is `minicpmo_4_5_turn.yaml`
+  plus `platforms.cuda.stages[0].enable_prefix_caching: false`, `on` the profile as shipped. Same workloads as
+  `ab-main-5dd51173a/`; every request also sends `return_stage_metrics: true` and each row keeps the stream's first
+  and last `metrics` object. `analyze_p8.py` / `analyze_p8.txt`: per workload, later turns of both rounds pooled,
+  P50 / P100 of the client times and the stage fields, paired TTFT, turn-0 TTFT, MMLU, WER, reply parity.

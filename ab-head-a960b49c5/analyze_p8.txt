@@ -1,0 +1,85 @@
+
+## text: later turns, P50 / P100 (off -> on)
+  client TTFT ms                                 64.6 / 79.6 (n=40) ->           42.5 / 47.0 (n=40)
+  client e2e ms                                144.4 / 266.0 (n=40) ->          90.9 / 415.2 (n=40)
+  s0 vllm_queued_ms                                0.1 / 0.1 (n=40) ->             0.1 / 0.2 (n=40)
+  s0 vllm_prefill_ms                             45.5 / 53.4 (n=40) ->           30.4 / 32.2 (n=40)
+  s0 vllm_ttft_ms                                61.2 / 75.5 (n=40) ->           39.3 / 43.2 (n=40)
+  s0 vllm_decode_ms                             86.1 / 207.7 (n=40) ->          46.1 / 369.6 (n=40)
+  s0 stage_gen_time_ms                         133.2 / 255.9 (n=40) ->          80.0 / 403.5 (n=40)
+  s0 num_tokens_in                           1192.0 / 1302.0 (n=40) ->       1192.0 / 1302.0 (n=40)
+  s0 num_tokens_out                              23.0 / 35.0 (n=40) ->           24.0 / 57.0 (n=40)
+  paired later turns faster with the cache: 20/20; mean TTFT 66.1 -> 42.2 ms
+
+## text_long: later turns, P50 / P100 (off -> on)
+  client TTFT ms                               212.7 / 232.1 (n=12) ->           49.7 / 52.9 (n=12)
+  client e2e ms                                258.0 / 500.0 (n=12) ->          99.6 / 351.4 (n=12)
+  s0 vllm_queued_ms                                0.1 / 0.2 (n=12) ->             0.1 / 0.1 (n=12)
+  s0 vllm_prefill_ms                           162.3 / 179.3 (n=12) ->           30.8 / 33.2 (n=12)
+  s0 vllm_ttft_ms                              207.4 / 226.2 (n=12) ->           45.3 / 49.0 (n=12)
+  s0 vllm_decode_ms                             67.1 / 316.6 (n=12) ->          50.7 / 301.3 (n=12)
+  s0 stage_gen_time_ms                         240.6 / 484.2 (n=12) ->          85.0 / 336.5 (n=12)
+  s0 num_tokens_in                           4137.0 / 4191.0 (n=12) ->       4137.0 / 4191.0 (n=12)
+  s0 num_tokens_out                              27.0 / 45.0 (n=12) ->           27.0 / 45.0 (n=12)
+  paired later turns faster with the cache: 6/6; mean TTFT 216.8 -> 50.0 ms
+
+## conv_audio: later turns, P50 / P100 (off -> on)
+  client TTFT ms                               105.8 / 343.7 (n=24) ->          88.4 / 325.5 (n=24)
+  client first audio ms                        188.6 / 434.2 (n=24) ->         173.1 / 412.5 (n=24)
+  client e2e ms                                457.4 / 990.2 (n=24) ->        437.4 / 1053.0 (n=24)
+  s0 vllm_queued_ms                                0.1 / 0.2 (n=24) ->             0.1 / 0.2 (n=24)
+  s0 vllm_prefill_ms                             47.1 / 50.7 (n=24) ->           31.4 / 34.0 (n=24)
+  s0 vllm_ttft_ms                                64.3 / 73.4 (n=24) ->           41.1 / 45.2 (n=24)
+  s0 vllm_decode_ms                             47.2 / 278.3 (n=24) ->          46.2 / 282.1 (n=24)
+  s0 stage_gen_time_ms                          97.2 / 332.1 (n=24) ->          79.6 / 317.5 (n=24)
+  s1 orchestrator_dispatch_wait_ms                 0.1 / 0.1 (n=24) ->             0.0 / 0.1 (n=24)
+  s1 serving_time_to_first_output_ms           410.8 / 939.3 (n=24) ->        386.3 / 1016.2 (n=24)
+  s1 stage_gen_time_ms                         301.7 / 596.6 (n=24) ->         276.3 / 691.4 (n=24)
+  s2 serving_time_to_first_output_ms           188.4 / 428.8 (n=19) ->         168.3 / 407.9 (n=17)
+  s2 stage_gen_time_ms                         461.5 / 975.6 (n=19) ->        424.3 / 1040.6 (n=17)
+  s0 num_tokens_in                           1150.0 / 1250.0 (n=24) ->       1150.0 / 1250.0 (n=24)
+  s0 num_tokens_out                              27.0 / 42.0 (n=24) ->           27.0 / 44.0 (n=24)
+  audio s                                         7.3 / 15.2 (n=24) ->            7.1 / 17.6 (n=24)
+  paired later turns faster with the cache: 10/12; mean TTFT 151.9 -> 143.9 ms
+
+## text_c8: later turns, P50 / P100 (off -> on)
+  client TTFT ms                               125.4 / 222.5 (n=64) ->          72.8 / 115.2 (n=64)
+  client e2e ms                               192.6 / 1056.0 (n=64) ->         140.9 / 800.5 (n=64)
+  s0 vllm_queued_ms                                0.1 / 0.3 (n=64) ->             0.1 / 0.3 (n=64)
+  s0 vllm_prefill_ms                            84.2 / 144.6 (n=64) ->           36.0 / 82.9 (n=64)
+  s0 vllm_ttft_ms                              119.4 / 213.5 (n=64) ->          62.2 / 109.8 (n=64)
+  s0 vllm_decode_ms                             58.9 / 954.0 (n=64) ->          61.5 / 715.1 (n=64)
+  s0 stage_gen_time_ms                        178.7 / 1042.9 (n=64) ->         127.7 / 791.2 (n=64)
+  s0 num_tokens_in                           1172.0 / 1268.0 (n=64) ->       1172.0 / 1268.0 (n=64)
+  s0 num_tokens_out                              27.0 / 61.0 (n=64) ->           27.0 / 62.0 (n=64)
+  paired later turns faster with the cache: 32/32; mean TTFT 131.3 -> 73.4 ms
+
+## mcq: later turns, P50 / P100 (off -> on)
+  client TTFT ms                               66.0 / 104.5 (n=240) ->          43.2 / 72.0 (n=240)
+  client e2e ms                                68.6 / 107.2 (n=240) ->          48.5 / 74.2 (n=240)
+  s0 vllm_queued_ms                               0.1 / 0.2 (n=240) ->            0.1 / 0.2 (n=240)
+  s0 vllm_prefill_ms                            46.5 / 71.8 (n=240) ->          30.6 / 51.8 (n=240)
+  s0 vllm_ttft_ms                               62.2 / 99.3 (n=240) ->          40.1 / 67.8 (n=240)
+  s0 vllm_decode_ms                              6.6 / 10.1 (n=240) ->            5.5 / 6.3 (n=240)
+  s0 stage_gen_time_ms                          58.2 / 92.8 (n=240) ->          38.8 / 62.7 (n=240)
+  s0 num_tokens_in                           946.0 / 2131.0 (n=240) ->       946.0 / 2131.0 (n=240)
+  s0 num_tokens_out                               2.0 / 2.0 (n=240) ->            2.0 / 2.0 (n=240)
+  paired later turns faster with the cache: 120/120; mean TTFT 67.6 -> 43.8 ms
+
+## turn 0 (miss) client TTFT P50 off / on per workload
+  text: 62.5 / 64.3 ms
+  text_long: 202.6 / 198.9 ms
+  conv_audio: 304.6 / 307.4 ms
+  mcq: 63.6 / 61.7 ms
+
+## accuracy and parity
+  off-r0: MMLU 116/160 (turn0 0.7, later 0.7333, unparsed 1), conv_audio WER mean 0.0046 max 0.0408 n=15, non-200 0, s0 hits ['vllm:prefix_cache_hits_total{model_name="openbmb/MiniCPM-o-4_5",replica="0",stage="0"} 0.0']
+  off-r1: MMLU 116/160 (turn0 0.7, later 0.7333, unparsed 1), conv_audio WER mean 0.0046 max 0.0408 n=15, non-200 0, s0 hits ['vllm:prefix_cache_hits_total{model_name="openbmb/MiniCPM-o-4_5",replica="0",stage="0"} 0.0']
+  on-r0: MMLU 116/160 (turn0 0.7, later 0.7333, unparsed 1), conv_audio WER mean 0.0085 max 0.087 n=15, non-200 0, s0 hits ['vllm:prefix_cache_hits_total{model_name="openbmb/MiniCPM-o-4_5",replica="0",stage="0"} 204224.0']
+  on-r1: MMLU 116/160 (turn0 0.7, later 0.7333, unparsed 1), conv_audio WER mean 0.0085 max 0.087 n=15, non-200 0, s0 hits ['vllm:prefix_cache_hits_total{model_name="openbmb/MiniCPM-o-4_5",replica="0",stage="0"} 203456.0']
+  replies equal off-r0 vs off-r1: 207/207
+  replies equal off-r0 vs on-r0: 190/207
+  replies equal off-r0 vs on-r1: 190/207
+  replies equal off-r1 vs on-r0: 190/207
+  replies equal off-r1 vs on-r1: 190/207
+  replies equal on-r0 vs on-r1: 207/207
