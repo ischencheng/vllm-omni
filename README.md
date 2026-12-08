@@ -29,3 +29,8 @@ assertion from #11326 updated (`7c9b2f664`). vLLM 0.34.0.
   `unit-red-prefix.xml` runs the new tests on `01eebda7e` with only `handoff.py` and the test file copied in,
   `unit-green-fix.xml` on the branch; `unit-fix.xml` / `unit-main.xml` run the scheduler test file,
   `test_config_factory.py`, `test_realtime_venus_config.py` and `test_thinker_mrv2.py` on the branch and main.
+- `cpu-unit-9ac6adb5a/` (CPU container, `u7_fix.py`): `tests/core/sched/`, `tests/config/`,
+  `tests/model_executor/stage_input_processors/` and the MiniCPM-o, Realtime-Venus and Sage-Interaction model tests
+  on `9ac6adb5a` and main `921db6647`. The real-scheduler tests can't build `VllmConfig()` without a device there and
+  fail on both trees (see `sched-unit-l4-7c9b2f664/` for them); the one other branch-only failure,
+  `test_minicpmo_cuda_defaults_need_no_tuning_overlay[turn]`, is the assertion `7c9b2f664` updates.

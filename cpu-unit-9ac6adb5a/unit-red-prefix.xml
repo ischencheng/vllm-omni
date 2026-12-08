@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="4" skipped="0" tests="10" time="0.549" timestamp="2026-12-08T09:54:02.567192+00:00" hostname="modal"><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_repeated_prefilled_speech_request_keeps_its_reply_rows[draft]" time="0.263"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">num_spec = 3
+
+    @pytest.mark.parametrize("num_spec", [NUM_SPEC, 0], ids=["draft", "no_draft"])
+    def test_repeated_prefilled_speech_request_keeps_its_reply_rows(num_spec):
+        """A native hit must not cover assistant text after &lt;|tts_bos|&gt;: llm2tts needs those rows."""
+        from vllm_omni.model_executor.stage_input_processors.minicpmo_4_5_omni import _turn_hidden_rows
+    
+&gt;       scheduler = _scheduler(True, num_spec=num_spec)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:461: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:72: in _scheduler
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_repeated_prefilled_speech_request_keeps_its_reply_rows[no_draft]" time="0.002"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">num_spec = 0
+
+    @pytest.mark.parametrize("num_spec", [NUM_SPEC, 0], ids=["draft", "no_draft"])
+    def test_repeated_prefilled_speech_request_keeps_its_reply_rows(num_spec):
+        """A native hit must not cover assistant text after &lt;|tts_bos|&gt;: llm2tts needs those rows."""
+        from vllm_omni.model_executor.stage_input_processors.minicpmo_4_5_omni import _turn_hidden_rows
+    
+&gt;       scheduler = _scheduler(True, num_spec=num_spec)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:461: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:72: in _scheduler
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_reply_bound_leaves_other_hits_alone[reply_opens_at_prompt_end]" time="0.002"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">prompt = [1001, 1002, 1003, 1004, 1005, 1006, ...], extra = {}
+
+    @pytest.mark.parametrize(
+        "prompt,extra",
+        [(OPENS_AT_END, {}), (PREFILLED, {"additional_information": {"omni_final_stage_id": 0}})],
+        ids=["reply_opens_at_prompt_end", "text_only"],
+    )
+    def test_reply_bound_leaves_other_hits_alone(prompt, extra):
+        """The shipped templates and text-only requests keep the full native hit next to drafts."""
+&gt;       scheduler = _scheduler(True)
+                    ^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:481: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:72: in _scheduler
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_reply_bound_leaves_other_hits_alone[text_only]" time="0.002"><failure message="RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.">prompt = [1001, 1002, 1003, 1004, 1005, 1006, ...]
+extra = {'additional_information': {'omni_final_stage_id': 0}}
+
+    @pytest.mark.parametrize(
+        "prompt,extra",
+        [(OPENS_AT_END, {}), (PREFILLED, {"additional_information": {"omni_final_stage_id": 0}})],
+        ids=["reply_opens_at_prompt_end", "text_only"],
+    )
+    def test_reply_bound_leaves_other_hits_alone(prompt, extra):
+        """The shipped templates and text-only requests keep the full native hit next to drafts."""
+&gt;       scheduler = _scheduler(True)
+                    ^^^^^^^^^^^^^^^^
+
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:481: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/core/sched/test_minicpmo_terminal_prefix_hit.py:72: in _scheduler
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = DeviceConfig(device='auto', device_type='')
+
+    def __post_init__(self):
+        if self.device == "auto":
+            # Automated device type detection
+            from vllm.platforms import current_platform
+    
+            self.device_type = current_platform.device_type
+            if not self.device_type:
+&gt;               raise RuntimeError(
+                    "Failed to infer device type, please set "
+                    "the environment variable `VLLM_LOGGING_LEVEL=DEBUG` "
+                    "to turn on verbose logging to help debug the issue."
+                )
+E               RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+
+/usr/local/lib/python3.12/dist-packages/vllm/config/device.py:46: RuntimeError</failure></testcase><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_turn_reply_hit_limit[prompt0-None]" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_turn_reply_hit_limit[prompt1-None]" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_turn_reply_hit_limit[prompt2-None]" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_turn_reply_hit_limit[prompt3-None]" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_turn_reply_hit_limit[prompt4-2]" time="0.002" /><testcase classname="tests.core.sched.test_minicpmo_terminal_prefix_hit" name="test_turn_reply_hit_limit[prompt5-3]" time="0.002" /></testsuite></testsuites>
