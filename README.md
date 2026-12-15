@@ -46,3 +46,10 @@ Branch under test: `fix/duplex-stats-ttfp` on vllm-project/vllm-omni main `62a25
   main `43fafa6c5`, plus that case on a copy of the branch with the epoch filter removed (`mutant-no-epoch-filter.xml`).
 - `offline/guard_only_count.txt`: `late_withhold_count.py` with `470c648ac` as the old tree and `22fb0fb0f` as the new
   one, so only the overlap guard differs; no row changes.
+- `u48-dd0ede0e8/` (vLLM 0.35.0): the test for a response listed in two turns on `22fb0fb0f` (fails, reads 2300 ms) and
+  on `dd0ede0e8` (passes), in `driver.log`.
+- `u52-unit-dcd85db29/` (vLLM 0.35.0): `tests/benchmarks/`, `tests/clients/` and the two client tests on `dcd85db29`
+  (main `cfda89ba0` merged in) and on main `cfda89ba0`.
+- `offline/late_withhold_count_dcd85db29.txt`: `late_withhold_count.py` with `9c8359c48` as the old tree and `dcd85db29`
+  as the new one over the saved stats of `s1`-`s4` and the a7/a8 runs (no row changes), and the number of responses
+  listed in more than one turn (0 of 679).
