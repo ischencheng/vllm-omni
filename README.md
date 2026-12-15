@@ -50,12 +50,17 @@ Branch under test: `fix/duplex-stats-ttfp` on vllm-project/vllm-omni main `62a25
   on `dd0ede0e8` (passes), in `driver.log`.
 - `u52-unit-dcd85db29/` (vLLM 0.35.0): `tests/benchmarks/`, `tests/clients/` and the two client tests on `dcd85db29`
   (main `cfda89ba0` merged in) and on main `cfda89ba0`.
-- `u58-unit-9ab342dbd/` (vLLM 0.35.0): the same suites on the head `9ab342dbd` (evicted turns, the listening-chunk
-  check) and on main `cfda89ba0`.
-- `s5-smoke-ffffd8c94/` (1x H100, vLLM 0.35.0): the `s4` serving run again on `ffffd8c94`, one bench-side commit before
-  the head. `offline/s5_check.txt` is `s2_check.py` on it with the head's function: every row equal.
-- `offline/late_withhold_count_9ab342dbd.txt`: `late_withhold_count.py` with `9ab342dbd` as the new tree against
-  `ffffd8c94` and `9c8359c48` over the saved stats of `s1`-`s5` and the a7/a8 runs (no row changes), the responses
-  listed in more than one turn (0 of 737), the sessions by `dropped_turns` (all 640 at 0) and the sessions with a
-  reply but no listening chunk (0).
-- `offline/evicted_case.py` / `.txt`: the evicted-turn test against `dcd85db29`, `054d5d5c6` and the checkout.
+- `s5-smoke-ffffd8c94/` (1x H100, vLLM 0.35.0): the `s4` serving run on `ffffd8c94`, the last span-based version with a
+  serving run.
+
+From here on the server records the speak-open append with each audio piece (`submitted_ns`), and the client subtracts.
+
+- `s6-smoke-931529625/` (1x H100): the first server-side version, which took the chunk of the step that emitted the
+  piece. `offline/s6_check.txt` (`server_vs_spans.py`) compares every row with the span-based value on the same raw
+  stats: 53 of 55 equal, samples 134 and 141 one period short, because the first speaking step had too few codec frames
+  for audio. Reply audio left out.
+- `offline/ledger_replay.py` / `.txt`: the saved stats of `s1`-`s6` and the a7/a8 runs replayed in time order through
+  the head's `SessionPerfLedger`, compared with the span-based value (tree `9ab342dbd`): 780 of 780 equal, and a value
+  for the 12 replies the span-based version withholds.
+- `u63-unit-c4896ec19/` (CPU, vLLM 0.35.0): the unit suites on the head `c4896ec19` and on main `cfda89ba0`.
+- `s9-smoke-c4896ec19/` (1x H100): the serving run on the head; `offline/s9_check.txt` is `server_vs_spans.py` on it.

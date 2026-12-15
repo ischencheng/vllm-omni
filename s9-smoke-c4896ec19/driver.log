@@ -1,0 +1,76 @@
+name, driver_version
+NVIDIA H100 80GB HBM3, 620.70.10
+Tue Dec 15 12:15:13 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 620.70.10              KMD Version: 620.70.10     CUDA UMD Version: 13.5     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H100 80GB HBM3          On  |   00000000:AB:00.0 Off |                    0 |
+| N/A   32C    P0             71W /  700W |       4MiB /  81559MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+[br] ready=True after 315s
+[br] c1: {"rc": 0, "t0": 1797337228.7934396, "wall_s": 328, "sessions": 8, "stats_files": 8, "prof": []}
+  > P99 client append TTFP (ms):             655.67    
+  > Mean stats speak-open TTFP (ms):         237.19    
+  > Median stats speak-open TTFP (ms):       202.25    
+  > P99 stats speak-open TTFP (ms):          650.17    
+  > Mean busy RTF:                           0.391427  
+  > Median busy RTF:                         0.254513  
+  > P99 busy RTF:                            0.969739  
+  > Mean stall ratio:                        0.016689  
+  > Median stall ratio:                      0.012917  
+  > P99 stall ratio:                         0.030755  
+[br] c8: {"rc": 0, "t0": 1797337556.5801542, "wall_s": 207, "sessions": 24, "stats_files": 24, "prof": []}
+  > P99 client append TTFP (ms):             452.02    
+  > Mean stats speak-open TTFP (ms):         319.54    
+  > Median stats speak-open TTFP (ms):       253.65    
+  > P99 stats speak-open TTFP (ms):          1331.74   
+  > Mean busy RTF:                           0.327994  
+  > Median busy RTF:                         0.246956  
+  > P99 busy RTF:                            1.238991  
+  > Mean stall ratio:                        0.074832  
+  > Median stall ratio:                      0.049727  
+  > P99 stall ratio:                         0.298136  
+{
+ "phases": [
+  {
+   "phase": "br",
+   "tree": "br",
+   "levels": {
+    "c1": {
+     "rc": 0,
+     "t0": 1797337228.7934396,
+     "wall_s": 328,
+     "sessions": 8,
+     "stats_files": 8,
+     "prof": []
+    },
+    "c8": {
+     "rc": 0,
+     "t0": 1797337556.5801542,
+     "wall_s": 207,
+     "sessions": 24,
+     "stats_files": 24,
+     "prof": []
+    }
+   },
+   "t_launch": 1797336913.5700068,
+   "ready": true,
+   "startup_s": 315,
+   "t_ready": 1797337228.761218
+  }
+ ]
+}
+===== audit3 rc 0
