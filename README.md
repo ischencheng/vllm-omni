@@ -50,7 +50,10 @@ Branch under test: `fix/duplex-stats-ttfp` on vllm-project/vllm-omni main `62a25
   on `dd0ede0e8` (passes), in `driver.log`.
 - `u52-unit-dcd85db29/` (vLLM 0.35.0): `tests/benchmarks/`, `tests/clients/` and the two client tests on `dcd85db29`
   (main `cfda89ba0` merged in) and on main `cfda89ba0`.
-- `u55-unit-054d5d5c6/` (vLLM 0.35.0): the same suites on the head `054d5d5c6` (evicted turns) and on main `cfda89ba0`.
-- `offline/late_withhold_count_054d5d5c6.txt`: `late_withhold_count.py` with `9c8359c48` as the old tree and
-  `054d5d5c6` as the new one over the saved stats of `s1`-`s4` and the a7/a8 runs (no row changes), the number of
-  responses listed in more than one turn (0 of 679) and the sessions by `dropped_turns` (all 608 at 0).
+- `u56-unit-ffffd8c94/` (vLLM 0.35.0): the same suites on the head `ffffd8c94` (evicted turns) and on main `cfda89ba0`.
+- `s5-smoke-ffffd8c94/` (1x H100, vLLM 0.35.0): the `s4` serving run again on the head. `offline/s5_check.txt` is
+  `s2_check.py` on it: every row equals the head's function on its raw stats.
+- `offline/late_withhold_count_ffffd8c94.txt`: `late_withhold_count.py` with `9c8359c48` as the old tree and
+  `ffffd8c94` as the new one over the saved stats of `s1`-`s5` and the a7/a8 runs (no row changes), the number of
+  responses listed in more than one turn (0 of 737) and the sessions by `dropped_turns` (all 640 at 0).
+- `offline/evicted_case.py` / `.txt`: the evicted-turn test against `dcd85db29`, `054d5d5c6` and `ffffd8c94`.
