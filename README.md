@@ -40,3 +40,18 @@ assertion from #11326 updated (`7c9b2f664`). vLLM 0.34.0.
   `ab-main-5dd51173a/`; every request also sends `return_stage_metrics: true` and each row keeps the stream's first
   and last `metrics` object. `analyze_p8.py` / `analyze_p8.txt`: per workload, later turns of both rounds pooled,
   P50 / P100 of the client times and the stage fields, paired TTFT, turn-0 TTFT, MMLU, WER, reply parity.
+
+## 2026-12-15: the reply-start bound alone, on vLLM 0.35.0
+
+Main turned the CUDA turn Thinker prefix cache on in #11863, so the branch head `395c88942` (main `cfda89ba0` merged
+in) only adds the bound for a request with assistant text after `<|tts_bos|>`.
+
+- `prefill-repeat-395c88942/` (1x H100, `pf_prefill.py` with `pc3_ab_base.py` as its helper): `prefix/` is main
+  `cfda89ba0`, `fix/` is `395c88942`, each with its own `minicpmo_4_5_turn.yaml` as shipped. Workloads and
+  `results.json` as in `prefill-repeat-9ac6adb5a/`. The `asr` / `wer` fields there come from a Whisper pipeline with
+  30 s chunks, whose merge can drop text from audio just over 30 s; `asr_longform.json` (`asr_longform.py`, CPU) scores
+  the same WAVs with Whisper's sequential long-form decoding (`wer_seq`, the numbers in the PR), and next to it the
+  30 s chunking (`wer_chunk30`) and each file cut in two at a quiet spot (`wer_halves`).
+- `sched-unit-l4-395c88942/` (1x L4, `u10_sched_main1215.py`): `unit-red-main.xml` runs the reply-bound tests on main
+  with only `handoff.py` and the test file copied in, `unit-green-fix.xml` on the branch; `unit-fix.xml` /
+  `unit-main.xml` run the scheduler test file and the turn, duplex and bridge tests on the branch and main.
