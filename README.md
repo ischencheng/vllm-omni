@@ -50,10 +50,12 @@ Branch under test: `fix/duplex-stats-ttfp` on vllm-project/vllm-omni main `62a25
   on `dd0ede0e8` (passes), in `driver.log`.
 - `u52-unit-dcd85db29/` (vLLM 0.35.0): `tests/benchmarks/`, `tests/clients/` and the two client tests on `dcd85db29`
   (main `cfda89ba0` merged in) and on main `cfda89ba0`.
-- `u56-unit-ffffd8c94/` (vLLM 0.35.0): the same suites on the head `ffffd8c94` (evicted turns) and on main `cfda89ba0`.
-- `s5-smoke-ffffd8c94/` (1x H100, vLLM 0.35.0): the `s4` serving run again on the head. `offline/s5_check.txt` is
-  `s2_check.py` on it: every row equals the head's function on its raw stats.
-- `offline/late_withhold_count_ffffd8c94.txt`: `late_withhold_count.py` with `9c8359c48` as the old tree and
-  `ffffd8c94` as the new one over the saved stats of `s1`-`s5` and the a7/a8 runs (no row changes), the number of
-  responses listed in more than one turn (0 of 737) and the sessions by `dropped_turns` (all 640 at 0).
-- `offline/evicted_case.py` / `.txt`: the evicted-turn test against `dcd85db29`, `054d5d5c6` and `ffffd8c94`.
+- `u58-unit-9ab342dbd/` (vLLM 0.35.0): the same suites on the head `9ab342dbd` (evicted turns, the listening-chunk
+  check) and on main `cfda89ba0`.
+- `s5-smoke-ffffd8c94/` (1x H100, vLLM 0.35.0): the `s4` serving run again on `ffffd8c94`, one bench-side commit before
+  the head. `offline/s5_check.txt` is `s2_check.py` on it with the head's function: every row equal.
+- `offline/late_withhold_count_9ab342dbd.txt`: `late_withhold_count.py` with `9ab342dbd` as the new tree against
+  `ffffd8c94` and `9c8359c48` over the saved stats of `s1`-`s5` and the a7/a8 runs (no row changes), the responses
+  listed in more than one turn (0 of 737), the sessions by `dropped_turns` (all 640 at 0) and the sessions with a
+  reply but no listening chunk (0).
+- `offline/evicted_case.py` / `.txt`: the evicted-turn test against `dcd85db29`, `054d5d5c6` and the checkout.

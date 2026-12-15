@@ -1,4 +1,4 @@
-"""2026-12-15 (CPU, vllm/vllm-openai:v0.35.0): B1 merged with main cfda89ba0 (ffffd8c94).
+"""2026-12-15 (CPU, vllm/vllm-openai:v0.35.0): B1 merged with main cfda89ba0 (9ab342dbd).
 
 tests/benchmarks/, tests/clients/ and two fullduplex client tests on the branch (/opt/vllm-omni) and main (/opt/trees/main).
 """
