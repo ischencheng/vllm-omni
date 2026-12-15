@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="3" time="19.326" timestamp="2026-12-15T09:53:59.656191+00:00" hostname="modal"><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_terminal_update_after_parked_closing_block_is_a_stop[closing-block]" time="0.007"><failure message="AssertionError: expected call not found.&#10;Expected: mock('req-ar-streaming-test', &lt;RequestStatus.FINISHED_STOPPED: 7&gt;)&#10;  Actual: mock('req-ar-streaming-test', &lt;RequestStatus.FINISHED_ABORTED: 9&gt;)&#10;&#10;pytest introspection follows:&#10;&#10;Args:&#10;assert ('req-ar-stre...D_ABORTED: 9&gt;) == ('req-ar-stre...D_STOPPED: 7&gt;)&#10;  &#10;  At index 1 diff: &lt;RequestStatus.FINISHED_ABORTED: 9&gt; != &lt;RequestStatus.FINISHED_STOPPED: 7&gt;&#10;  &#10;  Full diff:&#10;    (&#10;        'req-ar-streaming-test',&#10;  -     &lt;RequestStatus.FINISHED_STOPPED: 7&gt;,...&#10;  &#10;  ...Full output truncated (4 lines hidden), use '-vv' to show">self = &lt;MagicMock id='47164397378528'&gt;
+args = ('req-ar-streaming-test', &lt;RequestStatus.FINISHED_STOPPED: 7&gt;)
+kwargs = {}
+
+    def assert_called_with(self, /, *args, **kwargs):
+        """assert that the last call was made with the specified arguments.
+    
+        Raises an AssertionError if the args and keyword args passed in are
+        different to the last call to the mock."""
+        if self.call_args is None:
+            expected = self._format_mock_call_signature(args, kwargs)
+            actual = 'not called.'
+            error_message = ('expected call not found.\nExpected: %s\n  Actual: %s'
+                    % (expected, actual))
+            raise AssertionError(error_message)
+    
+        def _error_message():
+            msg = self._format_mock_failure_message(args, kwargs)
+            return msg
+        expected = self._call_matcher(_Call((args, kwargs), two=True))
+        actual = self._call_matcher(self.call_args)
+        if actual != expected:
+            cause = expected if isinstance(expected, Exception) else None
+&gt;           raise AssertionError(_error_message()) from cause
+E           AssertionError: expected call not found.
+E           Expected: mock('req-ar-streaming-test', &lt;RequestStatus.FINISHED_STOPPED: 7&gt;)
+E             Actual: mock('req-ar-streaming-test', &lt;RequestStatus.FINISHED_ABORTED: 9&gt;)
+
+/usr/lib/python3.14/unittest/mock.py:986: AssertionError
+
+During handling of the above exception, another exception occurred:
+
+self = &lt;MagicMock id='47164397378528'&gt;
+args = ('req-ar-streaming-test', &lt;RequestStatus.FINISHED_STOPPED: 7&gt;)
+kwargs = {}
+
+    def assert_called_once_with(self, /, *args, **kwargs):
+        """assert that the mock was called exactly once and that that call was
+        with the specified arguments."""
+        if not self.call_count == 1:
+            msg = ("Expected '%s' to be called once. Called %s times.%s"
+                   % (self._mock_name or 'mock',
+                      self.call_count,
+                      self._calls_repr()))
+            raise AssertionError(msg)
+&gt;       return self.assert_called_with(*args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: expected call not found.
+E       Expected: mock('req-ar-streaming-test', &lt;RequestStatus.FINISHED_STOPPED: 7&gt;)
+E         Actual: mock('req-ar-streaming-test', &lt;RequestStatus.FINISHED_ABORTED: 9&gt;)
+E       
+E       pytest introspection follows:
+E       
+E       Args:
+E       assert ('req-ar-stre...D_ABORTED: 9&gt;) == ('req-ar-stre...D_STOPPED: 7&gt;)
+E         
+E         At index 1 diff: &lt;RequestStatus.FINISHED_ABORTED: 9&gt; != &lt;RequestStatus.FINISHED_STOPPED: 7&gt;
+E         
+E         Full diff:
+E           (
+E               'req-ar-streaming-test',
+E         -     &lt;RequestStatus.FINISHED_STOPPED: 7&gt;,...
+E         
+E         ...Full output truncated (4 lines hidden), use '-vv' to show
+
+/usr/lib/python3.14/unittest/mock.py:998: AssertionError
+
+During handling of the above exception, another exception occurred:
+
+meta = {'turn_chunk': True, 'turn_chunk_close': True}
+status = &lt;RequestStatus.FINISHED_STOPPED: 7&gt;
+
+    @pytest.mark.parametrize(
+        ("meta", "status"),
+        [
+            ({"turn_chunk": True, "turn_chunk_close": True}, RequestStatus.FINISHED_STOPPED),
+            ({"turn_chunk": True, "turn_chunk_close": False}, RequestStatus.FINISHED_ABORTED),
+            ({}, RequestStatus.FINISHED_ABORTED),
+        ],
+        ids=["closing-block", "open-block", "plain-session"],
+    )
+    def test_terminal_update_after_parked_closing_block_is_a_stop(meta, status):
+        sched = _make_scheduler(stage_id=1)
+        sched._talker_kstep_armed = lambda: False
+        sched._pending_data_plane_terminal_req_ids = set()
+        sched.finish_requests = MagicMock()
+        session = _make_request()
+        session.resumable = True
+        session.status = RequestStatus.WAITING_FOR_STREAMING_REQ
+        session.model_intermediate_buffer = {"meta": meta}
+        sched.requests = {session.request_id: session}
+    
+        sched.add_request(_make_request())
+    
+&gt;       sched.finish_requests.assert_called_once_with(session.request_id, status)
+E       AssertionError: expected call not found.
+E       Expected: mock('req-ar-streaming-test', &lt;RequestStatus.FINISHED_STOPPED: 7&gt;)
+E         Actual: mock('req-ar-streaming-test', &lt;RequestStatus.FINISHED_ABORTED: 9&gt;)
+E       
+E       pytest introspection follows:
+E       
+E       Args:
+E       assert ('req-ar-stre...D_ABORTED: 9&gt;) == ('req-ar-stre...D_STOPPED: 7&gt;)
+E         
+E         At index 1 diff: &lt;RequestStatus.FINISHED_ABORTED: 9&gt; != &lt;RequestStatus.FINISHED_STOPPED: 7&gt;
+E         
+E         Full diff:
+E           (
+E               'req-ar-streaming-test',
+E         -     &lt;RequestStatus.FINISHED_STOPPED: 7&gt;,...
+E         
+E         ...Full output truncated (4 lines hidden), use '-vv' to show
+
+tests/core/sched/test_omni_ar_scheduler_streaming.py:191: AssertionError</failure></testcase><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_terminal_update_after_parked_closing_block_is_a_stop[open-block]" time="0.003" /><testcase classname="tests.core.sched.test_omni_ar_scheduler_streaming" name="test_terminal_update_after_parked_closing_block_is_a_stop[plain-session]" time="0.003" /></testsuite></testsuites>

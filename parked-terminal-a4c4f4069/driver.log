@@ -1,0 +1,43 @@
+GPU 0: NVIDIA H100 80GB HBM3 (UUID: GPU-ff1e7638-ed68-00c0-2253-ef49614da70b)
+
+Loading weights:   0%|          | 0/479 [00:00<?, ?it/s]
+Loading weights:  16%|█▌        | 76/479 [00:00<00:00, 758.09it/s]
+Loading weights:  34%|███▍      | 164/479 [00:00<00:00, 803.29it/s]
+Loading weights: 100%|██████████| 479/479 [00:00<00:00, 2095.48it/s]
+[transformers] Using `chunk_length_s` is very experimental with seq2seq models. The results will not necessarily be entirely accurate and will have caveats. More information: https://github.com/huggingface/transformers/pull/20104. Ignore this warning with pipeline(..., ignore_warning=True). To use Whisper for long-form transcription, use rather the model's `generate` method directly as the model relies on its own chunking mechanism (cf. Whisper original paper, section 3.8. Long-form Transcription).
+[before] ready=True after 324s
+[transformers] Using custom `forced_decoder_ids` from the (generation) config. This is deprecated in favor of the `task` and `language` flags/config options.
+[transformers] Passing `generation_config` together with generation-related arguments=({'suppress_tokens', 'begin_suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+[before] short0 tok=10 ttfa=1.590 audio_s=1.84 lat=1.59 wer=0.0 err= | 'Hello! How can I assist you today?' | ' Hello, how can I assist you today?'
+[before] short1 tok=None ttfa=-1.000 audio_s=0.00 lat=6.56 wer=None err= | 'Four.' | ''
+[before] short2 tok=None ttfa=-1.000 audio_s=0.00 lat=6.55 wer=None err= | 'Blue' | ''
+[before] short3 tok=None ttfa=-1.000 audio_s=0.00 lat=0.01 wer=None err= | '' | ''
+[before] medium4 tok=None ttfa=-1.000 audio_s=0.00 lat=0.01 wer=None err= | '' | ''
+[before] medium5 tok=None ttfa=-1.000 audio_s=0.00 lat=0.01 wer=None err= | '' | ''
+[before] long6 tok=None ttfa=-1.000 audio_s=0.00 lat=0.01 wer=None err= | '' | ''
+[before] long7 tok=None ttfa=-1.000 audio_s=0.00 lat=0.01 wer=None err= | '' | ''
+[before] terminals={'WAITING_FOR_STREAMING_REQ->FINISHED_ABORTED': 3} watch=['\x1b[0;36m(StageEngineCoreProc_stage2_replica0 pid=776)\x1b[0;0m \x1b[31mERROR\x1b[0m \x1b[90m12-15 09:40:09\x1b[0m \x1b[90m[stage_engine_core_proc.py:489]\x1b[0m StageEngineCoreProc encountered a fatal error.', '\x1b[0;36m(StageEngineCoreProc_stage2_replica0 pid=776)\x1b[0;0m \x1b[31mERROR\x1b[0m \x1b[90m12-15 09:40:09\x1b[0m \x1b[90m[stage_engine_core_proc.py:489]\x1b[0m Traceback (most recent call last):', 'Traceback (most recent call last):', '\x1b[0;36m(APIServer pid=54)\x1b[0;0m \x1b[31mERROR\x1b[0m \x1b[90m12-15 09:40:14\x1b[0m \x1b[90m[async_omni_base.py:350]\x1b[0m [AsyncOmni] Orchestrator error for req=chatcmpl-a9757e9742e1f703-ba0a5d60 stage-2: EngineCore encountered an issue. See stack trace (above) for the root cause.', '\x1b[0;36m(APIServer pid=54)\x1b[0;0m \x1b[32mINFO\x1b[0m \x1b[90m12-15 09:40:14\x1b[0m \x1b[90m[async_omni.py:599]\x1b[0m [AsyncOmni] Request chatcmpl-a9757e9742e1f703-ba0a5d60 failed (input error): EngineCore encountered an issue. See stack trace (above) for the root cause.']
+[fix] ready=True after 237s
+[fix] short0 tok=10 ttfa=1.591 audio_s=2.56 lat=1.62 wer=0.0 err= | 'Hello! How can I assist you today?' | ' Hello, how can I assist you today?'
+[fix] short1 tok=3 ttfa=1.566 audio_s=0.92 lat=1.57 wer=1.0 err= | 'Four.' | ' 4.'
+[fix] short2 tok=2 ttfa=1.560 audio_s=0.88 lat=1.56 wer=0.0 err= | 'Blue' | ' Blue!'
+[fix] short3 tok=11 ttfa=1.594 audio_s=2.52 lat=1.62 wer=0.0 err= | 'Good morning! How can I help you today?' | ' Good morning. How can I help you today?'
+[fix] medium4 tok=50 ttfa=0.210 audio_s=15.40 lat=1.90 wer=0.0909 err= | 'place the collided entry, ensuring efficient data retrieval.' | 'place the collided entry, ensuring efficient data retrieval.'
+[fix] medium5 tok=52 ttfa=0.207 audio_s=17.16 lat=1.92 wer=0.0 err= | ' supporting life through natural water movement and renewal.' | ' supporting life through natural water movement and renewal.'
+[fix] long6 tok=146 ttfa=0.212 audio_s=47.76 lat=2.65 wer=0.0619 err= | 'on, inspired by the endless possibilities of color and form.' | 'on, inspired by the endless possibilities of color and form.'
+[fix] long7 tok=171 ttfa=0.211 audio_s=47.88 lat=2.85 wer=0.0 err= | 'g, breathing entity, pulsing with the heartbeat of the city.' | 'g, breathing entity, pulsing with the heartbeat of the city.'
+[fix] terminals={'WAITING_FOR_STREAMING_REQ->FINISHED_STOPPED': 8} watch=[]
+[plain] ready=True after 207s
+[plain] short0 tok=10 ttfa=0.150 audio_s=2.56 lat=0.20 wer=0.0 err= | 'Hello! How can I assist you today?' | ' Hello, how can I assist you today?'
+[transformers] You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[plain] short1 tok=3 ttfa=0.093 audio_s=0.92 lat=0.09 wer=1.0 err= | 'Four.' | ' 4.'
+[plain] short2 tok=2 ttfa=0.087 audio_s=0.88 lat=0.09 wer=0.0 err= | 'Blue' | ' Blue!'
+[plain] short3 tok=11 ttfa=0.138 audio_s=2.52 lat=0.20 wer=0.0 err= | 'Good morning! How can I help you today?' | ' Good morning. How can I help you today?'
+[plain] medium4 tok=50 ttfa=0.205 audio_s=15.40 lat=0.81 wer=0.0909 err= | 'place the collided entry, ensuring efficient data retrieval.' | 'place the collided entry, ensuring efficient data retrieval.'
+[plain] medium5 tok=52 ttfa=0.200 audio_s=17.16 lat=0.89 wer=0.0 err= | ' supporting life through natural water movement and renewal.' | ' supporting life through natural water movement and renewal.'
+[plain] long6 tok=146 ttfa=0.208 audio_s=47.76 lat=2.44 wer=0.0619 err= | 'on, inspired by the endless possibilities of color and form.' | 'on, inspired by the endless possibilities of color and form.'
+[plain] long7 tok=171 ttfa=0.208 audio_s=47.88 lat=2.59 wer=0.0 err= | 'g, breathing entity, pulsing with the heartbeat of the city.' | 'g, breathing entity, pulsing with the heartbeat of the city.'
+[plain] c4 n=24 wall=10.7s errors=0 no_audio=0 ttfa=[0.148, 0.182, 0.244, 0.257, 0.26, 0.264, 0.27, 0.311, 0.319, 0.321, 0.339, 0.339, 0.341, 0.354, 0.356, 0.356, 0.373, 0.377, 0.386, 0.386, 0.4, 0.403, 0.432, 0.514]
+[plain] c8 n=24 wall=7.9s errors=0 no_audio=0 ttfa=[0.188, 0.216, 0.287, 0.288, 0.325, 0.387, 0.394, 0.394, 0.402, 0.405, 0.407, 0.408, 0.415, 0.417, 0.42, 0.421, 0.437, 0.438, 0.439, 0.439, 0.459, 0.465, 0.466, 0.472]
+[plain] terminals={'WAITING->WAITING': 25, 'RUNNING->RUNNING': 31} watch=[]
