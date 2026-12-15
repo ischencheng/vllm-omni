@@ -25,4 +25,5 @@ Raw outputs behind the H100 numbers in the PR description.
   `plain/`: no delay, plus 24 requests at c4 and 24 at c8. `a4c4f4069` to `d3eac28ef` moves comments into docstrings
   and the design doc and adjusts types for mypy.
 - `unit-d3eac28ef/` (CPU, `s6k_unit.py`): `unit-red.xml` runs the new scheduler test with main's
-  `omni_scheduler_mixin.py`, `unit-green.xml` on the branch, `unit-branch.xml` / `unit-main.xml` the suites in the PR.
+  `omni_scheduler_mixin.py`, `unit-green.xml` on the branch, `unit-branch.xml` / `unit-main.xml` the suites in the PR. `preempt-*.xml`
+  (`u57_preempt_decl.py`) are the preemption-declaration tests, whose path `s6k_unit.py` has wrong.
