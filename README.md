@@ -88,7 +88,7 @@ its own chunks.
   appends against the interruption, `offline/s12_shadow_check.txt` the pieces whose value differs without the handling.
 - `offline/ledger_replay.txt` and `offline/offline_a7a8_head.txt` give the same output on this head's ledger.
 
-Head `4383d37d2` (the PR's final code): a finished reply's chunks are settled for good, also when their last-stage work arrives
+Head `4383d37d2`: a finished reply's chunks are settled for good, also when their last-stage work arrives
 later, and the set of speaking chunks is bounded.
 
 - `u71-unit-4383d37d2/` (CPU): those two cases with the ledger of `4364e3f2f` (red) and on the head (green), then the unit suites
@@ -98,4 +98,12 @@ later, and the set of speaking chunks is bounded.
   `offline/s13_check.txt`, `offline/s13_interrupt_check.txt`, `offline/s13_shadow_check.txt` as for `s12`;
   `offline/s13_period_check.txt` (`period_check.py`) compares every reply with the server's append-origin key.
 - `offline/slow_reply_queue.py` / `.txt`: where the a7/a8 replies over 1 s spent their TTFP, from the named append's own spans.
+- `offline/ledger_replay.txt` and `offline/offline_a7a8_head.txt` give the same output on this head's ledger.
+
+Head `dca7ef3bc` (the PR's final code): the output's chunk is context-local, so a task spawned while handling an output keeps it.
+
+- `u72-unit-dca7ef3bc/` (CPU): the spawned-task case with the ledger of `4383d37d2` (red) and on the head (green), then the unit
+  suites on the head and on main `c4f4058c0`.
+- `s14-serving-dca7ef3bc/` (1x H100): `br` at c8 and c16 on the unmodified server code, `rsh` with the interruptions and
+  `dbg_submitted_ns`. `offline/s14_*.txt` as for `s13`.
 - `offline/ledger_replay.txt` and `offline/offline_a7a8_head.txt` give the same output on this head's ledger.

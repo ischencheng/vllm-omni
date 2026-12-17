@@ -25,7 +25,7 @@ def load(tree, tag):
 
 
 head, spans, rd = load(sys.argv[1], "head"), load(sys.argv[2], "spans"), sys.argv[3]
-for c in ("c1", "c8"):
+for c in [x for x in ("c1", "c8", "c16") if os.path.isdir(f"{rd}/br/{x}")]:
     stats = {os.path.basename(f)[:-5]: json.load(open(f)) for f in glob.glob(f"{rd}/br/{c}/stats/*.json")}
     (result,) = [json.load(open(f)) for f in glob.glob(f"{rd}/br/{c}/openai*.json")]
     rows = [m for m in result["duplex_request_metrics"] if isinstance(m.get("ttfp_ms"), (int, float))]
