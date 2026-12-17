@@ -65,8 +65,7 @@ From here on the server records the speak-open append with each audio piece (`su
 - `u63-unit-c4896ec19/` (CPU, vLLM 0.35.0): the unit suites on the head `c4896ec19` and on main `cfda89ba0`.
 - `s9-smoke-c4896ec19/` (1x H100): the serving run on the head; `offline/s9_check.txt` is `server_vs_spans.py` on it.
 
-Head with main `c4f4058c0` merged in, where MiniCPM-o interruptions keep the epoch (the PR's final code, `e8fd2d643`; the
-next commit changes docs only):
+With main `c4f4058c0` merged in, where MiniCPM-o interruptions keep the epoch (`e8fd2d643`):
 
 - `u66-redgreen-e8fd2d643/` (CPU, vLLM 0.35.0): the interruption cases on the sources of `3b0c971c4` (red: the follow-up
   reply gets the cancelled reply's append) and on `e8fd2d643` (green), then four engine test files on the branch and main.
@@ -78,3 +77,13 @@ next commit changes docs only):
   landed after its last piece.
 - `offline/offline_a7a8_head.py` / `.txt`: the a7/a8 table of the PR body, from a replay through the head's ledger.
 - `offline/ledger_replay.txt` now covers `s1`-`s6`, `s9` and the a7/a8 runs on the ledger of `e8fd2d643`: 836 of 836 equal.
+
+Head `4364e3f2f`: speaking chunks ordered by submission time, and a reply whose first audio ends the previous response keeps
+its own chunks.
+
+- `u70-unit-4364e3f2f/` (CPU): those two cases on the sources of `73ad420ab` (red, both read null) and on the head (green),
+  then the unit suites on the head and on main `c4f4058c0`.
+- `s12-serving-4364e3f2f/` (1x H100): the serving run without interruptions (`br`) and 48 sessions with a client interruption
+  (`rbr`). `offline/s12_check.txt` is `server_vs_spans.py` on `br`, `offline/s12_interrupt_check.txt` the follow-up replies'
+  appends against the interruption, `offline/s12_shadow_check.txt` the pieces whose value differs without the handling.
+- `offline/ledger_replay.txt` and `offline/offline_a7a8_head.txt` give the same output on this head's ledger.

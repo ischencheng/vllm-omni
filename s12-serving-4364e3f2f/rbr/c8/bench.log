@@ -1,0 +1,97 @@
+/opt/trees/br/vllm_omni/__init__.py:22: RuntimeWarning: Failed to import version from _version.py: No module named 'vllm_omni._version'
+This typically happens in development mode before building.
+Using fallback version 'dev'.
+  from .version import __version__, __version_tuple__  # isort:skip # noqa: F401
+[ERROR] `past_key_values` is part of Qwen3TTSTokenizerV2DecoderTransformerModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /opt/trees/br/vllm_omni/model_executor/models/qwen3_tts/tokenizer_12hz/modeling_qwen3_tts_tokenizer_v2.py.
+Namespace(subparser='bench', bench_type='serve', dispatch_function=<function OmniBenchmarkServingSubcommand.cmd at 0x2ad14820e1f0>, omni=True, trust_remote_code=True, seed=0, num_prompts=48, dataset_name='omni-duplex-eval', no_stream=False, dataset_path='Hothan/Omni-DuplexEval', no_oversample=False, skip_chat_template=False, enable_multimodal_chat=False, disable_shuffle=True, custom_output_len=256, custom_ensure_client_side_data=False, spec_bench_output_len=256, spec_bench_category=None, sharegpt_output_len=None, timed_trace_chunk_hash_size=16, timed_trace_sec_multiplier=1, timed_trace_label_timestamp='timestamp', timed_trace_label_input_length='input_length', timed_trace_label_output_length='output_length', timed_trace_label_hash_ids='hash_ids', blazedit_min_distance=0.0, blazedit_max_distance=1.0, asr_max_audio_len_sec=inf, asr_min_audio_len_sec=0.0, random_input_len=1024, random_output_len=128, random_range_ratio='0.0', random_prefix_len=0, random_batch_size=1, no_reranker=False, random_mm_base_items_per_request=1, random_mm_num_mm_items_range_ratio=0.0, random_mm_limit_mm_per_prompt={'image': 255, 'video': 1}, random_mm_bucket_config={(256, 256, 1): 0.5, (720, 1280, 1): 0.5, (720, 1280, 16): 0.0}, random_mm_video_encode_fps=30.0, hf_subset=None, hf_split=None, hf_name=None, hf_output_len=None, bfcl_categories=None, prefix_repetition_prefix_len=256, prefix_repetition_suffix_len=256, prefix_repetition_num_prefixes=10, prefix_repetition_output_len=128, speed_bench_dataset_subset='qualitative', speed_bench_output_len=4096, speed_bench_category=None, label=None, backend='openai-realtime-duplex', base_url='http://127.0.0.1:8091', host='127.0.0.1', port=8000, endpoint='/v1/realtime', header=None, max_concurrency=8, model='openbmb/MiniCPM-o-4_5', input_len=None, output_len=None, tokenizer=None, tokenizer_mode='auto', use_beam_search=False, logprobs=None, request_rate=inf, burstiness=1.0, probe_request_rate=0.0, disable_tqdm=False, num_warmups=0, profile=False, save_result=True, save_detailed=True, append_result=False, metadata=None, result_dir='/work/out/rbr/c8', result_filename=None, ignore_eos=False, self_timed=None, percentile_metrics=None, metric_percentiles='99', goodput=None, request_id_prefix='bench-85f6c642-', top_p=None, top_k=None, min_p=None, temperature=None, frequency_penalty=None, presence_penalty=None, repetition_penalty=None, served_model_name=None, lora_modules=None, lora_assignment='random', ramp_up_strategy=None, ramp_up_start_rps=None, ramp_up_end_rps=None, ready_check_timeout_sec=0, chat_template_kwargs=None, extra_body={}, skip_tokenizer_init=False, insecure=False, plot_timeline=False, timeline_itl_thresholds='25,50', plot_dataset_stats=False, daily_omni_qa_json=None, daily_omni_video_dir=None, daily_omni_inline_local_video=False, daily_omni_input_mode='all', daily_omni_pack_mode='qwen', daily_omni_save_eval_items=False, videomme_parquet=None, videomme_video_dir=None, videomme_subtitle_dir=None, videomme_pack_mode='minicpm-frames', videomme_max_frames=None, videomme_duration='all', videomme_use_subtitle=False, videomme_inline_local_video=False, videomme_save_eval_items=False, long_video_media_root=None, long_video_annotation_sha256=None, long_video_ids=None, long_video_fps=1.0, long_video_max_edge=336, long_video_timeout_s=180.0, long_video_output_dir=PosixPath('long-video-output'), omniinteract_subsets=['1q1a', '1q1a_math', '1qna'], omniinteract_scenario_tags=None, omniinteract_scenario_focus=False, omniinteract_video_list=None, omniinteract_timeout_s=900.0, omniinteract_media_timeout_s=600.0, omniinteract_max_video_duration_s=3600.0, omniinteract_ref_audio=None, omniinteract_turn_detection='none', omniinteract_instructions=None, omniinteract_require_response=False, omniinteract_output_dir=PosixPath('omniinteract-output'), omniinteract_evaluate=False, omniinteract_judge_base_url='http://127.0.0.1:8000', omniinteract_judge_model=None, omniinteract_judge_api_key='EMPTY', omniinteract_judge_timeout_s=60.0, omniinteract_judge_max_tokens=512, omniinteract_eval_workers=8, omniinteract_eval_output_dir=None, omniinteract_eval_skip_existing=False, duplex_eval_split='PR_correction', duplex_eval_family='all', duplex_eval_ids=['0', '2', '3', '4', '5', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29', '31', '32', '33', '34', '35', '36', '38', '39', '40', '41', '42', '43', '44', '45', '46', '48', '49', '50', '51', '52', '53'], duplex_eval_media_root=None, duplex_eval_ref_audio=None, duplex_eval_turn_detection='none', duplex_eval_instructions=None, duplex_eval_fps=1.0, duplex_eval_mix='question', duplex_eval_response_root=PosixPath('/work/out/rbr/c8/responses'), duplex_eval_evaluate=False, duplex_eval_judge_base_url='http://127.0.0.1:8001/v1', duplex_eval_judge_model=None, duplex_eval_judge_api_key='EMPTY', duplex_eval_judge_timeout_s=600.0, duplex_eval_judge_video_mode='video_url', duplex_eval_judge_fps=2, duplex_eval_judge_frame_max_side=1920, duplex_eval_window_size=10.0, duplex_eval_eval_workers=1, duplex_metric_aggregation='session', duplex_sample_pool_size=None, seed_tts_reference_as_input=False, seed_tts_locale='en', seed_tts_turns_per_session=1, seed_tts_root=None, seed_tts_file_ref_audio=False, seed_tts_inline_ref_audio=False, seed_tts_system_prompt=None, seed_tts_wer_eval=False, seed_tts_wer_save_items=False, omni_isolate_prefix_cache=False, print_stage=False, omni_request_timeout_s=None, omni_fail_fast_on_timeout=False, bot_task='think', realtime_video_image=None, realtime_video_prompt=None, realtime_video_negative_prompt=None, realtime_video_num_chunks=16, realtime_video_camera_pattern='forward', realtime_video_width=None, realtime_video_height=None, realtime_video_fps=None, realtime_video_seed=None, realtime_video_flow_shift=None, realtime_video_warmup_num_chunks=None, realtime_video_warmup_chunks=6, realtime_video_chunk_slo_ms=None, realtime_video_target_fps=None, realtime_video_playback_buffer_chunks=1, realtime_video_first_chunk_timeout=900.0, realtime_video_chunk_timeout=300.0, realtime_video_ping_interval=20.0, realtime_video_save_video=None, realtime_video_print_chunks=False, realtime_video_evaluate=None, realtime_video_candidate=None, realtime_video_eval_output_dir=PosixPath('realtime-video-evaluation'), realtime_video_evaluator_root=None, realtime_video_evaluator_python=None, realtime_video_evaluator_requirements=None, mixed_omni_config=None, logging_config=LoggingConfig(log_level='INFO', formatter='text', configure_logging=True, pylogging_config_file=None))
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 2041.12it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0;36m(MainProcess pid=3874)[0;0m [32mINFO[0m [90m12-17 11:21:27[0m [90m[omni_duplex_eval_serving.py:103][0m Omni-DuplexEval response directory: /work/out/rbr/c8/responses/run-0tv22hon
+WARNING: vllm bench serve no longer sets temperature==0 (greedy) in requests by default. The default will be determined on the server side and can be model/API specific. For the old behavior, include --temperature=0.
+Per-request timeout: 900s
+Starting initial single prompt test run...
+Skipping endpoint ready check.
+Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 8
+  0%|          | 0/48 [00:00<?, ?it/s]  2%|▏         | 1/48 [00:47<37:29, 47.87s/it]  4%|▍         | 2/48 [00:52<17:16, 22.53s/it]  6%|▋         | 3/48 [00:55<10:10, 13.58s/it]  8%|▊         | 4/48 [00:56<06:13,  8.48s/it] 10%|█         | 5/48 [00:58<04:31,  6.32s/it] 12%|█▎        | 6/48 [01:04<04:10,  5.97s/it] 15%|█▍        | 7/48 [01:05<03:04,  4.49s/it] 17%|█▋        | 8/48 [01:50<11:35, 17.39s/it] 19%|█▉        | 9/48 [02:07<11:09, 17.16s/it] 21%|██        | 10/48 [02:08<07:49, 12.36s/it] 23%|██▎       | 11/48 [02:17<07:01, 11.38s/it] 25%|██▌       | 12/48 [02:21<05:19,  8.88s/it] 27%|██▋       | 13/48 [02:21<03:46,  6.47s/it] 29%|██▉       | 14/48 [02:23<02:54,  5.12s/it] 31%|███▏      | 15/48 [02:53<06:53, 12.52s/it] 33%|███▎      | 16/48 [02:59<05:38, 10.58s/it] 35%|███▌      | 17/48 [03:07<05:05,  9.86s/it] 38%|███▊      | 18/48 [03:15<04:32,  9.07s/it] 40%|███▉      | 19/48 [03:33<05:44, 11.89s/it] 42%|████▏     | 20/48 [04:09<08:57, 19.19s/it] 44%|████▍     | 21/48 [04:22<07:42, 17.12s/it] 46%|████▌     | 22/48 [04:24<05:33, 12.84s/it] 48%|████▊     | 23/48 [04:26<03:58,  9.53s/it] 50%|█████     | 24/48 [04:31<03:12,  8.00s/it] 52%|█████▏    | 25/48 [04:36<02:44,  7.14s/it] 54%|█████▍    | 26/48 [04:49<03:18,  9.03s/it] 56%|█████▋    | 27/48 [04:57<03:02,  8.67s/it] 58%|█████▊    | 28/48 [05:19<04:14, 12.74s/it] 60%|██████    | 29/48 [05:24<03:16, 10.35s/it] 62%|██████▎   | 30/48 [05:36<03:13, 10.77s/it] 65%|██████▍   | 31/48 [05:39<02:23,  8.42s/it] 67%|██████▋   | 32/48 [06:03<03:31, 13.21s/it] 69%|██████▉   | 33/48 [06:11<02:52, 11.51s/it] 71%|███████   | 34/48 [06:12<01:56,  8.34s/it] 73%|███████▎  | 35/48 [06:12<01:17,  5.94s/it] 75%|███████▌  | 36/48 [06:14<00:57,  4.83s/it] 77%|███████▋  | 37/48 [06:23<01:07,  6.10s/it] 79%|███████▉  | 38/48 [06:41<01:34,  9.47s/it] 83%|████████▎ | 40/48 [06:52<01:01,  7.73s/it] 85%|████████▌ | 41/48 [07:06<01:04,  9.27s/it] 88%|████████▊ | 42/48 [07:16<00:56,  9.39s/it] 90%|████████▉ | 43/48 [07:21<00:40,  8.15s/it] 92%|█████████▏| 44/48 [07:21<00:24,  6.13s/it] 94%|█████████▍| 45/48 [07:26<00:17,  5.79s/it] 96%|█████████▌| 46/48 [07:31<00:10,  5.29s/it] 98%|█████████▊| 47/48 [07:37<00:05,  5.53s/it]100%|██████████| 48/48 [08:06<00:00, 12.53s/it]100%|██████████| 48/48 [08:06<00:00, 10.13s/it]
+tip: install termplotlib and gnuplot to plot the metrics
+============ Serving Benchmark Result ============
+Successful requests:                     48        
+Failed requests:                         0         
+Maximum request concurrency:             8         
+Benchmark duration (s):                  486.38    
+Request throughput (req/s):              0.10      
+Peak concurrent requests:                9.00      
+================== Text Result ===================
+Total input tokens:                      0         
+Total generated tokens:                  1637      
+Output token throughput (tok/s):         3.37      
+Peak output token throughput (tok/s):    nan       
+Peak concurrent requests:                9.00      
+Total Token throughput (tok/s):          3.37      
+---------------Time to First Token----------------
+Mean TTFT (ms):                          280.93    
+Median TTFT (ms):                        274.44    
+P99 TTFT (ms):                           436.87    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          21.57     
+Median TPOT (ms):                        18.12     
+P99 TPOT (ms):                           48.00     
+================== Audio Result ==================
+Total audio duration generated(s):       271.00    
+Total audio frames generated:            6504000   
+Audio throughput(audio duration/s):      0.56      
+Streaming continuity OK rate:            100.00%   
+==================================================
+========== Duplex Per-Response Latency ===========
+Mean server TTFT (ms):                   280.42    
+Median server TTFT (ms):                 260.55    
+P99 server TTFT (ms):                    535.08    
+Mean server TTFP (ms):                   280.42    
+Median server TTFP (ms):                 260.55    
+P99 server TTFP (ms):                    535.08    
+Mean client append TTFP (ms):            287.83    
+Median client append TTFP (ms):          267.85    
+P99 client append TTFP (ms):             546.52    
+Mean stats speak-open TTFP (ms):         353.99    
+Median stats speak-open TTFP (ms):       274.90    
+P99 stats speak-open TTFP (ms):          2256.70   
+Mean client append RTF:                  0.826028  
+Median client append RTF:                0.819722  
+P99 client append RTF:                   1.132106  
+Mean busy RTF:                           0.855871  
+Median busy RTF:                         0.770331  
+P99 busy RTF:                            2.348910  
+Mean stall ratio:                        0.216251  
+Median stall ratio:                      0.109925  
+P99 stall ratio:                         1.181418  
+==================================================
+nanobind: leaked 4 instances!
+nanobind: leaked 64 types!
+ - leaked type "triton._C.libtriton.ir.location"
+ - leaked type "TMEM_LOAD_REDUCE_MODIFIER"
+ - leaked type "triton._C.libtriton.ir.block"
+ - leaked type "triton._C.libtriton.gluon_ir.GluonOpBuilder"
+ - leaked type "triton._C.libtriton.ir.builder"
+ - leaked type "triton._C.libtriton.nvidia.cublas.CublasLt"
+ - leaked type "triton._C.libtriton.ir.integer_attr"
+ - leaked type "ATOMIC_OP"
+ - leaked type "PROPAGATE_NAN"
+ - leaked type "METRIC_TYPE"
+ - ... skipped remainder
+nanobind: leaked 518 functions!
+ - leaked function "create_memdesc_trans"
+ - leaked function ""
+ - leaked function "create_urem"
+ - leaked function "create_exp2"
+ - leaked function ""
+ - leaked function "create_memdesc_reshape"
+ - leaked function "get_function"
+ - leaked function "create_get_program_id"
+ - leaked function "create_log"
+ - leaked function "create_tensor_descriptor_type"
+ - ... skipped remainder
+nanobind: this is likely caused by a reference counting issue in the binding code.
+See https://nanobind.readthedocs.io/en/latest/refleaks.html

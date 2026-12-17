@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="2" time="10.954" timestamp="2026-12-17T11:03:18.233158+00:00" hostname="modal"><testcase classname="tests.engine.duplex.test_session_runner" name="test_session_stats_keep_the_opening_append_of_a_reply_that_ends_the_previous_one" time="0.386"><failure message="assert [65900879, None] == [65900879, 191841661]&#10;  &#10;  At index 1 diff: None != 191841661&#10;  Use -v to get more diff">tests/engine/duplex/test_session_runner.py:487: in test_session_stats_keep_the_opening_append_of_a_reply_that_ends_the_previous_one
+    assert [piece["submitted_ns"] for turn in turns for piece in turn["audio"]] == [submitted[1], submitted[2]]
+E   assert [65900879, None] == [65900879, 191841661]
+E     
+E     At index 1 diff: None != 191841661
+E     Use -v to get more diff</failure></testcase><testcase classname="tests.engine.duplex.test_perf_ledger" name="test_a_resubmitted_chunk_keeps_its_place_in_the_order" time="0.004"><failure message="AssertionError: assert None == 300.0&#10; +  where None = session_stats_speak_open_ttfp_ms({'epoch': 0, 'turn_id': 1, 'response_ids': ['resp-2'], 'status': 'open', ...}, 'resp-2')&#10; +    where {'epoch': 0, 'turn_id': 1, 'response_ids': ['resp-2'], 'status': 'open', ...} = _turn(&lt;vllm_omni.engine.duplex.session.perf_ledger.SessionPerfLedger object at 0x2b6d80033750&gt;, turn_id=1)">tests/engine/duplex/test_perf_ledger.py:380: in test_a_resubmitted_chunk_keeps_its_place_in_the_order
+    assert session_stats_speak_open_ttfp_ms(_turn(ledger, turn_id=1), "resp-2") == 300.0
+E   AssertionError: assert None == 300.0
+E    +  where None = session_stats_speak_open_ttfp_ms({'epoch': 0, 'turn_id': 1, 'response_ids': ['resp-2'], 'status': 'open', ...}, 'resp-2')
+E    +    where {'epoch': 0, 'turn_id': 1, 'response_ids': ['resp-2'], 'status': 'open', ...} = _turn(&lt;vllm_omni.engine.duplex.session.perf_ledger.SessionPerfLedger object at 0x2b6d80033750&gt;, turn_id=1)</failure></testcase></testsuite></testsuites>
