@@ -1,0 +1,212 @@
+Running 4 items in this shard
+FF.F                                                                     [100%]
+=================================== FAILURES ===================================
+_ test_session_stats_time_the_followup_from_its_own_append[before_control-h0] __
+tests/engine/duplex/test_resident_interruption.py:830: in test_session_stats_time_the_followup_from_its_own_append
+    assert [piece["submitted_ns"] for turn in turns for piece in turn["audio"]] == [submitted[1], submitted[4]]
+E   assert [64459140, 191734070] == [64459140, 373148406]
+E     
+E     At index 1 diff: 191734070 != 373148406
+E     Use -v to get more diff
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_session_stats_time_the_followup_from_its_own_append[before_control-h0]
+__ test_session_stats_time_the_followup_from_its_own_append[after_control-h0] __
+tests/engine/duplex/test_resident_interruption.py:830: in test_session_stats_time_the_followup_from_its_own_append
+    assert [piece["submitted_ns"] for turn in turns for piece in turn["audio"]] == [submitted[1], submitted[4]]
+E   assert [61740864, 189850587] == [61740864, 372128699]
+E     
+E     At index 1 diff: 189850587 != 372128699
+E     Use -v to get more diff
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_session_stats_time_the_followup_from_its_own_append[after_control-h0]
+_______ test_an_interrupted_reply_does_not_open_the_next_one[same_epoch] _______
+tests/engine/duplex/test_perf_ledger.py:357: in test_an_interrupted_reply_does_not_open_the_next_one
+    ledger.interrupt()
+    ^^^^^^^^^^^^^^^^
+E   AttributeError: 'SessionPerfLedger' object has no attribute 'interrupt'
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_an_interrupted_reply_does_not_open_the_next_one[same_epoch]
+=============================== warnings summary ===============================
+vllm_omni/__init__.py:22
+  /opt/trees/red/vllm_omni/__init__.py:22: RuntimeWarning: Failed to import version from _version.py: No module named 'vllm_omni._version'
+  This typically happens in development mode before building.
+  Using fallback version 'dev'.
+    from .version import __version__, __version_tuple__  # isort:skip # noqa: F401
+
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120: DeprecationWarning: cutlass.utils.smem_allocator.get_smem_capacity_in_bytes is deprecated; use cutlass.memory.get_smem_capacity_in_bytes instead. It will be removed in a future release.
+    _SMEM_CAPACITY_BYTES = cutlass.utils.get_smem_capacity_in_bytes("sm_100")
+
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+=========================== short test summary info ============================
+FAILED tests/engine/duplex/test_resident_interruption.py::test_session_stats_time_the_followup_from_its_own_append[before_control-h0]
+FAILED tests/engine/duplex/test_resident_interruption.py::test_session_stats_time_the_followup_from_its_own_append[after_control-h0]
+FAILED tests/engine/duplex/test_perf_ledger.py::test_an_interrupted_reply_does_not_open_the_next_one[same_epoch]
+3 failed, 1 passed, 8 warnings in 17.12s
+===== red rc 1
+Running 4 items in this shard
+....                                                                     [100%]
+=============================== warnings summary ===============================
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120: DeprecationWarning: cutlass.utils.smem_allocator.get_smem_capacity_in_bytes is deprecated; use cutlass.memory.get_smem_capacity_in_bytes instead. It will be removed in a future release.
+    _SMEM_CAPACITY_BYTES = cutlass.utils.get_smem_capacity_in_bytes("sm_100")
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+4 passed, 7 warnings in 13.24s
+===== green rc 0
+bringing up nodes...
+bringing up nodes...
+
+........................................................................ [ 16%]
+........................................................................ [ 32%]
+........................................................................ [ 48%]
+........................................................................ [ 64%]
+........................................................................ [ 80%]
+........................................................................ [ 96%]
+.................                                                        [100%]
+=============================== warnings summary ===============================
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120: DeprecationWarning: cutlass.utils.smem_allocator.get_smem_capacity_in_bytes is deprecated; use cutlass.memory.get_smem_capacity_in_bytes instead. It will be removed in a future release.
+    _SMEM_CAPACITY_BYTES = cutlass.utils.get_smem_capacity_in_bytes("sm_100")
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95: 12 warnings
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55: 12 warnings
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+449 passed, 42 warnings in 79.31s (0:01:19)
+[ERROR] `past_key_values` is part of Qwen3TTSTokenizerV2DecoderTransformerModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /opt/vllm-omni/vllm_omni/model_executor/models/qwen3_tts/tokenizer_12hz/modeling_qwen3_tts_tokenizer_v2.py.
+W1217 09:34:35.714000 109 torch/utils/cpp_extension.py:183] No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
+Failed to import from vllm._C: ModuleNotFoundError("No module named 'vllm._C'")
+===== br rc 0
+bringing up nodes...
+bringing up nodes...
+
+........................................................................ [ 16%]
+........................................................................ [ 32%]
+........................................................................ [ 49%]
+........................................................................ [ 65%]
+........................................................................ [ 81%]
+........................................................................ [ 98%]
+........                                                                 [100%]
+=============================== warnings summary ===============================
+vllm_omni/__init__.py:22
+vllm_omni/__init__.py:22
+vllm_omni/__init__.py:22
+vllm_omni/__init__.py:22
+vllm_omni/__init__.py:22
+vllm_omni/__init__.py:22
+vllm_omni/__init__.py:22
+  /opt/trees/main/vllm_omni/__init__.py:22: RuntimeWarning: Failed to import version from _version.py: No module named 'vllm_omni._version'
+  This typically happens in development mode before building.
+  Using fallback version 'dev'.
+    from .version import __version__, __version_tuple__  # isort:skip # noqa: F401
+
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120: DeprecationWarning: cutlass.utils.smem_allocator.get_smem_capacity_in_bytes is deprecated; use cutlass.memory.get_smem_capacity_in_bytes instead. It will be removed in a future release.
+    _SMEM_CAPACITY_BYTES = cutlass.utils.get_smem_capacity_in_bytes("sm_100")
+
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95: 12 warnings
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55: 12 warnings
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+440 passed, 49 warnings in 86.56s (0:01:26)
+[ERROR] `past_key_values` is part of Qwen3TTSTokenizerV2DecoderTransformerModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /opt/trees/main/vllm_omni/model_executor/models/qwen3_tts/tokenizer_12hz/modeling_qwen3_tts_tokenizer_v2.py.
+W1217 09:36:12.654000 1093 torch/utils/cpp_extension.py:183] No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
+Failed to import from vllm._C: ModuleNotFoundError("No module named 'vllm._C'")
+===== main rc 0

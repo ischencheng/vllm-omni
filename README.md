@@ -64,3 +64,17 @@ From here on the server records the speak-open append with each audio piece (`su
   for the 12 replies the span-based version withholds.
 - `u63-unit-c4896ec19/` (CPU, vLLM 0.35.0): the unit suites on the head `c4896ec19` and on main `cfda89ba0`.
 - `s9-smoke-c4896ec19/` (1x H100): the serving run on the head; `offline/s9_check.txt` is `server_vs_spans.py` on it.
+
+Head with main `c4f4058c0` merged in, where MiniCPM-o interruptions keep the epoch (the PR's final code, `e8fd2d643`; the
+next commit changes docs only):
+
+- `u66-redgreen-e8fd2d643/` (CPU, vLLM 0.35.0): the interruption cases on the sources of `3b0c971c4` (red: the follow-up
+  reply gets the cancelled reply's append) and on `e8fd2d643` (green), then four engine test files on the branch and main.
+- `u67-unit-e8fd2d643/` (CPU): the unit suites on the branch and on main `c4f4058c0`.
+- `s10-smoke-e8fd2d643/` (1x H100): the serving run without interruptions; `offline/s10_check.txt` is `server_vs_spans.py` on it.
+- `s11-interrupt-e8fd2d643/` (1x H100): replies after a client interruption, branch (`rbr`) and `3b0c971c4` (`rpre`).
+  `offline/s11_interrupt_check.txt` (`s10_interrupt_check.py`) gives, per follow-up reply, its append's time against the
+  interruption and the resulting TTFP; `offline/s11_late_work.txt` the sessions where work of the interrupted reply still
+  landed after its last piece.
+- `offline/offline_a7a8_head.py` / `.txt`: the a7/a8 table of the PR body, from a replay through the head's ledger.
+- `offline/ledger_replay.txt` now covers `s1`-`s6`, `s9` and the a7/a8 runs on the ledger of `e8fd2d643`: 836 of 836 equal.

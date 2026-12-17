@@ -1,0 +1,10 @@
+rbr:  fix/duplex-stats-ttfp e8fd2d643 (main c4f4058c0 merged in)
+rpre: 3b0c971c4, the merge commit before the resident-interruption fix
+Both trees carry two debug-only bench edits (not in the PR): apply_debug_audio1215.py (raw stats and reply audio) and
+apply_debug_interrupt1217.py (each clip streamed twice in a session, the first reply interrupted at its 2nd audio delta:
+even sample ids response.cancel, odd ids output_audio_buffer.clear; times in c8/interrupts/<sample id>.json).
+vLLM: 0.35.0 (vllm/vllm-openai:v0.35.0)
+GPU: 1x H100 80GB, one container, rbr first, then rpre on a fresh server
+Server: minicpmo_4_5.yaml + duplex_session {max_sessions: 16, collect_stats: true} (<phase>/overlay.yaml)
+Bench: omni-duplex-eval, 24 nightly PR_correction ids, --duplex-eval-mix question, c8 (audit4.py, phases rbr and rpre)
+Input media left out; they come from the Hothan/Omni-DuplexEval dataset.
