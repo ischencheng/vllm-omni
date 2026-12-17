@@ -87,3 +87,15 @@ its own chunks.
   (`rbr`). `offline/s12_check.txt` is `server_vs_spans.py` on `br`, `offline/s12_interrupt_check.txt` the follow-up replies'
   appends against the interruption, `offline/s12_shadow_check.txt` the pieces whose value differs without the handling.
 - `offline/ledger_replay.txt` and `offline/offline_a7a8_head.txt` give the same output on this head's ledger.
+
+Head `4383d37d2` (the PR's final code): a finished reply's chunks are settled for good, also when their last-stage work arrives
+later, and the set of speaking chunks is bounded.
+
+- `u71-unit-4383d37d2/` (CPU): those two cases with the ledger of `4364e3f2f` (red) and on the head (green), then the unit suites
+  on the head and on main `c4f4058c0`. `test_late_audio_of_a_timed_out_speaking_unit_is_not_credited_to_the_next_unit` failed on both
+  here and passed on both in `u70`.
+- `s13-serving-4383d37d2/` (1x H100): `br` on the unmodified server code, `rsh` with the interruptions and `dbg_submitted_ns`.
+  `offline/s13_check.txt`, `offline/s13_interrupt_check.txt`, `offline/s13_shadow_check.txt` as for `s12`;
+  `offline/s13_period_check.txt` (`period_check.py`) compares every reply with the server's append-origin key.
+- `offline/slow_reply_queue.py` / `.txt`: where the a7/a8 replies over 1 s spent their TTFP, from the named append's own spans.
+- `offline/ledger_replay.txt` and `offline/offline_a7a8_head.txt` give the same output on this head's ledger.

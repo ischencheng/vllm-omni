@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="3" time="1.047" timestamp="2026-12-17T11:48:32.016511+00:00" hostname="modal"><testcase classname="tests.engine.duplex.test_perf_ledger" name="test_the_silent_tail_of_a_reply_does_not_open_the_next_one[before_the_end]" time="0.016" /><testcase classname="tests.engine.duplex.test_perf_ledger" name="test_the_silent_tail_of_a_reply_does_not_open_the_next_one[after_the_end]" time="0.003"><failure message="AssertionError: assert 2300.0 == 300.0&#10; +  where 2300.0 = session_stats_speak_open_ttfp_ms({'epoch': 0, 'turn_id': 1, 'response_ids': ['resp-2'], 'status': 'open', ...}, 'resp-2')&#10; +    where {'epoch': 0, 'turn_id': 1, 'response_ids': ['resp-2'], 'status': 'open', ...} = _turn(&lt;vllm_omni.engine.duplex.session.perf_ledger.SessionPerfLedger object at 0x2b8a01ec8910&gt;, turn_id=1)">tests/engine/duplex/test_perf_ledger.py:338: in test_the_silent_tail_of_a_reply_does_not_open_the_next_one
+    assert session_stats_speak_open_ttfp_ms(_turn(ledger, turn_id=1), "resp-2") == 300.0
+E   AssertionError: assert 2300.0 == 300.0
+E    +  where 2300.0 = session_stats_speak_open_ttfp_ms({'epoch': 0, 'turn_id': 1, 'response_ids': ['resp-2'], 'status': 'open', ...}, 'resp-2')
+E    +    where {'epoch': 0, 'turn_id': 1, 'response_ids': ['resp-2'], 'status': 'open', ...} = _turn(&lt;vllm_omni.engine.duplex.session.perf_ledger.SessionPerfLedger object at 0x2b8a01ec8910&gt;, turn_id=1)</failure></testcase><testcase classname="tests.engine.duplex.test_perf_ledger" name="test_chunks_that_never_lead_to_audio_stay_bounded" time="0.002"><failure message="assert [(0, 1), (0, ...0, 4), (0, 5)] == [(0, 4), (0, 5)]&#10;  &#10;  At index 0 diff: (0, 1) != (0, 4)&#10;  Left contains 3 more items, first extra item: (0, 3)&#10;  Use -v to get more diff">tests/engine/duplex/test_perf_ledger.py:396: in test_chunks_that_never_lead_to_audio_stay_bounded
+    assert list(ledger._speaking_chunks) == [(0, 4), (0, 5)]
+E   assert [(0, 1), (0, ...0, 4), (0, 5)] == [(0, 4), (0, 5)]
+E     
+E     At index 0 diff: (0, 1) != (0, 4)
+E     Left contains 3 more items, first extra item: (0, 3)
+E     Use -v to get more diff</failure></testcase></testsuite></testsuites>

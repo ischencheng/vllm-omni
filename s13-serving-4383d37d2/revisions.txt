@@ -1,0 +1,11 @@
+vllm-omni: fix/duplex-stats-ttfp 4383d37d2 (main c4f4058c0 merged in), plus debug-only edits (not in the PR):
+  apply_debug_audio1215.py      bench client: raw session.stats to c*/stats/<sample id>.json, reply audio to c*/audio/<sample id>.wav
+  apply_debug_interrupt1217.py  bench client, phase rsh only: each clip streamed twice in a session, the first reply interrupted at its 2nd
+                                audio delta (even ids response.cancel, odd ids output_audio_buffer.clear), times in interrupts/
+  apply_debug_shadow1217.py     server, phase rsh only: dbg_submitted_ns next to submitted_ns: the value without the interruption handling
+vLLM: 0.35.0 (vllm/vllm-openai:v0.35.0)
+GPU: 1x H100 80GB
+Server: minicpmo_4_5.yaml + duplex_session {max_sessions: 16, collect_stats: true} (<phase>/overlay.yaml), a fresh one per phase
+Bench (audit4.py): br  omni-duplex-eval, --duplex-eval-split all --duplex-eval-mix soundtrack, c1 8 sessions then c8 24
+                   rsh omni-duplex-eval, 48 nightly PR_correction ids, --duplex-eval-mix question, c8
+Input media left out; they come from the Hothan/Omni-DuplexEval dataset.
