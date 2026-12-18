@@ -127,3 +127,12 @@ that declare `supports_speak_open_stats` (MiniCPM-o 4.5), and reports its `submi
 - `u75-unit-d1fc08397/`: CPU unit run (`u75_stats_ttfp_tests1218.py`): the same suites as `u72` on the head (`unit-br.xml`) and
   on main `2a9492a57` (`unit-main.xml`), the files with the new cases alone (`unit-new.xml`), and the `model_time` test that
   failed once on the branch in an earlier run, five times alone on each (`unit-flake-*.xml`).
+- `u76-unit-2ff7893d5/`: the same suites on head `2ff7893d5` (the stats TTFP summarized outside the final-turn block) and on
+  main `2a9492a57`, and the files with the new cases alone (`unit-new.xml`).
+- `offline/over_period_cause.py` / `over_period_cause.txt`: for every reply over 1 s by `speak_open_ns` in `s15-*` and
+  `s16-*`, how long after its submission the speak-open unit's last stage span ends, and whether the server was idle before the
+  next unit came (`python3 offline/over_period_cause.py <run dir>/<phase> ...`).
+- `u77-flakes-2ff7893d5/`, `u78-flake20-2ff7893d5/`: `test_session_runner_model_time.py` tests that failed branch-only once in a
+  full-suite run (that file runs without session stats), alone on the head and on main, alternating: u77 five times each for two
+  tests, u78 twenty times each for `test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded`
+  (`flake-<br|main>-<i>.xml`).
