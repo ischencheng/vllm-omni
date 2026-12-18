@@ -107,3 +107,23 @@ Head `dca7ef3bc` (the PR's final code): the output's chunk is context-local, so 
 - `s14-serving-dca7ef3bc/` (1x H100): `br` at c8 and c16 on the unmodified server code, `rsh` with the interruptions and
   `dbg_submitted_ns`. `offline/s14_*.txt` as for `s13`.
 - `offline/ledger_replay.txt` and `offline/offline_a7a8_head.txt` give the same output on this head's ledger.
+
+## 2026-12-18: per-turn speak-open record (head `d1fc08397`, main `2a9492a57` merged in, vLLM 0.35.0)
+
+The ledger now records, per `(epoch, model_turn_id)`, the chunk whose stage-0 output first went to the next stage, for plugins
+that declare `supports_speak_open_stats` (MiniCPM-o 4.5), and reports its `submitted_ns` as the turn's `speak_open_ns`.
+
+- `s16-serving-250a6b671/`: 1x H100 serving of the head's server code (`d1fc08397` changes only tests), soundtrack mix, c8 and
+  c16, no interruption (`s16_stats_ttfp_gate1218.py`, `audit5.py`, phase `br`). Bench client debug edits only; see `revisions.txt`.
+  The input videos the runner copies into `responses/**/.media/` are left out.
+- `s15-serving-2f501e97b-990ca4bb5/`: `sh/` and `rsh/` on `2f501e97b`, which records both the per-turn `speak_open_ns` and the
+  previous version's per-piece `submitted_ns`; `sh/` is c8 and c16 without interruptions, `rsh/` the 24 PR_correction ids at
+  c8 with each clip streamed twice and the first reply interrupted (`interrupts/` has the client times). `br/` is a repeat of
+  c8 and c16 on `990ca4bb5`. `.media/` left out as above.
+- `offline/s15_check.py`: per reply, the head's value against the per-piece value (where present), the span-based value of
+  `9ab342dbd` and the result JSON, plus the interruption check
+  (`python3 offline/s15_check.py <checkout at the head> <checkout at 9ab342dbd> <run dir>`). Outputs: `s15_check.txt`,
+  `s16_check.txt`. `s15_period_check.txt`, `s16_period_check.txt`: `offline/period_check.py` on the result JSONs.
+- `u75-unit-d1fc08397/`: CPU unit run (`u75_stats_ttfp_tests1218.py`): the same suites as `u72` on the head (`unit-br.xml`) and
+  on main `2a9492a57` (`unit-main.xml`), the files with the new cases alone (`unit-new.xml`), and the `model_time` test that
+  failed once on the branch in an earlier run, five times alone on each (`unit-flake-*.xml`).

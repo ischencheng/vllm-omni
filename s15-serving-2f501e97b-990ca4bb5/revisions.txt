@@ -1,0 +1,4 @@
+sh/, rsh/: fix/duplex-stats-ttfp 2f501e97b (main 2a9492a57 merged in): records both the per-turn speak_open_ns and the earlier per-piece submitted_ns
+br/: 990ca4bb5 (the per-piece rules removed; before the supports_speak_open_stats gate, which MiniCPM-o sets, so same behavior)
+all trees + apply_debug_audio1215.py + apply_debug_interrupt1217.py (bench client only; interruptions only in rsh via SPEC_INTERRUPT/SPEC_REPEAT)
+image vllm/vllm-openai:v0.35.0, 1x H100

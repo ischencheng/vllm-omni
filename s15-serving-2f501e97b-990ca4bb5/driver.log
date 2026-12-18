@@ -1,0 +1,155 @@
+name, driver_version
+NVIDIA H100 80GB HBM3, 620.70.10
+Fri Dec 18 09:40:22 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 620.70.10              KMD Version: 620.70.10     CUDA UMD Version: 13.5     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H100 80GB HBM3          On  |   00000000:00:0F.0 Off |                    0 |
+| N/A   25C    P0             72W /  700W |       4MiB /  81559MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+[sh] ready=True after 273s
+[sh] c8: {"rc": 0, "t0": 1797587096.1536052, "wall_s": 179, "sessions": 24, "stats_files": 24, "prof": []}
+  > P99 client append TTFP (ms):             828.20    
+  > Mean stats speak-open TTFP (ms):         325.71    
+  > Median stats speak-open TTFP (ms):       253.26    
+  > P99 stats speak-open TTFP (ms):          1822.15   
+  > Mean busy RTF:                           0.359446  
+  > Median busy RTF:                         0.255417  
+  > P99 busy RTF:                            1.482070  
+  > Mean stall ratio:                        0.094991  
+  > Median stall ratio:                      0.058362  
+  > P99 stall ratio:                         1.009597  
+[sh] c16: {"rc": 0, "t0": 1797587275.536812, "wall_s": 184, "sessions": 48, "stats_files": 48, "prof": []}
+  > P99 client append TTFP (ms):             477.43    
+  > Mean stats speak-open TTFP (ms):         332.11    
+  > Median stats speak-open TTFP (ms):       290.34    
+  > P99 stats speak-open TTFP (ms):          1239.18   
+  > Mean busy RTF:                           0.359108  
+  > Median busy RTF:                         0.299477  
+  > P99 busy RTF:                            1.047995  
+  > Mean stall ratio:                        0.098462  
+  > Median stall ratio:                      0.077832  
+  > P99 stall ratio:                         0.306027  
+[rsh] ready=True after 180s
+[rsh] c8: {"rc": 0, "t0": 1797587653.2684696, "wall_s": 323, "sessions": 24, "stats_files": 24, "prof": []}
+  > P99 client append TTFP (ms):             663.53    
+  > Mean stats speak-open TTFP (ms):         341.07    
+  > Median stats speak-open TTFP (ms):       256.39    
+  > P99 stats speak-open TTFP (ms):          1341.95   
+  > Mean busy RTF:                           0.928536  
+  > Median busy RTF:                         0.794788  
+  > P99 busy RTF:                            2.236361  
+  > Mean stall ratio:                        0.204874  
+  > Median stall ratio:                      0.116008  
+  > P99 stall ratio:                         1.464264  
+[br] ready=True after 186s
+[br] c8: {"rc": 0, "t0": 1797588176.1229446, "wall_s": 179, "sessions": 24, "stats_files": 24, "prof": []}
+  > P99 client append TTFP (ms):             446.53    
+  > Mean stats speak-open TTFP (ms):         292.28    
+  > Median stats speak-open TTFP (ms):       255.81    
+  > P99 stats speak-open TTFP (ms):          1292.42   
+  > Mean busy RTF:                           0.340216  
+  > Median busy RTF:                         0.269469  
+  > P99 busy RTF:                            1.243684  
+  > Mean stall ratio:                        0.074770  
+  > Median stall ratio:                      0.059735  
+  > P99 stall ratio:                         0.287819  
+[br] c16: {"rc": 0, "t0": 1797588355.4751885, "wall_s": 246, "sessions": 48, "stats_files": 48, "prof": []}
+  > P99 client append TTFP (ms):             674.61    
+  > Mean stats speak-open TTFP (ms):         379.50    
+  > Median stats speak-open TTFP (ms):       348.89    
+  > P99 stats speak-open TTFP (ms):          1181.69   
+  > Mean busy RTF:                           0.405995  
+  > Median busy RTF:                         0.316420  
+  > P99 busy RTF:                            1.287928  
+  > Mean stall ratio:                        0.102566  
+  > Median stall ratio:                      0.082199  
+  > P99 stall ratio:                         0.352866  
+{
+ "phases": [
+  {
+   "phase": "sh",
+   "tree": "shadow",
+   "levels": {
+    "c8": {
+     "rc": 0,
+     "t0": 1797587096.1536052,
+     "wall_s": 179,
+     "sessions": 24,
+     "stats_files": 24,
+     "prof": []
+    },
+    "c16": {
+     "rc": 0,
+     "t0": 1797587275.536812,
+     "wall_s": 184,
+     "sessions": 48,
+     "stats_files": 48,
+     "prof": []
+    }
+   },
+   "t_launch": 1797586822.9624267,
+   "ready": true,
+   "startup_s": 273,
+   "t_ready": 1797587096.1217456
+  },
+  {
+   "phase": "rsh",
+   "tree": "shadow",
+   "levels": {
+    "c8": {
+     "rc": 0,
+     "t0": 1797587653.2684696,
+     "wall_s": 323,
+     "sessions": 24,
+     "stats_files": 24,
+     "prof": []
+    }
+   },
+   "t_launch": 1797587473.1319644,
+   "ready": true,
+   "startup_s": 180,
+   "t_ready": 1797587653.2401292
+  },
+  {
+   "phase": "br",
+   "tree": "br",
+   "levels": {
+    "c8": {
+     "rc": 0,
+     "t0": 1797588176.1229446,
+     "wall_s": 179,
+     "sessions": 24,
+     "stats_files": 24,
+     "prof": []
+    },
+    "c16": {
+     "rc": 0,
+     "t0": 1797588355.4751885,
+     "wall_s": 246,
+     "sessions": 48,
+     "stats_files": 48,
+     "prof": []
+    }
+   },
+   "t_launch": 1797587989.9725215,
+   "ready": true,
+   "startup_s": 186,
+   "t_ready": 1797588176.0773315
+  }
+ ]
+}
+===== audit5 rc 0
