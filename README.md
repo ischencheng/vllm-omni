@@ -136,3 +136,5 @@ that declare `supports_speak_open_stats` (MiniCPM-o 4.5), and reports its `submi
   full-suite run (that file runs without session stats), alone on the head and on main, alternating: u77 five times each for two
   tests, u78 twenty times each for `test_a_commit_waiting_on_a_stalled_resubmission_of_a_settled_turn_is_bounded`
   (`flake-<br|main>-<i>.xml`).
+- `u79-unit-ae500d9b1/`: the same suites on `ae500d9b1` (`2ff7893d5` with main `c254b625e` merged in, which brings #12560) and on main
+  `c254b625e`, and the files with the new cases alone.
