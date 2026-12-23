@@ -27,3 +27,19 @@ Raw outputs behind the H100 numbers in the PR description.
 - `unit-d3eac28ef/` (CPU, `s6k_unit.py`): `unit-red.xml` runs the new scheduler test with main's
   `omni_scheduler_mixin.py`, `unit-green.xml` on the branch, `unit-branch.xml` / `unit-main.xml` the suites in the PR. `preempt-*.xml`
   (`u57_preempt_decl.py`) are the preemption-declaration tests, whose path `s6k_unit.py` has wrong.
+
+## 2026-12-23: head `1313102bc` (main `ad07c495a` merged in), vLLM 0.35.0
+
+- `head-ab-1313102bc/` (1x H100, `s6l_head_ab.py`): two containers, `turn-r1` / `chunked-r1` in the first (`driver-a.log`),
+  `chunked-r2` / `turn-r2` in the second (`driver-b.log`), started in that order. Same layout as `head-ab-d3eac28ef/`:
+  `analysis.txt` has P50 / P100 per workload and reply class, `asr_table.txt` the large-v3-turbo WER. The client decodes
+  the deltas after the first as bare PCM16 (#5451).
+- `c8-repeats-ac8443377/` (1x H100 each, `s6m_chunk_tune.py`, on `ac8443377`): one c4 and three c8 batches per server, no transcription.
+  `a/`: `turn`, `asis` (the chunked profile), `nomps` (without Code2Wav's MPS thread limit). `b/`: `noadm` (without the
+  Talker's prefill admission batching), `asis`, `both` (without either). `tune.json` has the per-batch wall time, audio
+  seconds and first-audio medians.
+- `capacity/` (1x H100, `s6n_capacity.py`): 24 concurrent ~700-word replies. `cap64/` and `cap16/` are the chunked profile with the Talker
+  at `max_num_seqs` 64 and 16, on `36e8e3cf1`; `turn-run/` is `minicpmo_4_5_turn.yaml` on `1313102bc`. `capacity.json` has the summaries.
+- `unit-1313102bc/`: the suites in the PR on the head, split over containers (`entry/`, `model/`, `core/`, `l4/`), and main `ad07c495a`
+  (`main/`, `l4/unit-l4-main.xml`, `model/unit-decl-main.xml`). `speech-main/`: `tests/entrypoints/openai_api/` split the same way on main
+  (`unit-entry-main.xml`), and `test_serving_speech.py` alone on `36e8e3cf1` and on main.
