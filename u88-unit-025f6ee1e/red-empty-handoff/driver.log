@@ -1,0 +1,99 @@
+Running 3 items in this shard
+.FF                                                                      [100%]
+=================================== FAILURES ===================================
+_ test_session_stats_skip_a_forwarded_unit_that_carries_no_speech[terminator_only-h0] _
+tests/engine/duplex/test_resident_interruption.py:864: in test_session_stats_skip_a_forwarded_unit_that_carries_no_speech
+    assert spoken["speak_open_ns"] == submitted[3]
+E   assert 61295960 == 183178763
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_session_stats_skip_a_forwarded_unit_that_carries_no_speech[terminator_only-h0]
+_ test_session_stats_skip_a_forwarded_unit_that_carries_no_speech[speak_then_terminator-h0] _
+tests/engine/duplex/test_resident_interruption.py:864: in test_session_stats_skip_a_forwarded_unit_that_carries_no_speech
+    assert spoken["speak_open_ns"] == submitted[3]
+E   assert 62223576 == 183011519
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_session_stats_skip_a_forwarded_unit_that_carries_no_speech[speak_then_terminator-h0]
+=============================== warnings summary ===============================
+vllm_omni/__init__.py:22
+  /opt/trees/red2/vllm_omni/__init__.py:22: RuntimeWarning: Failed to import version from _version.py: No module named 'vllm_omni._version'
+  This typically happens in development mode before building.
+  Using fallback version 'dev'.
+    from .version import __version__, __version_tuple__  # isort:skip # noqa: F401
+
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120: DeprecationWarning: cutlass.utils.smem_allocator.get_smem_capacity_in_bytes is deprecated; use cutlass.memory.get_smem_capacity_in_bytes instead. It will be removed in a future release.
+    _SMEM_CAPACITY_BYTES = cutlass.utils.get_smem_capacity_in_bytes("sm_100")
+
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55
+../../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+==================================== PASSES ====================================
+_ test_session_stats_time_the_followup_from_the_first_append_of_its_model_turn[h0] _
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_session_stats_time_the_followup_from_the_first_append_of_its_model_turn[h0]
+--- Running Summary
+=========================== short test summary info ============================
+PASSED tests/engine/duplex/test_resident_interruption.py::test_session_stats_time_the_followup_from_the_first_append_of_its_model_turn[h0]
+FAILED tests/engine/duplex/test_resident_interruption.py::test_session_stats_skip_a_forwarded_unit_that_carries_no_speech[terminator_only-h0]
+FAILED tests/engine/duplex/test_resident_interruption.py::test_session_stats_skip_a_forwarded_unit_that_carries_no_speech[speak_then_terminator-h0]
+2 failed, 1 passed, 103 deselected, 8 warnings in 14.09s
+===== red rc 1
+Running 3 items in this shard
+...                                                                      [100%]
+=============================== warnings summary ===============================
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120: DeprecationWarning: cutlass.utils.smem_allocator.get_smem_capacity_in_bytes is deprecated; use cutlass.memory.get_smem_capacity_in_bytes instead. It will be removed in a future release.
+    _SMEM_CAPACITY_BYTES = cutlass.utils.get_smem_capacity_in_bytes("sm_100")
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+==================================== PASSES ====================================
+_ test_session_stats_time_the_followup_from_the_first_append_of_its_model_turn[h0] _
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_session_stats_time_the_followup_from_the_first_append_of_its_model_turn[h0]
+_ test_session_stats_skip_a_forwarded_unit_that_carries_no_speech[terminator_only-h0] _
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_session_stats_skip_a_forwarded_unit_that_carries_no_speech[terminator_only-h0]
+_ test_session_stats_skip_a_forwarded_unit_that_carries_no_speech[speak_then_terminator-h0] _
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_session_stats_skip_a_forwarded_unit_that_carries_no_speech[speak_then_terminator-h0]
+--- Running Summary
+=========================== short test summary info ============================
+PASSED tests/engine/duplex/test_resident_interruption.py::test_session_stats_time_the_followup_from_the_first_append_of_its_model_turn[h0]
+PASSED tests/engine/duplex/test_resident_interruption.py::test_session_stats_skip_a_forwarded_unit_that_carries_no_speech[terminator_only-h0]
+PASSED tests/engine/duplex/test_resident_interruption.py::test_session_stats_skip_a_forwarded_unit_that_carries_no_speech[speak_then_terminator-h0]
+3 passed, 103 deselected, 7 warnings in 10.58s
+===== green rc 0

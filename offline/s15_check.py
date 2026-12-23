@@ -27,7 +27,7 @@ def load(tree, tag):
 
 
 head, spans, rd = load(sys.argv[1], "head"), load(sys.argv[2], "spans"), sys.argv[3]
-for phase in ("sh", "rsh", "br"):
+for phase in ("sh", "rsh", "br", "rbr"):
     for level in sorted(glob.glob(f"{rd}/{phase}/c*/")):
         stats = {os.path.basename(f)[:-5]: json.load(open(f)) for f in glob.glob(level + "stats/*.json")}
         results = [json.load(open(f)) for f in glob.glob(level + "openai*.json")]

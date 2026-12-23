@@ -1,0 +1,1074 @@
+bringing up nodes...
+bringing up nodes...
+
+........................................................................ [  2%]
+........................................................................ [  4%]
+........................................................................ [  7%]
+........................................................................ [  9%]
+........................................................................ [ 12%]
+...F......F.........F........F........FF................................ [ 14%]
+........................................................................ [ 17%]
+........................................................................ [ 19%]
+........................................................................ [ 22%]
+..................................................................s..... [ 24%]
+..............................................s.s.s..s..ss...s.s.s..s... [ 27%]
+s.s..s....s..s...s.........................................F............ [ 29%]
+........................................................................ [ 32%]
+........................................................................ [ 34%]
+....................................................s.s........sssss.sss [ 37%]
+ssssss..ssssss...................ssss.ss..ss.......s.s.........F.F.F..F. [ 39%]
+.F.s.ssssssss.........s................s....s........ss...s........ss.ss [ 42%]
+.s....................................F....F.F....F.......Fs.s.s.s.s.s.s [ 44%]
+s..ss......sss.s.s.s...........................sss.sssss.....ssss....... [ 47%]
+.............................................sFs.s.........F.........F.. [ 49%]
+.s....ss..s....ss.F.s.s.sss..sssssssss.sFs.ss.ss....ssss.sss.s.........F [ 52%]
+....s......................s.....s.....s...................s............ [ 54%]
+..s..s..s......s..s...s..........s...................................... [ 57%]
+........................................................................ [ 59%]
+....................................................F..........F.....F.. [ 62%]
+........................................................................ [ 64%]
+........................................................................ [ 67%]
+........................................................F......F...s..Fs [ 69%]
+ss.....................s.s................s....s........................ [ 72%]
+...s.....s...s..ss....s.s.s.ssssss.s.ss.sss.ss.....Fs.sssss.ss.s..s.ss.s [ 74%]
+.......s...........s.....s.s..........s..s..s.s......s.....s............ [ 77%]
+.................s.s.s.s.F.ss..............F................F.......F... [ 79%]
+......F..F..F..F...F...F.........F....F...FF.....F.....F....F........... [ 82%]
+.................F......................F..............F.s..s........... [ 84%]
+........F....................F....s...ssss..sFss.s.sss.s.ss..sF......... [ 87%]
+.....F...........................................FFFFF...FFF...F.FFF.... [ 89%]
+F..F.FF...FF..................................................F......... [ 92%]
+.................................s...................................... [ 94%]
+........................................................................ [ 97%]
+..............................s......................................... [ 99%]
+....                                                                     [100%]
+=================================== FAILURES ===================================
+______ test_combined_prefetch_requires_in_process_executor[uni-budget-4] _______
+[gw3] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/duplex/test_combined_cpu_prefetch.py:90: in test_combined_prefetch_requires_in_process_executor
+    model = _build_stage0_model(monkeypatch, mocker, backend=backend, budget=budget, enabled=enabled)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/model_executor/models/minicpmo_4_5/duplex/test_combined_cpu_prefetch.py:62: in _build_stage0_model
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_combined_prefetch_requires_in_process_executor[uni-budget-4]
+______ test_combined_prefetch_requires_in_process_executor[uni-budget-3] _______
+[gw3] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/duplex/test_combined_cpu_prefetch.py:90: in test_combined_prefetch_requires_in_process_executor
+    model = _build_stage0_model(monkeypatch, mocker, backend=backend, budget=budget, enabled=enabled)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/model_executor/models/minicpmo_4_5/duplex/test_combined_cpu_prefetch.py:62: in _build_stage0_model
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_combined_prefetch_requires_in_process_executor[uni-budget-3]
+_______ test_combined_prefetch_requires_in_process_executor[mp-budget-4] _______
+[gw3] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/duplex/test_combined_cpu_prefetch.py:90: in test_combined_prefetch_requires_in_process_executor
+    model = _build_stage0_model(monkeypatch, mocker, backend=backend, budget=budget, enabled=enabled)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/model_executor/models/minicpmo_4_5/duplex/test_combined_cpu_prefetch.py:62: in _build_stage0_model
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_combined_prefetch_requires_in_process_executor[mp-budget-4]
+________ test_combined_prefetch_requires_in_process_executor[disabled] _________
+[gw3] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/duplex/test_combined_cpu_prefetch.py:90: in test_combined_prefetch_requires_in_process_executor
+    model = _build_stage0_model(monkeypatch, mocker, backend=backend, budget=budget, enabled=enabled)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/model_executor/models/minicpmo_4_5/duplex/test_combined_cpu_prefetch.py:62: in _build_stage0_model
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_combined_prefetch_requires_in_process_executor[disabled]
+___________ test_installed_attention_dispatches_duplex_window_config ___________
+[gw4] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/duplex/test_window_wiring.py:1154: in test_installed_attention_dispatches_duplex_window_config
+    vllm_config = VllmConfig()
+                  ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_installed_attention_dispatches_duplex_window_config
+________ test_combined_prefetch_rejects_non_boolean_and_skips_turn_mode ________
+[gw3] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/duplex/test_combined_cpu_prefetch.py:109: in test_combined_prefetch_rejects_non_boolean_and_skips_turn_mode
+    _build_stage0_model(monkeypatch, mocker, enabled="false")
+tests/model_executor/models/minicpmo_4_5/duplex/test_combined_cpu_prefetch.py:62: in _build_stage0_model
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_combined_prefetch_rejects_non_boolean_and_skips_turn_mode
+_ test_the_real_schedule_hands_the_window_and_sends_the_decision_with_the_step _
+[gw1] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/duplex/test_barge_in_window_carry.py:1051: in test_the_real_schedule_hands_the_window_and_sends_the_decision_with_the_step
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_the_real_schedule_hands_the_window_and_sends_the_decision_with_the_step
+___________________ test_invalid_admission_options[options0] ___________________
+[gw1] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py:281: in test_invalid_admission_options
+    _make_graph(torch.sin, **options)
+tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py:25: in _make_graph
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_invalid_admission_options[options0]
+___________________ test_invalid_admission_options[options1] ___________________
+[gw1] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py:281: in test_invalid_admission_options
+    _make_graph(torch.sin, **options)
+tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py:25: in _make_graph
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_invalid_admission_options[options1]
+___________________ test_invalid_admission_options[options2] ___________________
+[gw1] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py:281: in test_invalid_admission_options
+    _make_graph(torch.sin, **options)
+tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py:25: in _make_graph
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_invalid_admission_options[options2]
+___________________ test_invalid_admission_options[options3] ___________________
+[gw1] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py:281: in test_invalid_admission_options
+    _make_graph(torch.sin, **options)
+tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py:25: in _make_graph
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_invalid_admission_options[options3]
+___________________ test_invalid_admission_options[options4] ___________________
+[gw1] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py:281: in test_invalid_admission_options
+    _make_graph(torch.sin, **options)
+tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py:25: in _make_graph
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_invalid_admission_options[options4]
+_ test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs[shape0-dtype1] _
+[gw2] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_fused_cnn_cache.py:19: in test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs
+    first = torch.randn(rows, frames + width, c1 * 2, device="cuda", dtype=dtype)[..., ::2]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs[shape0-dtype1]
+_ test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs[shape1-dtype0] _
+[gw2] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_fused_cnn_cache.py:19: in test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs
+    first = torch.randn(rows, frames + width, c1 * 2, device="cuda", dtype=dtype)[..., ::2]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs[shape1-dtype0]
+_ test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs[shape1-dtype1] _
+[gw2] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_fused_cnn_cache.py:19: in test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs
+    first = torch.randn(rows, frames + width, c1 * 2, device="cuda", dtype=dtype)[..., ::2]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs[shape1-dtype1]
+_ test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs[shape2-dtype0] _
+[gw2] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_fused_cnn_cache.py:19: in test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs
+    first = torch.randn(rows, frames + width, c1 * 2, device="cuda", dtype=dtype)[..., ::2]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs[shape2-dtype0]
+_ test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs[shape2-dtype1] _
+[gw2] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_fused_cnn_cache.py:19: in test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs
+    first = torch.randn(rows, frames + width, c1 * 2, device="cuda", dtype=dtype)[..., ::2]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs[shape2-dtype1]
+_____________________ test_cpu_and_grad_paths_remain_eager _____________________
+[gw6] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py:34: in test_cpu_and_grad_paths_remain_eager
+    graph = _make_graph(lambda x, mask: x.sin() if mask is None else x.sin() + mask)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py:25: in _make_graph
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cpu_and_grad_paths_remain_eager
+_____ test_capture_defers_gc_and_restores_its_previous_state[False-False] ______
+[gw6] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py:59: in test_capture_defers_gc_and_restores_its_previous_state
+    graph = _make_graph(torch.sin)
+            ^^^^^^^^^^^^^^^^^^^^^^
+tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py:25: in _make_graph
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_capture_defers_gc_and_restores_its_previous_state[False-False]
+______ test_capture_defers_gc_and_restores_its_previous_state[False-True] ______
+[gw6] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py:59: in test_capture_defers_gc_and_restores_its_previous_state
+    graph = _make_graph(torch.sin)
+            ^^^^^^^^^^^^^^^^^^^^^^
+tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py:25: in _make_graph
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_capture_defers_gc_and_restores_its_previous_state[False-True]
+______ test_capture_defers_gc_and_restores_its_previous_state[True-False] ______
+[gw6] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py:59: in test_capture_defers_gc_and_restores_its_previous_state
+    graph = _make_graph(torch.sin)
+            ^^^^^^^^^^^^^^^^^^^^^^
+tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py:25: in _make_graph
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_capture_defers_gc_and_restores_its_previous_state[True-False]
+______ test_capture_defers_gc_and_restores_its_previous_state[True-True] _______
+[gw6] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py:59: in test_capture_defers_gc_and_restores_its_previous_state
+    graph = _make_graph(torch.sin)
+            ^^^^^^^^^^^^^^^^^^^^^^
+tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py:25: in _make_graph
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_capture_defers_gc_and_restores_its_previous_state[True-True]
+_ test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs[shape0-dtype0] _
+[gw1] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_fused_cnn_cache.py:19: in test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs
+    first = torch.randn(rows, frames + width, c1 * 2, device="cuda", dtype=dtype)[..., ::2]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs[shape0-dtype0]
+_ test_mrv2_sampler_preserves_history_seed_counts_and_prefill_eligibility[False] _
+[gw2] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_minicpmo_duplex_sampling.py:105: in test_mrv2_sampler_preserves_history_seed_counts_and_prefill_eligibility
+    output = sampler(torch.zeros(1, 40, device=device), batch)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vllm_omni/model_executor/models/minicpmo_4_5/duplex/sampling.py:199: in __call__
+    counts, rejected = get_num_sampled_and_rejected(
+/usr/local/lib/python3.14/dist-packages/vllm/v1/worker/gpu/input_batch.py:554: in get_num_sampled_and_rejected
+    _get_num_sampled_and_rejected_kernel[(num_reqs,)](
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: 'function' object is not subscriptable
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_mrv2_sampler_preserves_history_seed_counts_and_prefill_eligibility[False]
+_ test_thinker_histories_and_rng_follow_requests_across_reorder_and_slot_reuse[cuda] _
+[gw2] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_minicpmo_duplex_sampling.py:171: in test_thinker_histories_and_rng_follow_requests_across_reorder_and_slot_reuse
+    tokens = torch.arange(32, device=device).reshape(4, 8)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_thinker_histories_and_rng_follow_requests_across_reorder_and_slot_reuse[cuda]
+_ test_thinker_decode_reuses_deferred_samples_without_device_ledger_reads[cuda] _
+[gw2] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_minicpmo_duplex_sampling.py:243: in test_thinker_decode_reuses_deferred_samples_without_device_ledger_reads
+    metadata = sampler._metadata(batch, rows, infos, device)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vllm_omni/model_executor/models/minicpmo_4_5/duplex/sampling.py:119: in _metadata
+    generator = torch.Generator(device=device).manual_seed(sp.seed)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   torch.AcceleratorError: CUDA error: CUDA driver version is insufficient for CUDA runtime version
+E   Search for `cudaErrorInsufficientDriver' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+E   Device-side assertions were explicitly omitted for this error check; the error probably arose while initializing the DSA handlers.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_thinker_decode_reuses_deferred_samples_without_device_ledger_reads[cuda]
+______________ test_cpu_fallback_preserves_tokens_and_lengths[61] ______________
+[gw0] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py:152: in test_cpu_fallback_preserves_tokens_and_lengths
+    config = _config()
+             ^^^^^^^^^
+tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py:25: in _config
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cpu_fallback_preserves_tokens_and_lengths[61]
+_____________ test_cpu_fallback_preserves_tokens_and_lengths[600] ______________
+[gw0] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py:152: in test_cpu_fallback_preserves_tokens_and_lengths
+    config = _config()
+             ^^^^^^^^^
+tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py:25: in _config
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cpu_fallback_preserves_tokens_and_lengths[600]
+_________________________ test_rejects_unknown_encoder _________________________
+[gw0] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py:170: in test_rejects_unknown_encoder
+    S3CudaGraph(tokenizer, _config())
+                           ^^^^^^^^^
+tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py:25: in _config
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_rejects_unknown_encoder
+______________________ test_invalid_probability_flag[0.0] ______________________
+[gw2] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_talker_cuda_sample.py:66: in test_invalid_probability_flag
+    probabilities = torch.zeros((1, 6562), device="cuda")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_invalid_probability_flag[0.0]
+________ test_upload_preserves_strided_independent_metadata[1-3-False] _________
+[gw0] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_talker_frame_io.py:22: in test_upload_preserves_strided_independent_metadata
+    cursor = torch.tensor(frame, device="cuda")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_upload_preserves_strided_independent_metadata[1-3-False]
+________ test_upload_preserves_strided_independent_metadata[7-16-True] _________
+[gw0] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_talker_frame_io.py:22: in test_upload_preserves_strided_independent_metadata
+    cursor = torch.tensor(frame, device="cuda")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_upload_preserves_strided_independent_metadata[7-16-True]
+________ test_upload_preserves_strided_independent_metadata[64-16-True] ________
+[gw0] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_talker_frame_io.py:22: in test_upload_preserves_strided_independent_metadata
+    cursor = torch.tensor(frame, device="cuda")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_upload_preserves_strided_independent_metadata[64-16-True]
+___ test_collect_preserves_outputs_and_untouched_frames[1-3-31-False-dtype0] ___
+[gw0] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_talker_frame_io.py:64: in test_collect_preserves_outputs_and_untouched_frames
+    cursor = torch.tensor(frame, device="cuda")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_collect_preserves_outputs_and_untouched_frames[1-3-31-False-dtype0]
+__ test_collect_preserves_outputs_and_untouched_frames[7-16-768-True-dtype1] ___
+[gw0] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_talker_frame_io.py:64: in test_collect_preserves_outputs_and_untouched_frames
+    cursor = torch.tensor(frame, device="cuda")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_collect_preserves_outputs_and_untouched_frames[7-16-768-True-dtype1]
+_________ test_cuda_sample_and_graph_preserve_tokens_and_rng[False-25] _________
+[gw3] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_talker_cuda_sample.py:29: in test_cuda_sample_and_graph_preserve_tokens_and_rng
+    logits = torch.randn(1, width, device="cuda")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cuda_sample_and_graph_preserve_tokens_and_rng[False-25]
+__ test_collect_preserves_outputs_and_untouched_frames[64-16-31-True-dtype2] ___
+[gw0] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_talker_frame_io.py:64: in test_collect_preserves_outputs_and_untouched_frames
+    cursor = torch.tensor(frame, device="cuda")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_collect_preserves_outputs_and_untouched_frames[64-16-31-True-dtype2]
+________ test_cuda_sample_and_graph_preserve_tokens_and_rng[False-626] _________
+[gw3] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_talker_cuda_sample.py:29: in test_cuda_sample_and_graph_preserve_tokens_and_rng
+    logits = torch.randn(1, width, device="cuda")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cuda_sample_and_graph_preserve_tokens_and_rng[False-626]
+__ test_collect_preserves_outputs_and_untouched_frames[64-3-768-False-dtype3] __
+[gw0] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_talker_frame_io.py:64: in test_collect_preserves_outputs_and_untouched_frames
+    cursor = torch.tensor(frame, device="cuda")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_collect_preserves_outputs_and_untouched_frames[64-3-768-False-dtype3]
+________ test_cuda_sample_and_graph_preserve_tokens_and_rng[False-6562] ________
+[gw3] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_talker_cuda_sample.py:29: in test_cuda_sample_and_graph_preserve_tokens_and_rng
+    logits = torch.randn(1, width, device="cuda")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cuda_sample_and_graph_preserve_tokens_and_rng[False-6562]
+_________ test_cuda_sample_and_graph_preserve_tokens_and_rng[True-25] __________
+[gw3] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_talker_cuda_sample.py:29: in test_cuda_sample_and_graph_preserve_tokens_and_rng
+    logits = torch.randn(1, width, device="cuda")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cuda_sample_and_graph_preserve_tokens_and_rng[True-25]
+_________ test_cuda_sample_and_graph_preserve_tokens_and_rng[True-626] _________
+[gw3] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_talker_cuda_sample.py:29: in test_cuda_sample_and_graph_preserve_tokens_and_rng
+    logits = torch.randn(1, width, device="cuda")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cuda_sample_and_graph_preserve_tokens_and_rng[True-626]
+________ test_cuda_sample_and_graph_preserve_tokens_and_rng[True-6562] _________
+[gw3] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_talker_cuda_sample.py:29: in test_cuda_sample_and_graph_preserve_tokens_and_rng
+    logits = torch.randn(1, width, device="cuda")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cuda_sample_and_graph_preserve_tokens_and_rng[True-6562]
+____________ test_talker_condition_upload_does_not_synchronize_cuda ____________
+[gw0] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_talker_host_sync_cuda.py:20: in test_talker_condition_upload_does_not_synchronize_cuda
+    talker.emb_text = nn.Embedding(16, 4).cuda()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/nn/modules/module.py:1098: in cuda
+    return self._apply(lambda t: t.cuda(device))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/nn/modules/module.py:966: in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/nn/modules/module.py:1098: in <lambda>
+    return self._apply(lambda t: t.cuda(device))
+                                 ^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_talker_condition_upload_does_not_synchronize_cuda
+______________________ test_invalid_probability_flag[nan] ______________________
+[gw3] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_talker_cuda_sample.py:66: in test_invalid_probability_flag
+    probabilities = torch.zeros((1, 6562), device="cuda")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_invalid_probability_flag[nan]
+______________________ test_invalid_probability_flag[inf] ______________________
+[gw3] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_talker_cuda_sample.py:66: in test_invalid_probability_flag
+    probabilities = torch.zeros((1, 6562), device="cuda")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_invalid_probability_flag[inf]
+_____________________ test_invalid_probability_flag[-0.1] ______________________
+[gw3] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_talker_cuda_sample.py:66: in test_invalid_probability_flag
+    probabilities = torch.zeros((1, 6562), device="cuda")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_invalid_probability_flag[-0.1]
+__________ TestThinkerOnlyPipeline.test_deploy_resolves_only_stage_0 ___________
+[gw6] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_pipeline.py:417: in test_deploy_resolves_only_stage_0
+    thinker_args = build_engine_args_dict_from_omni_stage_config(structured.stage_by_id(0), model="unused")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vllm_omni/engine/stage_init_utils.py:1526: in build_engine_args_dict_from_omni_stage_config
+    return _finalize_engine_args_dict(
+vllm_omni/engine/stage_init_utils.py:1447: in _finalize_engine_args_dict
+    resolve_worker_cls(engine_args_dict)
+vllm_omni/engine/stage_init_utils.py:409: in resolve_worker_cls
+    engine_args["worker_cls"] = current_omni_platform.get_omni_ar_worker_cls()
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vllm_omni/platforms/interface.py:131: in get_omni_ar_worker_cls
+    raise NotImplementedError
+E   NotImplementedError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_deploy_resolves_only_stage_0
+------------------------------ Captured log call -------------------------------
+WARNING  vllm.platforms.interface:interface.py:1485 Current platform cpu does not have 'device_name' attribute.
+___________ test_cpu_fallback_does_not_mutate_shared_model_or_config ___________
+[gw6] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py:34: in test_cpu_fallback_does_not_mutate_shared_model_or_config
+    config = _config()
+             ^^^^^^^^^
+tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py:25: in _config
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cpu_fallback_does_not_mutate_shared_model_or_config
+___________________ test_facade_preserves_non_torch_speaker ____________________
+[gw6] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py:51: in test_facade_preserves_non_torch_speaker
+    assert facade.enable_speaker_cuda_graph(_config()) is False
+                                            ^^^^^^^^^
+tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py:25: in _config
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_facade_preserves_non_torch_speaker
+___________________ test_facade_preserves_cpu_tokenizer[cpu] ___________________
+[gw6] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py:142: in test_facade_preserves_cpu_tokenizer
+    assert facade.enable_s3_cuda_graph(_config()) is False
+                                       ^^^^^^^^^
+tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py:25: in _config
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_facade_preserves_cpu_tokenizer[cpu]
+__________________ test_facade_preserves_cpu_tokenizer[cuda] ___________________
+[gw6] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py:142: in test_facade_preserves_cpu_tokenizer
+    assert facade.enable_s3_cuda_graph(_config()) is False
+                                       ^^^^^^^^^
+tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py:25: in _config
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_facade_preserves_cpu_tokenizer[cuda]
+______________ test_cpu_fallback_preserves_tokens_and_lengths[59] ______________
+[gw6] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py:152: in test_cpu_fallback_preserves_tokens_and_lengths
+    config = _config()
+             ^^^^^^^^^
+tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py:25: in _config
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cpu_fallback_preserves_tokens_and_lengths[59]
+______________ test_cpu_fallback_preserves_tokens_and_lengths[60] ______________
+[gw6] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py:152: in test_cpu_fallback_preserves_tokens_and_lengths
+    config = _config()
+             ^^^^^^^^^
+tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py:25: in _config
+    config = VllmConfig()
+             ^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cpu_fallback_preserves_tokens_and_lengths[60]
+______________________ test_relocate_overlapping_paged_kv ______________________
+[gw6] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_relocate_kv.py:16: in test_relocate_overlapping_paged_kv
+    table = torch.tensor([3, 0, 2], device="cuda")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_relocate_overlapping_paged_kv
+__________________ test_vision_graph_capture_pauses_gc[False] __________________
+[gw1] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_vision_fused.py:180: in test_vision_graph_capture_pauses_gc
+    assert gc_states == [False]
+E   assert [] == [False]
+E     
+E     Right contains one more item: False
+E     Use -v to get more diff
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_vision_graph_capture_pauses_gc[False]
+------------------------------ Captured log call -------------------------------
+WARNING  vllm_omni.model_executor.models.minicpmo_4_5.vision_fused:vision_fused.py:267 MiniCPM-o vision CUDA graph capture failed for (2, 2, 1); staying eager
+Traceback (most recent call last):
+  File "/opt/vllm-omni/vllm_omni/model_executor/models/minicpmo_4_5/vision_fused.py", line 251, in _capture
+    config = copy(self.vllm_config) if self.vllm_config is not None else VllmConfig()
+                                                                         ~~~~~~~~~~^^
+  File "/usr/local/lib/python3.14/dist-packages/pydantic/_internal/_dataclasses.py", line 121, in __init__
+    s.__pydantic_validator__.validate_python(ArgsKwargs(args, kwargs), self_instance=s)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.14/dist-packages/pydantic/_internal/_dataclasses.py", line 121, in __init__
+    s.__pydantic_validator__.validate_python(ArgsKwargs(args, kwargs), self_instance=s)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.14/dist-packages/vllm/config/device.py", line 46, in __post_init__
+    raise RuntimeError(
+    ...<3 lines>...
+    )
+RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+________________ test_scaled_softmax_preserves_bf16_rounding[1] ________________
+[gw0] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py:18: in test_scaled_softmax_preserves_bf16_rounding
+    from vllm_omni.model_executor.models.minicpmo_4_5.ops.scaled_softmax import scaled_softmax
+vllm_omni/model_executor/models/minicpmo_4_5/ops/scaled_softmax.py:17: in <module>
+    libdevice = tl.extra.cuda.libdevice
+                ^^^^^^^^
+E   AttributeError: module 'triton.language' has no attribute 'extra'
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_scaled_softmax_preserves_bf16_rounding[1]
+_______________ test_scaled_softmax_preserves_bf16_rounding[63] ________________
+[gw3] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py:18: in test_scaled_softmax_preserves_bf16_rounding
+    from vllm_omni.model_executor.models.minicpmo_4_5.ops.scaled_softmax import scaled_softmax
+vllm_omni/model_executor/models/minicpmo_4_5/ops/scaled_softmax.py:17: in <module>
+    libdevice = tl.extra.cuda.libdevice
+                ^^^^^^^^
+E   AttributeError: module 'triton.language' has no attribute 'extra'
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_scaled_softmax_preserves_bf16_rounding[63]
+__________________ test_vision_graph_capture_pauses_gc[True] ___________________
+[gw1] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_vision_fused.py:180: in test_vision_graph_capture_pauses_gc
+    assert gc_states == [False]
+E   assert [] == [False]
+E     
+E     Right contains one more item: False
+E     Use -v to get more diff
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_vision_graph_capture_pauses_gc[True]
+------------------------------ Captured log call -------------------------------
+WARNING  vllm_omni.model_executor.models.minicpmo_4_5.vision_fused:vision_fused.py:267 MiniCPM-o vision CUDA graph capture failed for (2, 2, 1); staying eager
+Traceback (most recent call last):
+  File "/opt/vllm-omni/vllm_omni/model_executor/models/minicpmo_4_5/vision_fused.py", line 251, in _capture
+    config = copy(self.vllm_config) if self.vllm_config is not None else VllmConfig()
+                                                                         ~~~~~~~~~~^^
+  File "/usr/local/lib/python3.14/dist-packages/pydantic/_internal/_dataclasses.py", line 121, in __init__
+    s.__pydantic_validator__.validate_python(ArgsKwargs(args, kwargs), self_instance=s)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.14/dist-packages/pydantic/_internal/_dataclasses.py", line 121, in __init__
+    s.__pydantic_validator__.validate_python(ArgsKwargs(args, kwargs), self_instance=s)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.14/dist-packages/vllm/config/device.py", line 46, in __post_init__
+    raise RuntimeError(
+    ...<3 lines>...
+    )
+RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+_________________ test_istft_is_bitwise_and_sync_free_on_cuda __________________
+[gw6] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_vocoder_host_sync_cuda.py:31: in test_istft_is_bitwise_and_sync_free_on_cuda
+    window = torch.hann_window(n_fft, periodic=True, device="cuda")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_istft_is_bitwise_and_sync_free_on_cuda
+______________ test_scaled_softmax_preserves_bf16_rounding[2048] _______________
+[gw2] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py:18: in test_scaled_softmax_preserves_bf16_rounding
+    from vllm_omni.model_executor.models.minicpmo_4_5.ops.scaled_softmax import scaled_softmax
+vllm_omni/model_executor/models/minicpmo_4_5/ops/scaled_softmax.py:17: in <module>
+    libdevice = tl.extra.cuda.libdevice
+                ^^^^^^^^
+E   AttributeError: module 'triton.language' has no attribute 'extra'
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_scaled_softmax_preserves_bf16_rounding[2048]
+________________ test_scaled_softmax_preserves_bf16_rounding[7] ________________
+[gw0] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py:18: in test_scaled_softmax_preserves_bf16_rounding
+    from vllm_omni.model_executor.models.minicpmo_4_5.ops.scaled_softmax import scaled_softmax
+vllm_omni/model_executor/models/minicpmo_4_5/ops/scaled_softmax.py:17: in <module>
+    libdevice = tl.extra.cuda.libdevice
+                ^^^^^^^^
+E   AttributeError: module 'triton.language' has no attribute 'extra'
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_scaled_softmax_preserves_bf16_rounding[7]
+_______________ test_scaled_softmax_preserves_bf16_rounding[257] _______________
+[gw3] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py:18: in test_scaled_softmax_preserves_bf16_rounding
+    from vllm_omni.model_executor.models.minicpmo_4_5.ops.scaled_softmax import scaled_softmax
+vllm_omni/model_executor/models/minicpmo_4_5/ops/scaled_softmax.py:17: in <module>
+    libdevice = tl.extra.cuda.libdevice
+                ^^^^^^^^
+E   AttributeError: module 'triton.language' has no attribute 'extra'
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_scaled_softmax_preserves_bf16_rounding[257]
+___________ test_host_copy_batch_copies_without_blocking_until_wait ____________
+[gw6] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_vocoder_host_sync_cuda.py:47: in test_host_copy_batch_copies_without_blocking_until_wait
+    outputs = [torch.randn(1000, device="cuda") * (row + 1) for row in range(4)]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_host_copy_batch_copies_without_blocking_until_wait
+_______________ test_scaled_softmax_preserves_bf16_rounding[576] _______________
+[gw3] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py:18: in test_scaled_softmax_preserves_bf16_rounding
+    from vllm_omni.model_executor.models.minicpmo_4_5.ops.scaled_softmax import scaled_softmax
+vllm_omni/model_executor/models/minicpmo_4_5/ops/scaled_softmax.py:17: in <module>
+    libdevice = tl.extra.cuda.libdevice
+                ^^^^^^^^
+E   AttributeError: module 'triton.language' has no attribute 'extra'
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_scaled_softmax_preserves_bf16_rounding[576]
+____________ test_scaled_softmax_reuses_kernel_across_video_shapes _____________
+[gw2] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py:32: in test_scaled_softmax_reuses_kernel_across_video_shapes
+    from vllm_omni.model_executor.models.minicpmo_4_5.ops.scaled_softmax import (
+vllm_omni/model_executor/models/minicpmo_4_5/ops/scaled_softmax.py:17: in <module>
+    libdevice = tl.extra.cuda.libdevice
+                ^^^^^^^^
+E   AttributeError: module 'triton.language' has no attribute 'extra'
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_scaled_softmax_reuses_kernel_across_video_shapes
+_______________ test_scaled_softmax_preserves_bf16_rounding[31] ________________
+[gw0] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py:18: in test_scaled_softmax_preserves_bf16_rounding
+    from vllm_omni.model_executor.models.minicpmo_4_5.ops.scaled_softmax import scaled_softmax
+vllm_omni/model_executor/models/minicpmo_4_5/ops/scaled_softmax.py:17: in <module>
+    libdevice = tl.extra.cuda.libdevice
+                ^^^^^^^^
+E   AttributeError: module 'triton.language' has no attribute 'extra'
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_scaled_softmax_preserves_bf16_rounding[31]
+________ test_noncontiguous_scores_use_reference_attention[transposed] _________
+[gw2] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py:74: in test_noncontiguous_scores_use_reference_attention
+    generator = torch.Generator(device="cuda").manual_seed(9517)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   torch.AcceleratorError: CUDA error: CUDA driver version is insufficient for CUDA runtime version
+E   Search for `cudaErrorInsufficientDriver' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+E   Device-side assertions were explicitly omitted for this error check; the error probably arose while initializing the DSA handlers.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_noncontiguous_scores_use_reference_attention[transposed]
+______________ test_scaled_softmax_preserves_bf16_rounding[1024] _______________
+[gw3] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py:18: in test_scaled_softmax_preserves_bf16_rounding
+    from vllm_omni.model_executor.models.minicpmo_4_5.ops.scaled_softmax import scaled_softmax
+vllm_omni/model_executor/models/minicpmo_4_5/ops/scaled_softmax.py:17: in <module>
+    libdevice = tl.extra.cuda.libdevice
+                ^^^^^^^^
+E   AttributeError: module 'triton.language' has no attribute 'extra'
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_scaled_softmax_preserves_bf16_rounding[1024]
+_______________ test_scaled_softmax_preserves_bf16_rounding[32] ________________
+[gw0] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py:18: in test_scaled_softmax_preserves_bf16_rounding
+    from vllm_omni.model_executor.models.minicpmo_4_5.ops.scaled_softmax import scaled_softmax
+vllm_omni/model_executor/models/minicpmo_4_5/ops/scaled_softmax.py:17: in <module>
+    libdevice = tl.extra.cuda.libdevice
+                ^^^^^^^^
+E   AttributeError: module 'triton.language' has no attribute 'extra'
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_scaled_softmax_preserves_bf16_rounding[32]
+__________ test_noncontiguous_scores_use_reference_attention[strided] __________
+[gw2] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py:74: in test_noncontiguous_scores_use_reference_attention
+    generator = torch.Generator(device="cuda").manual_seed(9517)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   torch.AcceleratorError: CUDA error: CUDA driver version is insufficient for CUDA runtime version
+E   Search for `cudaErrorInsufficientDriver' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+E   Device-side assertions were explicitly omitted for this error check; the error probably arose while initializing the DSA handlers.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_noncontiguous_scores_use_reference_attention[strided]
+_______________ test_scaled_softmax_preserves_bf16_rounding[33] ________________
+[gw0] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py:18: in test_scaled_softmax_preserves_bf16_rounding
+    from vllm_omni.model_executor.models.minicpmo_4_5.ops.scaled_softmax import scaled_softmax
+vllm_omni/model_executor/models/minicpmo_4_5/ops/scaled_softmax.py:17: in <module>
+    libdevice = tl.extra.cuda.libdevice
+                ^^^^^^^^
+E   AttributeError: module 'triton.language' has no attribute 'extra'
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_scaled_softmax_preserves_bf16_rounding[33]
+______________ test_scaled_softmax_preserves_bf16_rounding[1032] _______________
+[gw3] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py:18: in test_scaled_softmax_preserves_bf16_rounding
+    from vllm_omni.model_executor.models.minicpmo_4_5.ops.scaled_softmax import scaled_softmax
+vllm_omni/model_executor/models/minicpmo_4_5/ops/scaled_softmax.py:17: in <module>
+    libdevice = tl.extra.cuda.libdevice
+                ^^^^^^^^
+E   AttributeError: module 'triton.language' has no attribute 'extra'
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_scaled_softmax_preserves_bf16_rounding[1032]
+________________ test_reference_attention_replays_encoder_graph ________________
+[gw2] linux -- Python 3.14.10 /usr/bin/python
+tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py:89: in test_reference_attention_replays_encoder_graph
+    attention = SiglipAttention(config).cuda().to(torch.bfloat16).eval()
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/nn/modules/module.py:1098: in cuda
+    return self._apply(lambda t: t.cuda(device))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/nn/modules/module.py:933: in _apply
+    module._apply(fn)
+/usr/local/lib/python3.14/dist-packages/torch/nn/modules/module.py:966: in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/nn/modules/module.py:1098: in <lambda>
+    return self._apply(lambda t: t.cuda(device))
+                                 ^^^^^^^^^^^^^^
+/usr/local/lib/python3.14/dist-packages/torch/cuda/__init__.py:591: in _lazy_init
+    torch._C._cuda_init()
+E   RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_reference_attention_replays_encoder_graph
+=============================== warnings summary ===============================
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120: DeprecationWarning: cutlass.utils.smem_allocator.get_smem_capacity_in_bytes is deprecated; use cutlass.memory.get_smem_capacity_in_bytes instead. It will be removed in a future release.
+    _SMEM_CAPACITY_BYTES = cutlass.utils.get_smem_capacity_in_bytes("sm_100")
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95: 16 warnings
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55: 16 warnings
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+tests/model_executor/models/minicpmo_4_5/test_code2wav_backend.py::test_reference_graphs_respect_selected_backend[trt-speaker-cuda]
+tests/model_executor/models/minicpmo_4_5/test_code2wav_backend.py::test_cpu_reference_speaker_accepts_the_default_six_second_window
+tests/model_executor/models/minicpmo_4_5/test_code2wav_backend.py::test_cpu_reference_speaker_rejects_a_31_second_window
+tests/model_executor/models/minicpmo_4_5/test_code2wav_backend.py::test_cpu_reference_speaker_is_explicit_cuda_opt_in[True]
+tests/model_executor/models/minicpmo_4_5/test_code2wav_backend.py::test_cpu_reference_speaker_is_explicit_cuda_opt_in[true]
+tests/model_executor/models/minicpmo_4_5/test_code2wav_backend.py::test_cpu_reference_speaker_is_explicit_cuda_opt_in[1]
+tests/model_executor/models/minicpmo_4_5/test_code2wav_backend.py::test_full_dit_trt_overrides_cpu_reference_speaker[key-false-beats-env]
+  /usr/local/lib/python3.14/dist-packages/torch/backends/mkldnn/__init__.py:96: UserWarning: TF32 acceleration on top of oneDNN is available for Intel GPUs. The current Torch version does not have Intel GPU Support. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:265.)
+    torch._C._set_onednn_allow_tf32(_allow_tf32)
+
+tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py::test_fp16_audio_keeps_host_overflow_check_eager
+tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py::test_streaming_audio_does_not_replay_stateless_graph
+tests/model_executor/models/minicpmo_4_5/test_streaming_audio_cache.py::test_encoder_reuses_cache_across_streaming_chunks[eager]
+tests/model_executor/models/minicpmo_4_5/test_streaming_audio_cache.py::test_encoder_reuses_cache_across_streaming_chunks[sdpa]
+tests/model_executor/models/minicpmo_4_5/test_streaming_audio_batch.py::test_batched_rounds_match_sequential_sessions
+tests/model_executor/models/minicpmo_4_5/test_streaming_audio_batch.py::test_native_cache_can_switch_between_batched_and_single_units
+  /usr/local/lib/python3.14/dist-packages/torch/nn/modules/module.py:1794: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `WhisperAttention.forward`. Use `cache` instead.
+    return forward_call(*args, **kwargs)
+
+tests/model_executor/models/minicpmo_4_5/test_pipeline.py::TestPipelineTopology::test_talker_routes_through_llm2tts
+tests/model_executor/models/minicpmo_4_5/test_pipeline.py::TestPipelineTopology::test_three_stages
+tests/model_executor/models/minicpmo_4_5/test_pipeline.py::TestArchAliases::test_shared_minicpmo_alias_present
+tests/model_executor/models/minicpmo_4_5/test_pipeline.py::TestHfConfigPredicate::test_accepts_4_5_string
+  /usr/local/lib/python3.14/dist-packages/_pytest/fixtures.py:1313: PytestRemovedIn10Warning: Class-scoped fixture defined as instance method is deprecated.
+  Instance attributes set in this fixture will NOT be visible to test methods,
+  as each test gets a new instance while the fixture runs only once per class.
+  Use @classmethod decorator and set attributes on cls instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#class-scoped-fixture-as-instance-method
+    fixturefunc = resolve_fixture_function(fixturedef, request)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+=========================== short test summary info ============================
+FAILED tests/model_executor/models/minicpmo_4_5/duplex/test_combined_cpu_prefetch.py::test_combined_prefetch_requires_in_process_executor[uni-budget-4]
+FAILED tests/model_executor/models/minicpmo_4_5/duplex/test_combined_cpu_prefetch.py::test_combined_prefetch_requires_in_process_executor[uni-budget-3]
+FAILED tests/model_executor/models/minicpmo_4_5/duplex/test_combined_cpu_prefetch.py::test_combined_prefetch_requires_in_process_executor[mp-budget-4]
+FAILED tests/model_executor/models/minicpmo_4_5/duplex/test_combined_cpu_prefetch.py::test_combined_prefetch_requires_in_process_executor[disabled]
+FAILED tests/model_executor/models/minicpmo_4_5/duplex/test_window_wiring.py::test_installed_attention_dispatches_duplex_window_config
+FAILED tests/model_executor/models/minicpmo_4_5/duplex/test_combined_cpu_prefetch.py::test_combined_prefetch_rejects_non_boolean_and_skips_turn_mode
+FAILED tests/model_executor/models/minicpmo_4_5/duplex/test_barge_in_window_carry.py::test_the_real_schedule_hands_the_window_and_sends_the_decision_with_the_step
+FAILED tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py::test_invalid_admission_options[options0]
+FAILED tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py::test_invalid_admission_options[options1]
+FAILED tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py::test_invalid_admission_options[options2]
+FAILED tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py::test_invalid_admission_options[options3]
+FAILED tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py::test_invalid_admission_options[options4]
+FAILED tests/model_executor/models/minicpmo_4_5/test_fused_cnn_cache.py::test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs[shape0-dtype1]
+FAILED tests/model_executor/models/minicpmo_4_5/test_fused_cnn_cache.py::test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs[shape1-dtype0]
+FAILED tests/model_executor/models/minicpmo_4_5/test_fused_cnn_cache.py::test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs[shape1-dtype1]
+FAILED tests/model_executor/models/minicpmo_4_5/test_fused_cnn_cache.py::test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs[shape2-dtype0]
+FAILED tests/model_executor/models/minicpmo_4_5/test_fused_cnn_cache.py::test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs[shape2-dtype1]
+FAILED tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py::test_cpu_and_grad_paths_remain_eager
+FAILED tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py::test_capture_defers_gc_and_restores_its_previous_state[False-False]
+FAILED tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py::test_capture_defers_gc_and_restores_its_previous_state[False-True]
+FAILED tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py::test_capture_defers_gc_and_restores_its_previous_state[True-False]
+FAILED tests/model_executor/models/minicpmo_4_5/test_encoder_cuda_graph.py::test_capture_defers_gc_and_restores_its_previous_state[True-True]
+FAILED tests/model_executor/models/minicpmo_4_5/test_fused_cnn_cache.py::test_cnn_cache_graph_replay_matches_gather_and_preserves_inputs[shape0-dtype0]
+FAILED tests/model_executor/models/minicpmo_4_5/test_minicpmo_duplex_sampling.py::test_mrv2_sampler_preserves_history_seed_counts_and_prefill_eligibility[False]
+FAILED tests/model_executor/models/minicpmo_4_5/test_minicpmo_duplex_sampling.py::test_thinker_histories_and_rng_follow_requests_across_reorder_and_slot_reuse[cuda]
+FAILED tests/model_executor/models/minicpmo_4_5/test_minicpmo_duplex_sampling.py::test_thinker_decode_reuses_deferred_samples_without_device_ledger_reads[cuda]
+FAILED tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py::test_cpu_fallback_preserves_tokens_and_lengths[61]
+FAILED tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py::test_cpu_fallback_preserves_tokens_and_lengths[600]
+FAILED tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py::test_rejects_unknown_encoder
+FAILED tests/model_executor/models/minicpmo_4_5/test_talker_cuda_sample.py::test_invalid_probability_flag[0.0]
+FAILED tests/model_executor/models/minicpmo_4_5/test_talker_frame_io.py::test_upload_preserves_strided_independent_metadata[1-3-False]
+FAILED tests/model_executor/models/minicpmo_4_5/test_talker_frame_io.py::test_upload_preserves_strided_independent_metadata[7-16-True]
+FAILED tests/model_executor/models/minicpmo_4_5/test_talker_frame_io.py::test_upload_preserves_strided_independent_metadata[64-16-True]
+FAILED tests/model_executor/models/minicpmo_4_5/test_talker_frame_io.py::test_collect_preserves_outputs_and_untouched_frames[1-3-31-False-dtype0]
+FAILED tests/model_executor/models/minicpmo_4_5/test_talker_frame_io.py::test_collect_preserves_outputs_and_untouched_frames[7-16-768-True-dtype1]
+FAILED tests/model_executor/models/minicpmo_4_5/test_talker_cuda_sample.py::test_cuda_sample_and_graph_preserve_tokens_and_rng[False-25]
+FAILED tests/model_executor/models/minicpmo_4_5/test_talker_frame_io.py::test_collect_preserves_outputs_and_untouched_frames[64-16-31-True-dtype2]
+FAILED tests/model_executor/models/minicpmo_4_5/test_talker_cuda_sample.py::test_cuda_sample_and_graph_preserve_tokens_and_rng[False-626]
+FAILED tests/model_executor/models/minicpmo_4_5/test_talker_frame_io.py::test_collect_preserves_outputs_and_untouched_frames[64-3-768-False-dtype3]
+FAILED tests/model_executor/models/minicpmo_4_5/test_talker_cuda_sample.py::test_cuda_sample_and_graph_preserve_tokens_and_rng[False-6562]
+FAILED tests/model_executor/models/minicpmo_4_5/test_talker_cuda_sample.py::test_cuda_sample_and_graph_preserve_tokens_and_rng[True-25]
+FAILED tests/model_executor/models/minicpmo_4_5/test_talker_cuda_sample.py::test_cuda_sample_and_graph_preserve_tokens_and_rng[True-626]
+FAILED tests/model_executor/models/minicpmo_4_5/test_talker_cuda_sample.py::test_cuda_sample_and_graph_preserve_tokens_and_rng[True-6562]
+FAILED tests/model_executor/models/minicpmo_4_5/test_talker_host_sync_cuda.py::test_talker_condition_upload_does_not_synchronize_cuda
+FAILED tests/model_executor/models/minicpmo_4_5/test_talker_cuda_sample.py::test_invalid_probability_flag[nan]
+FAILED tests/model_executor/models/minicpmo_4_5/test_talker_cuda_sample.py::test_invalid_probability_flag[inf]
+FAILED tests/model_executor/models/minicpmo_4_5/test_talker_cuda_sample.py::test_invalid_probability_flag[-0.1]
+FAILED tests/model_executor/models/minicpmo_4_5/test_pipeline.py::TestThinkerOnlyPipeline::test_deploy_resolves_only_stage_0
+FAILED tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py::test_cpu_fallback_does_not_mutate_shared_model_or_config
+FAILED tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py::test_facade_preserves_non_torch_speaker
+FAILED tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py::test_facade_preserves_cpu_tokenizer[cpu]
+FAILED tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py::test_facade_preserves_cpu_tokenizer[cuda]
+FAILED tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py::test_cpu_fallback_preserves_tokens_and_lengths[59]
+FAILED tests/model_executor/models/minicpmo_4_5/test_reference_audio_graph.py::test_cpu_fallback_preserves_tokens_and_lengths[60]
+FAILED tests/model_executor/models/minicpmo_4_5/test_relocate_kv.py::test_relocate_overlapping_paged_kv
+FAILED tests/model_executor/models/minicpmo_4_5/test_vision_fused.py::test_vision_graph_capture_pauses_gc[False]
+FAILED tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py::test_scaled_softmax_preserves_bf16_rounding[1]
+FAILED tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py::test_scaled_softmax_preserves_bf16_rounding[63]
+FAILED tests/model_executor/models/minicpmo_4_5/test_vision_fused.py::test_vision_graph_capture_pauses_gc[True]
+FAILED tests/model_executor/models/minicpmo_4_5/test_vocoder_host_sync_cuda.py::test_istft_is_bitwise_and_sync_free_on_cuda
+FAILED tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py::test_scaled_softmax_preserves_bf16_rounding[2048]
+FAILED tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py::test_scaled_softmax_preserves_bf16_rounding[7]
+FAILED tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py::test_scaled_softmax_preserves_bf16_rounding[257]
+FAILED tests/model_executor/models/minicpmo_4_5/test_vocoder_host_sync_cuda.py::test_host_copy_batch_copies_without_blocking_until_wait
+FAILED tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py::test_scaled_softmax_preserves_bf16_rounding[576]
+FAILED tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py::test_scaled_softmax_reuses_kernel_across_video_shapes
+FAILED tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py::test_scaled_softmax_preserves_bf16_rounding[31]
+FAILED tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py::test_noncontiguous_scores_use_reference_attention[transposed]
+FAILED tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py::test_scaled_softmax_preserves_bf16_rounding[1024]
+FAILED tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py::test_scaled_softmax_preserves_bf16_rounding[32]
+FAILED tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py::test_noncontiguous_scores_use_reference_attention[strided]
+FAILED tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py::test_scaled_softmax_preserves_bf16_rounding[33]
+FAILED tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py::test_scaled_softmax_preserves_bf16_rounding[1032]
+FAILED tests/model_executor/models/minicpmo_4_5/test_vision_reference_attention.py::test_reference_attention_replays_encoder_graph
+74 failed, 2585 passed, 225 skipped, 73 warnings in 126.41s (0:02:06)
+[ERROR] `past_key_values` is part of Qwen3TTSTokenizerV2DecoderTransformerModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /opt/vllm-omni/vllm_omni/model_executor/models/qwen3_tts/tokenizer_12hz/modeling_qwen3_tts_tokenizer_v2.py.
+W1223 10:50:11.224000 5 torch/utils/cpp_extension.py:183] No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
+Failed to import from vllm._C: ModuleNotFoundError("No module named 'vllm._C'")
+===== models rc 1

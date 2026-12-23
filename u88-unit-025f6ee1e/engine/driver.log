@@ -1,0 +1,166 @@
+bringing up nodes...
+bringing up nodes...
+
+........................................................................ [  2%]
+........................................................................ [  5%]
+........................................................................ [  7%]
+........................................................................ [ 10%]
+........................................................................ [ 13%]
+........................................................................ [ 15%]
+........................................................................ [ 18%]
+........................................................................ [ 20%]
+........................................................................ [ 23%]
+........................................................................ [ 26%]
+........................................................................ [ 28%]
+........................................................................ [ 31%]
+........................................................................ [ 33%]
+........................................................................ [ 36%]
+........................................................................ [ 39%]
+........................................................................ [ 41%]
+........................................................................ [ 44%]
+........................................................................ [ 46%]
+..............................F.FFFF.................................... [ 49%]
+........................................................................ [ 52%]
+........................................................................ [ 54%]
+........................................................................ [ 57%]
+........................................................................ [ 59%]
+........................................................................ [ 62%]
+........................................................................ [ 65%]
+........................................................................ [ 67%]
+........................................................................ [ 70%]
+........................................................................ [ 72%]
+........................................................................ [ 75%]
+........................................................................ [ 78%]
+........................................................................ [ 80%]
+........................................................................ [ 83%]
+........................................................................ [ 85%]
+........................................................................ [ 88%]
+........................................................................ [ 91%]
+........................................................................ [ 93%]
+........................................................................ [ 96%]
+........................................................................ [ 98%]
+..............................                                           [100%]
+=================================== FAILURES ===================================
+____________ test_parked_stage0_sessions_do_not_block_the_next_unit ____________
+[gw7] linux -- Python 3.14.10 /usr/bin/python
+tests/engine/duplex/test_duplex_stage0_admission.py:26: in test_parked_stage0_sessions_do_not_block_the_next_unit
+    sched = make_engine_duplex_scheduler(tmp_path, max_model_len=64)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/helpers/duplex_scheduler.py:63: in make_engine_duplex_scheduler
+    vllm_config = VllmConfig(
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_parked_stage0_sessions_do_not_block_the_next_unit
+------------------------------ Captured log call -------------------------------
+WARNING  vllm.config.scheduler:scheduler.py:432 max_num_batched_tokens (512) exceeds max_num_seqs * max_model_len (256). This may lead to unexpected behavior.
+_______ test_parked_sessions_add_headroom_that_running_requests_consume ________
+[gw7] linux -- Python 3.14.10 /usr/bin/python
+tests/engine/duplex/test_duplex_stage0_admission.py:53: in test_parked_sessions_add_headroom_that_running_requests_consume
+    sched = make_engine_duplex_scheduler(tmp_path, max_model_len=64)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/helpers/duplex_scheduler.py:63: in make_engine_duplex_scheduler
+    vllm_config = VllmConfig(
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_parked_sessions_add_headroom_that_running_requests_consume
+------------------------------ Captured log call -------------------------------
+WARNING  vllm.config.scheduler:scheduler.py:432 max_num_batched_tokens (512) exceeds max_num_seqs * max_model_len (256). This may lead to unexpected behavior.
+________ test_runner_table_of_max_num_seqs_holds_a_larger_joining_wave _________
+[gw7] linux -- Python 3.14.10 /usr/bin/python
+tests/engine/duplex/test_duplex_stage0_admission.py:77: in test_runner_table_of_max_num_seqs_holds_a_larger_joining_wave
+    sched = make_engine_duplex_scheduler(tmp_path, max_model_len=64, max_num_seqs=16)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/helpers/duplex_scheduler.py:63: in make_engine_duplex_scheduler
+    vllm_config = VllmConfig(
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_runner_table_of_max_num_seqs_holds_a_larger_joining_wave
+_____________ test_seeded_solo_step_does_not_stack_parked_headroom _____________
+[gw7] linux -- Python 3.14.10 /usr/bin/python
+tests/engine/duplex/test_duplex_stage0_admission.py:159: in test_seeded_solo_step_does_not_stack_parked_headroom
+    sched_empty = make_engine_duplex_scheduler(tmp_path / "empty", max_model_len=64)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/helpers/duplex_scheduler.py:63: in make_engine_duplex_scheduler
+    vllm_config = VllmConfig(
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_seeded_solo_step_does_not_stack_parked_headroom
+------------------------------ Captured log call -------------------------------
+WARNING  vllm.config.scheduler:scheduler.py:432 max_num_batched_tokens (512) exceeds max_num_seqs * max_model_len (256). This may lead to unexpected behavior.
+__ test_seeded_solo_step_admits_at_full_parked_capacity_with_single_headroom ___
+[gw7] linux -- Python 3.14.10 /usr/bin/python
+tests/engine/duplex/test_duplex_stage0_admission.py:185: in test_seeded_solo_step_admits_at_full_parked_capacity_with_single_headroom
+    sched = make_engine_duplex_scheduler(tmp_path, max_model_len=64)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/helpers/duplex_scheduler.py:63: in make_engine_duplex_scheduler
+    vllm_config = VllmConfig(
+/usr/local/lib/python3.14/dist-packages/vllm/config/device.py:46: in __post_init__
+    raise RuntimeError(
+E   RuntimeError: Failed to infer device type, please set the environment variable `VLLM_LOGGING_LEVEL=DEBUG` to turn on verbose logging to help debug the issue.
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_seeded_solo_step_admits_at_full_parked_capacity_with_single_headroom
+------------------------------ Captured log call -------------------------------
+WARNING  vllm.config.scheduler:scheduler.py:432 max_num_batched_tokens (512) exceeds max_num_seqs * max_model_len (256). This may lead to unexpected behavior.
+=============================== warnings summary ===============================
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120: DeprecationWarning: cutlass.utils.smem_allocator.get_smem_capacity_in_bytes is deprecated; use cutlass.memory.get_smem_capacity_in_bytes instead. It will be removed in a future release.
+    _SMEM_CAPACITY_BYTES = cutlass.utils.get_smem_capacity_in_bytes("sm_100")
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95: 16 warnings
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55: 16 warnings
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+=========================== short test summary info ============================
+FAILED tests/engine/duplex/test_duplex_stage0_admission.py::test_parked_stage0_sessions_do_not_block_the_next_unit
+FAILED tests/engine/duplex/test_duplex_stage0_admission.py::test_parked_sessions_add_headroom_that_running_requests_consume
+FAILED tests/engine/duplex/test_duplex_stage0_admission.py::test_runner_table_of_max_num_seqs_holds_a_larger_joining_wave
+FAILED tests/engine/duplex/test_duplex_stage0_admission.py::test_seeded_solo_step_does_not_stack_parked_headroom
+FAILED tests/engine/duplex/test_duplex_stage0_admission.py::test_seeded_solo_step_admits_at_full_parked_capacity_with_single_headroom
+5 failed, 2761 passed, 56 warnings in 204.67s (0:03:24)
+[ERROR] `past_key_values` is part of Qwen3TTSTokenizerV2DecoderTransformerModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /opt/vllm-omni/vllm_omni/model_executor/models/qwen3_tts/tokenizer_12hz/modeling_qwen3_tts_tokenizer_v2.py.
+W1223 10:50:08.959000 5 torch/utils/cpp_extension.py:183] No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
+Failed to import from vllm._C: ModuleNotFoundError("No module named 'vllm._C'")
+===== engine rc 1

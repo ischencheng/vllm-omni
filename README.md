@@ -138,3 +138,10 @@ that declare `supports_speak_open_stats` (MiniCPM-o 4.5), and reports its `submi
   (`flake-<br|main>-<i>.xml`).
 - `u79-unit-ae500d9b1/`: the same suites on `ae500d9b1` (`2ff7893d5` with main `c254b625e` merged in, which brings #12560) and on main
   `c254b625e`, and the files with the new cases alone.
+- `s19-serving-025f6ee1e/`: the head `025f6ee1e` (main `ad07c495a` merged in), 1x H100. `no-interruption/`: c8 (24 sessions) and c16 (48),
+  soundtrack mix. `interruptions/`: 24 nightly PR_correction ids at c8, question mix, each clip streamed twice, the first reply
+  interrupted at its 2nd audio delta. Checks: `offline/s19a_*.txt`, `offline/s19b_*.txt`, `offline/s19_over_period.txt`.
+- `u88-unit-025f6ee1e/`: units on the head (`engine/`, `bench/`, `models/`) and on main `ad07c495a` (`main/`). `red/`: the interruption
+  tests on `c8a4854b2` with only `test_resident_interruption.py` from the head (`unit-red.xml`), and on the head (`unit-green.xml`).
+  `red-empty-handoff/` (`u84_red1223.py`): the two empty hand-off cases on `a4e2d052f` and on `a27e2751e`.
+  `wan-main/` (`u89_wan_flake1223.py`): the `bench/` part twice on main `ad07c495a`.
