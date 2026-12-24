@@ -75,7 +75,8 @@ With main `c4f4058c0` merged in, where MiniCPM-o interruptions keep the epoch (`
   `offline/s11_interrupt_check.txt` (`s10_interrupt_check.py`) gives, per follow-up reply, its append's time against the
   interruption and the resulting TTFP; `offline/s11_late_work.txt` the sessions where work of the interrupted reply still
   landed after its last piece.
-- `offline/offline_a7a8_head.py` / `.txt`: the a7/a8 table of the PR body, from a replay through the head's ledger.
+- `offline/offline_a7a8_head.py` / `.txt`: the a7/a8 table of the PR body, from a replay through the ledger of the head at that time. It calls
+  `ledger.begin_output`, which heads after `dca7ef3bc` don't have, so give it a checkout of `dca7ef3bc`.
 - `offline/ledger_replay.txt` now covers `s1`-`s6`, `s9` and the a7/a8 runs on the ledger of `e8fd2d643`: 836 of 836 equal.
 
 Head `4364e3f2f`: speaking chunks ordered by submission time, and a reply whose first audio ends the previous response keeps
@@ -148,3 +149,5 @@ that declare `supports_speak_open_stats` (MiniCPM-o 4.5), and reports its `submi
 - `u100-unit-bca33e176/`: units on the head `bca33e176` (a turn's speak-open time goes with the turn, never a retained turn's): `unit-duplex.xml`
   (`tests/engine/duplex/`, `tests/engine/test_duplex_orchestrator.py`), `unit-bench.xml` (`tests/benchmarks/`, `tests/clients/` and the two
   client tests). `redgreen.txt`: `test_perf_ledger.py` with `025f6ee1e`'s `perf_ledger.py` and with the head's.
+- `u105-unit-fc52c01af/`: the head `fc52c01af` (adds the Sage assertion): `unit-duplex.xml` and `unit-models.xml` (the MiniCPM-o, Sage and
+  Realtime-Venus model tests).
