@@ -53,7 +53,8 @@ Raw outputs behind the H100 numbers in the PR description.
 - `unit-d4adadeba/`: the suites in the PR on the head (`unit-chunk-*.xml`; core and entry on `3dd9337df`, whose only difference is one
   stale assertion in `test_minicpmo_4_5_turn_chunked.py`) and on main `5e59ee8df` (`unit-main-*.xml`), split over containers.
   `speech-repeats/`: `test_serving_speech.py` five times on both, and main's first run of `tests/entrypoints/openai_api/`.
-- `e2e-d4adadeba/` (1x H100, `s6q_e2e_1224.py`): `test_text_to_audio_001[turn_chunked]`, log and junit XML.
+- `e2e-26a92553e/` (1x H100, `s6r_e2e_1224.py`): `test_text_to_audio_turn_chunked` on the head, full log and junit XML;
+  `amd-nightly-selection.txt`: the tests the AMD nightly job selects from that file, on the branch and on main.
   `no-delay-3dd9337df/`: the `plain/` run of `parked-terminal-b017c3eb8/` repeated on `3dd9337df`.
 - `metrics-id-reuse/` (CPU, `id_reuse.py`): synthetic: N metric-bearing stage-0 messages of one request fed through main's
   `OmniBase._handle_output_message`. When each message is freed after handling, 1 of 200 is recorded; when all stay alive, 200 of 200.
