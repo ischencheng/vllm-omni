@@ -43,3 +43,14 @@ Raw outputs behind the H100 numbers in the PR description.
 - `unit-1313102bc/`: the suites in the PR on the head, split over containers (`entry/`, `model/`, `core/`, `l4/`), and main `ad07c495a`
   (`main/`, `l4/unit-l4-main.xml`, `model/unit-decl-main.xml`). `speech-main/`: `tests/entrypoints/openai_api/` split the same way on main
   (`unit-entry-main.xml`), and `test_serving_speech.py` alone on `36e8e3cf1` and on main.
+
+## 2026-12-24: head `b017c3eb8` (main `5e59ee8df` merged in, which has #12823), vLLM 0.35.0
+
+- `head-ab-b017c3eb8/` (1x H100, `s6l_head_ab.py`): two containers, `turn-r1` / `chunked-r1` in the first (`driver-a.log`),
+  `chunked-r2` / `turn-r2` in the second (`driver-b.log`), started in that order. Same layout as `head-ab-1313102bc/`.
+- `parked-terminal-b017c3eb8/` (1x H100, `s6k_parked_terminal.py`): the runs of `parked-terminal-a4c4f4069/` again, on this head:
+  `before/` with the closing-block check disabled, `fix/` as committed, `plain/` without the delay.
+- `unit-b017c3eb8/`: the suites in the PR on the head (`unit-chunk-*.xml`) and on main `5e59ee8df` (`unit-main-*.xml`), split over
+  containers. `entry-run1/`: the first run of `tests/entrypoints/openai_api/` on both.
+- `metrics-id-reuse/` (CPU, `id_reuse.py`): metric-bearing messages of one request fed through main's
+  `OmniBase._handle_output_message`. When each message is freed after handling, 1 of 200 is recorded; when all stay alive, 200 of 200.
