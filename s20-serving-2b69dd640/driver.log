@@ -1,0 +1,95 @@
+name, driver_version
+NVIDIA H100 80GB HBM3, 620.70.10
+Thu Dec 24 09:50:53 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 620.70.10              KMD Version: 620.70.10     CUDA UMD Version: 13.5     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H100 80GB HBM3          On  |   00000000:64:00.0 Off |                    0 |
+| N/A   35C    P0             68W /  700W |       4MiB /  81559MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+[br] ready=True after 417s
+[br] c8: {"rc": 0, "t0": 1798106270.587349, "wall_s": 88, "sessions": 8, "stats_files": 8, "prof": []}
+  > P99 server TTFP (ms):                    873.36    
+  > Mean client append TTFP (ms):            412.46    
+  > Median client append TTFP (ms):          359.01    
+  > P99 client append TTFP (ms):             883.20    
+  > Mean busy RTF:                           0.400086  
+  > Median busy RTF:                         0.343492  
+  > P99 busy RTF:                            0.858387  
+  > Mean stall ratio:                        0.139067  
+  > Median stall ratio:                      0.111405  
+  > P99 stall ratio:                         0.570205  
+[br] c1: {"rc": 0, "t0": 1798106358.727535, "wall_s": 330, "sessions": 8, "stats_files": 8, "prof": []}
+  > P99 server TTFP (ms):                    297.55    
+  > Mean client append TTFP (ms):            250.69    
+  > Median client append TTFP (ms):          249.54    
+  > P99 client append TTFP (ms):             308.61    
+  > Mean busy RTF:                           0.374536  
+  > Median busy RTF:                         0.294699  
+  > P99 busy RTF:                            0.835859  
+  > Mean stall ratio:                        0.022797  
+  > Median stall ratio:                      0.019647  
+  > P99 stall ratio:                         0.045504  
+[br] c8_2: {"rc": 0, "t0": 1798106688.745682, "wall_s": 142, "sessions": 16, "stats_files": 16, "prof": []}
+  > P99 server TTFP (ms):                    641.02    
+  > Mean client append TTFP (ms):            362.64    
+  > Median client append TTFP (ms):          338.96    
+  > P99 client append TTFP (ms):             650.81    
+  > Mean busy RTF:                           0.470117  
+  > Median busy RTF:                         0.374046  
+  > P99 busy RTF:                            1.936579  
+  > Mean stall ratio:                        0.150225  
+  > Median stall ratio:                      0.133124  
+  > P99 stall ratio:                         0.382019  
+{
+ "phases": [
+  {
+   "phase": "br",
+   "tree": "br",
+   "levels": {
+    "c8": {
+     "rc": 0,
+     "t0": 1798106270.587349,
+     "wall_s": 88,
+     "sessions": 8,
+     "stats_files": 8,
+     "prof": []
+    },
+    "c1": {
+     "rc": 0,
+     "t0": 1798106358.727535,
+     "wall_s": 330,
+     "sessions": 8,
+     "stats_files": 8,
+     "prof": []
+    },
+    "c8_2": {
+     "rc": 0,
+     "t0": 1798106688.745682,
+     "wall_s": 142,
+     "sessions": 16,
+     "stats_files": 16,
+     "prof": []
+    }
+   },
+   "t_launch": 1798105853.2540565,
+   "ready": true,
+   "startup_s": 417,
+   "t_ready": 1798106270.5472558
+  }
+ ]
+}
+===== audit6 rc 0 stats dump complete
