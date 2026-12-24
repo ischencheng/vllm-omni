@@ -50,7 +50,10 @@ Raw outputs behind the H100 numbers in the PR description.
   `chunked-r2` / `turn-r2` in the second (`driver-b.log`), started in that order. Same layout as `head-ab-1313102bc/`.
 - `parked-terminal-b017c3eb8/` (1x H100, `s6k_parked_terminal.py`): the runs of `parked-terminal-a4c4f4069/` again, on this head:
   `before/` with the closing-block check disabled, `fix/` as committed, `plain/` without the delay.
-- `unit-b017c3eb8/`: the suites in the PR on the head (`unit-chunk-*.xml`) and on main `5e59ee8df` (`unit-main-*.xml`), split over
-  containers. `entry-run1/`: the first run of `tests/entrypoints/openai_api/` on both.
-- `metrics-id-reuse/` (CPU, `id_reuse.py`): metric-bearing messages of one request fed through main's
+- `unit-d4adadeba/`: the suites in the PR on the head (`unit-chunk-*.xml`; core and entry on `3dd9337df`, whose only difference is one
+  stale assertion in `test_minicpmo_4_5_turn_chunked.py`) and on main `5e59ee8df` (`unit-main-*.xml`), split over containers.
+  `speech-repeats/`: `test_serving_speech.py` five times on both, and main's first run of `tests/entrypoints/openai_api/`.
+- `e2e-d4adadeba/` (1x H100, `s6q_e2e_1224.py`): `test_text_to_audio_001[turn_chunked]`, log and junit XML.
+  `no-delay-3dd9337df/`: the `plain/` run of `parked-terminal-b017c3eb8/` repeated on `3dd9337df`.
+- `metrics-id-reuse/` (CPU, `id_reuse.py`): synthetic: N metric-bearing stage-0 messages of one request fed through main's
   `OmniBase._handle_output_message`. When each message is freed after handling, 1 of 200 is recorded; when all stay alive, 200 of 200.
