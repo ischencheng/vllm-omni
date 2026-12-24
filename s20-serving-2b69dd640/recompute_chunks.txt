@@ -1,8 +1,12 @@
-c1 sessions 8 chunks 305
-  script: timed 263 untimed 42 in-engine mean 123.0 p50 94.0 p99 296.1 queue mean 6.5 p50 4.2 p99 102.0
+c1 sessions 8 | completed 8 failed 0 | untimed because {'last turn, still open': 42} | first silence unit follows the last clip unit by 2.6-4.8 ms
+  clip units       timed 212 untimed 24 in-engine mean 111.8 p50 91.0 p99 263.0 max 268.4 queue mean 4.5 p50 4.4 p99 7.7 max 13.2
+  after the commit timed 51 untimed 18 in-engine mean 169.6 p50 150.6 p99 299.4 max 299.4 queue mean 14.6 p50 3.1 p99 126.0 max 126.0
+  slowest clip units (in-engine, queue): [(268.4, 5.1), (263.0, 4.1), (263.0, 3.5), (259.8, 5.3), (257.7, 4.7), (251.2, 4.8), (246.4, 4.3), (244.9, 5.5)]
   result: {'num_duplex_chunk_in_engine_ms_samples': 263, 'mean_duplex_chunk_in_engine_ms': 123.029, 'median_duplex_chunk_in_engine_ms': 93.956, 'p99_duplex_chunk_in_engine_ms': 296.076, 'num_duplex_chunk_queue_ms_samples': 263, 'mean_duplex_chunk_queue_ms': 6.459, 'median_duplex_chunk_queue_ms': 4.219, 'p99_duplex_chunk_queue_ms': 101.99, 'num_duplex_chunk_untimed': 42}
-  client: {'unit_lag_s': {'count': 236, 'p50': 0.0962728650000031, 'p90': 0.2037852039999848, 'p99': 0.2710248776499782, 'max': 0.2805266490000804}, 'unit_miss_rate': 0.0, 'units_expected': 236, 'units_missed': 0, 'unit_timing_errors': None, 'sessions_failed': 0, 'p99_duplex_busy_rtf': 0.835859, 'median_duplex_busy_rtf': 0.294699} completed 8 failed 0
-c8 sessions 16 chunks 678
-  script: timed 559 untimed 119 in-engine mean 158.0 p50 102.5 p99 582.3 queue mean 19.9 p50 7.8 p99 167.0
+  client: {'unit_lag_s': {'count': 236, 'p50': 0.0962728650000031, 'p90': 0.2037852039999848, 'p99': 0.2710248776499782, 'max': 0.2805266490000804}, 'unit_miss_rate': 0.0, 'units_expected': 236, 'units_missed': 0}
+c8 sessions 16 | completed 16 failed 0 | untimed because {'last turn, still open': 119} | first silence unit follows the last clip unit by 1.6-5.8 ms
+  clip units       timed 465 untimed 83 in-engine mean 134.8 p50 93.9 p99 432.0 max 1316.3 queue mean 16.1 p50 6.2 p99 56.8 max 72.6
+  after the commit timed 94 untimed 36 in-engine mean 272.9 p50 244.5 p99 668.1 max 668.1 queue mean 38.7 p50 21.3 p99 283.6 max 283.6
+  slowest clip units (in-engine, queue): [(1316.3, 36.7), (639.2, 3.4), (582.3, 4.5), (466.9, 44.5), (432.0, 24.1), (417.9, 30.6), (413.4, 5.3), (397.6, 32.9)]
   result: {'num_duplex_chunk_in_engine_ms_samples': 559, 'mean_duplex_chunk_in_engine_ms': 157.982, 'median_duplex_chunk_in_engine_ms': 102.488, 'p99_duplex_chunk_in_engine_ms': 582.302, 'num_duplex_chunk_queue_ms_samples': 559, 'mean_duplex_chunk_queue_ms': 19.879, 'median_duplex_chunk_queue_ms': 7.8, 'p99_duplex_chunk_queue_ms': 167.014, 'num_duplex_chunk_untimed': 119}
-  client: {'unit_lag_s': {'count': 548, 'p50': 0.10180390949994944, 'p90': 0.25668920689996644, 'p99': 0.4312806109000234, 'max': 1.3268873979999398}, 'unit_miss_rate': 0.0018248175182481751, 'units_expected': 548, 'units_missed': 1, 'unit_timing_errors': None, 'sessions_failed': 0, 'p99_duplex_busy_rtf': 1.936579, 'median_duplex_busy_rtf': 0.374046} completed 16 failed 0
+  client: {'unit_lag_s': {'count': 548, 'p50': 0.10180390949994944, 'p90': 0.25668920689996644, 'p99': 0.4312806109000234, 'max': 1.3268873979999398}, 'unit_miss_rate': 0.0018248175182481751, 'units_expected': 548, 'units_missed': 1}
