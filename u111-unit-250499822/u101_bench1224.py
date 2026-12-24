@@ -1,5 +1,5 @@
 """2026-12-24 (vllm/vllm-openai:v0.35.0): unit suites split over containers, one tree and one part per container.
-Trees: /opt/vllm-omni = #10520 b017c3eb8, /opt/trees/main = main 5e59ee8df (both PRs' merge base), /opt/trees/cm = #10518 2b69dd640,
+Trees: /opt/vllm-omni = #10520 b017c3eb8, /opt/trees/main = main 5e59ee8df (both PRs' merge base), /opt/trees/cm = #10518 250499822,
 /opt/trees/ttfp = #11799 bca33e176 (merge base ad07c495a). Files missing on a tree are skipped and printed."""
 import argparse, os, subprocess, sys
 
