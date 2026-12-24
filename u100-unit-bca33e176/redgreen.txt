@@ -1,0 +1,15 @@
+== 025f6ee1e perf_ledger.py, head tests
+E       assert [(0, None), (2, 3000000000)] == [(0, 10000000..., 3000000000)]
+E         
+E         At index 0 diff: (0, None) != (0, 1000000000)
+E         Use -v to get more diff
+E       assert [(0, 4)] == [(0, 0), (0, 4)]
+E         
+E         At index 0 diff: (0, 4) != (0, 0)
+E         Right contains one more item: (0, 4)
+E         Use -v to get more diff
+FAILED tests/engine/duplex/test_perf_ledger.py::test_a_retained_turn_keeps_its_speak_open_when_a_newer_finished_turn_is_evicted
+FAILED tests/engine/duplex/test_perf_ledger.py::test_speak_opens_of_turns_not_held_yet_stay_bounded_without_dropping_a_held_one
+2 failed, 27 passed in 0.05s
+== head bca33e176
+29 passed in 0.05s

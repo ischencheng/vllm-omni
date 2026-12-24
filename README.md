@@ -145,3 +145,6 @@ that declare `supports_speak_open_stats` (MiniCPM-o 4.5), and reports its `submi
   tests on `c8a4854b2` with only `test_resident_interruption.py` from the head (`unit-red.xml`), and on the head (`unit-green.xml`).
   `red-empty-handoff/` (`u84_red1223.py`): the two empty hand-off cases on `a4e2d052f` and on `a27e2751e`.
   `wan-main/` (`u89_wan_flake1223.py`): the `bench/` part twice on main `ad07c495a`.
+- `u100-unit-bca33e176/`: units on the head `bca33e176` (a turn's speak-open time goes with the turn, never a retained turn's): `unit-duplex.xml`
+  (`tests/engine/duplex/`, `tests/engine/test_duplex_orchestrator.py`), `unit-bench.xml` (`tests/benchmarks/`, `tests/clients/` and the two
+  client tests). `redgreen.txt`: `test_perf_ledger.py` with `025f6ee1e`'s `perf_ledger.py` and with the head's.
