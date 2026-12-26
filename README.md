@@ -151,3 +151,15 @@ that declare `supports_speak_open_stats` (MiniCPM-o 4.5), and reports its `submi
   client tests). `redgreen.txt`: `test_perf_ledger.py` with `025f6ee1e`'s `perf_ledger.py` and with the head's.
 - `u105-unit-fc52c01af/`: the head `fc52c01af` (adds the Sage assertion): `unit-duplex.xml` and `unit-models.xml` (the MiniCPM-o, Sage and
   Realtime-Venus model tests).
+
+## 2026-12-26: `cc28f4f2a` (main `41a7bb9b3` merged in, which has #12339), vLLM 0.36.0. The commits after it only change `docs/cli/bench/serve.md`.
+
+- `s23-serving-cc28f4f2a/` (1x H100, `s22_merged1226.py --what ttfp --phases br@8:24+16:48`): the `s19` no-interruption run with `unit_receipts`, c8 and c16.
+- `s24-serving-c32-cc28f4f2a/` (`--max-sessions 32 --phases br@32:64`): the same at c32 on a server with `max_sessions: 32`.
+- `s25-interrupt-cc28f4f2a/` (`--no-receipts --phases rbr@8:24`): the interrupted run, with `apply_debug_interrupt1226.py`.
+- `u112-unit-cc28f4f2a/` (CPU, `u112_1226.py`): `unit-ttfp-*.xml` on the branch and `unit-main-*.xml` on main `41a7bb9b3`; `bench` is `tests/benchmarks/`, `tests/clients/`
+  and the two client tests, `duplex` `tests/engine/duplex/` and `test_duplex_orchestrator.py`, `plugins` the MiniCPM-o duplex, Sage and Realtime-Venus model tests.
+- `offline/three_keys.py` / `.txt`: the three TTFP keys on every reply of those runs, and how many periods the append-origin keys read short.
+  `offline/s23_s24_check.txt` and `offline/s25_check.txt`: `s15_check.py` on them (head, span-based tree `9ab342dbd`).
+- `offline/main1226_rule.py` / `.txt`: what the server key would read under main's rule since #12339, on the two nightly-case runs recorded before it.
+  Run: `python3 offline/main1226_rule.py <checkout at dca7ef3bc> <level dir>...` (needs `offline_a7a8_head.py` next to it).
