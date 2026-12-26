@@ -58,3 +58,19 @@ Raw outputs behind the H100 numbers in the PR description.
   `no-delay-3dd9337df/`: the `plain/` run of `parked-terminal-b017c3eb8/` repeated on `3dd9337df`.
 - `metrics-id-reuse/` (CPU, `id_reuse.py`): synthetic: N metric-bearing stage-0 messages of one request fed through main's
   `OmniBase._handle_output_message`. When each message is freed after handling, 1 of 200 is recorded; when all stay alive, 200 of 200.
+
+## 2026-12-26: head `e559ba875` (main `41a7bb9b3` merged in), vLLM 0.36.0. The commit after it only changes docs.
+
+- `head-ab-e559ba875/` (1x H100, `s6l_head_ab.py`): two containers, `turn-r1` / `chunked-r1` in the first (`driver-a.log`), `chunked-r2` / `turn-r2` in the
+  second (`driver-b.log`), started in that order. Same layout as `head-ab-b017c3eb8/`, plus `block_end_errors.txt`.
+- `queue-e559ba875/` (1x H100, `s8_queue1226.py --arms main/turn,main/chunked --loads 12,16,24,32,64`): 4 short replies 0.3 s after N long ones, three times
+  per load, both profiles in one container. `queue.json` has the summaries. `main` in the names is the driver's label for the tree under test.
+- `queue-16-slots-f520019ca/`: the same with loads 12 to 32 on `f520019ca`, whose profile had 16 Talker slots and 4 GiB.
+- `block-size/`: the A/B's chunked side with later blocks of up to 20 (`max20/`) and 40 tokens (`max40/`, `max40.patch` on `f520019ca`; `max20` has the
+  constant at 20). `block_end_errors.py` / `.txt`: phrases of two or more words that a transcript repeats or drops. `speed/`: the queueing summaries
+  with 20 against 10 tokens and the turn profile (64 slots, one container) and with 40 against 10 (32 slots, one container; `g` is 40).
+- `capacity-e559ba875/` (1x H100, `s9_capacity1226.py`): 24 replies of about 700 words at once (`rows.json`), then 64 long ones (`rows64.json`).
+- `parked-terminal-e559ba875/` (1x H100, `s6k_parked_terminal.py`): as `parked-terminal-b017c3eb8/`.
+- `e2e-23210276c/` (1x H100, `s10_e2e_1226.py`): as `e2e-26a92553e/`, on a trial head with larger later blocks.
+- `unit-e559ba875/` (`u112_1226.py`): `unit-chunk-model.xml` and `-core.xml` on `e559ba875`, `-entry.xml` and `-l4.xml` on `f520019ca`, `unit-main-*.xml` on main.
+  `entry-main-repeats/`: four more runs of `tests/entrypoints/openai_api/` on main.

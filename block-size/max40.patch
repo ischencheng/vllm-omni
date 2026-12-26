@@ -1,0 +1,134 @@
+diff --git a/vllm_omni/model_executor/stage_input_processors/minicpmo_4_5_omni.py b/vllm_omni/model_executor/stage_input_processors/minicpmo_4_5_omni.py
+index b4489930c..f1911174d 100644
+--- a/vllm_omni/model_executor/stage_input_processors/minicpmo_4_5_omni.py
++++ b/vllm_omni/model_executor/stage_input_processors/minicpmo_4_5_omni.py
+@@ -1639,13 +1639,28 @@ def _resolve_talker_streaming_prompt_config(model_config: Any) -> tuple[int, int
+ 
+ 
+ MINICPMO45_TURN_CHUNK_TOKENS = 10
++MINICPMO45_TURN_CHUNK_MAX_TOKENS = 40
+ MINICPMO45_TURN_CHUNK_CODES_PER_TOKEN = 20
+ _TURN_CHUNK_SAMPLE_RESERVE = 32
+ _TURN_CHUNK_BLOCK_SLACK = 16
+-_TURN_CHUNK_CLOSE_RESERVE = 2 * MINICPMO45_TURN_CHUNK_TOKENS * (1 + MINICPMO45_TURN_CHUNK_CODES_PER_TOKEN) + 2
+ _TURN_CHUNK_STATE = "minicpmo45_turn_chunks"
+ 
+ 
++def _turn_chunk_cost(tokens: int) -> int:
++    """Talker context an open block of ``tokens`` reply tokens can take: condition, code cap, slack."""
++    return tokens + 1 + tokens * MINICPMO45_TURN_CHUNK_CODES_PER_TOKEN + _TURN_CHUNK_BLOCK_SLACK
++
++
++def _turn_chunk_tokens(target: int, context: int, talker_context: int | None) -> int:
++    """The next open block's size: ``target``, halved until it and a closing block fit, or 0."""
++    while talker_context is not None and target >= MINICPMO45_TURN_CHUNK_TOKENS:
++        closing = 2 * target * (1 + MINICPMO45_TURN_CHUNK_CODES_PER_TOKEN) + 2
++        if context + _turn_chunk_cost(target) + closing + _TURN_CHUNK_SAMPLE_RESERVE <= talker_context:
++            return target
++        target //= 2
++    return target if talker_context is None else 0
++
++
+ def _row_tensor(item: torch.Tensor) -> torch.Tensor:
+     return item.squeeze(0) if item.ndim == 3 and item.shape[0] == 1 else item.reshape(-1, *item.shape[1:])
+ 
+@@ -1720,11 +1735,17 @@ def _next_turn_chunk(
+     ``<|tts_bos|>``; a reply without it goes out when the Thinker finishes,
+     since a template may still emit the marker after a preamble.
+ 
++    Blocks double from ``MINICPMO45_TURN_CHUNK_TOKENS`` to
++    ``MINICPMO45_TURN_CHUNK_MAX_TOKENS``. The first one sets the first audio.
++    Every later one costs the whole Talker batch a one-frame step, since the
++    K-step can't run next to a prefill, so a long reply takes few of them.
++
+     ``state["context"]`` bounds the Talker context the blocks sent so far can
+     take: each open block's condition, its code cap and the step that samples
+     its EOS. An open block goes out only while the bound leaves room for it and
+-    a closing block; past that the rest of the reply waits for the closing
+-    block, whose text is cut to what fits. Without the bound a long reply
++    a closing block, and is halved until it does; when not even the smallest
++    fits, the rest of the reply waits for the closing block, whose text is cut
++    to what fits. Without the bound a long reply
+     would extend the resumable Talker past ``max_model_len`` and fail the
+     request, where a whole-reply condition only truncates the audio.
+     """
+@@ -1773,16 +1794,12 @@ def _next_turn_chunk(
+     block_start = (start or 0) + int(state["sent"])
+ 
+     context = int(state.setdefault("context", 0))
+-    open_codes = MINICPMO45_TURN_CHUNK_TOKENS * MINICPMO45_TURN_CHUNK_CODES_PER_TOKEN
+-    open_cost = MINICPMO45_TURN_CHUNK_TOKENS + 1 + open_codes + _TURN_CHUNK_BLOCK_SLACK
++    block_tokens = 0
+     if not finished:
+-        if start is None or end - block_start <= MINICPMO45_TURN_CHUNK_TOKENS:
++        block_tokens = _turn_chunk_tokens(int(state["block_tokens"]), context, talker_context)
++        if not block_tokens or start is None or end - block_start <= block_tokens:
+             return None
+-        if talker_context is not None and (
+-            context + open_cost + _TURN_CHUNK_CLOSE_RESERVE + _TURN_CHUNK_SAMPLE_RESERVE > talker_context
+-        ):
+-            return None
+-        block_end = block_start + MINICPMO45_TURN_CHUNK_TOKENS
++        block_end = block_start + block_tokens
+     else:
+         block_end = end
+         if talker_context is not None:
+@@ -1801,7 +1818,7 @@ def _next_turn_chunk(
+             if not finished:
+                 return None
+             raise ValueError("No latent or hidden_states found in thinker output")
+-        if not finished and rows.shape[0] < MINICPMO45_TURN_CHUNK_TOKENS:
++        if not finished and rows.shape[0] < block_tokens:
+             return None
+     block_ids = full_token_ids[block_start : block_start + rows.shape[0]]
+ 
+@@ -1826,7 +1843,7 @@ def _next_turn_chunk(
+     meta[TURN_CHUNK_CLOSE_KEY] = finished
+     meta["streaming_condition_seq"] = condition_seq
+     if not finished:
+-        meta["turn_chunk_max_codes"] = open_codes
++        meta["turn_chunk_max_codes"] = block_tokens * MINICPMO45_TURN_CHUNK_CODES_PER_TOKEN
+     multi_modal_data = None
+     if requires_multimodal_data:
+         multi_modal_data = (
+@@ -1840,9 +1857,11 @@ def _next_turn_chunk(
+     )
+     state["sent"] = int(state["sent"]) + len(block_ids)
+     state["condition_seq"] = condition_seq + 1
+-    state["context"] = context + (condition_length if finished else open_cost)
++    state["context"] = context + (condition_length if finished else _turn_chunk_cost(block_tokens))
+     if finished:
+         state["closed"] = tts_input
++    else:
++        state["block_tokens"] = min(2 * block_tokens, MINICPMO45_TURN_CHUNK_MAX_TOKENS)
+     return tts_input
+ 
+ 
+@@ -1857,11 +1876,10 @@ def llm2tts_chunked(
+     """Hand the Talker the reply one block of tokens at a time (opt-in turn profile).
+ 
+     The orchestrator calls this on every Stage-0 output, because it sets
+-    ``accepts_partial_source_outputs``. Each block of
+-    ``MINICPMO45_TURN_CHUNK_TOKENS`` reply tokens becomes a Talker condition
+-    ending in <audio_bos>; once Stage 0 finishes, the rest of the reply becomes
+-    the last condition, closed with <text_eos><audio_bos>, as in HF
+-    ``streaming_generate``. The Talker keeps one resumable request: it stops at
++    ``accepts_partial_source_outputs``. Each block of reply tokens (10, 20,
++    then 40) becomes a Talker condition ending in <audio_bos>; once Stage 0
++    finishes, the rest of the reply becomes the last condition, closed with
++    <text_eos><audio_bos>, as in HF ``streaming_generate``. The Talker keeps one resumable request: it stops at
+     each block's EOS and continues from its KV cache on the next block. The
+     Talker's ``target_model_config`` sizes the blocks to its context. A
+     streaming-input request, whose every input segment finishes a reply, goes
+@@ -1878,7 +1896,10 @@ def llm2tts_chunked(
+     prompts = prompt if isinstance(prompt, list) else [prompt] * len(source_outputs)
+     tts_inputs = []
+     for llm_output, prompt_item in zip(source_outputs, prompts):
+-        state = chunk_states.setdefault(str(llm_output.request_id), {"sent": 0, "condition_seq": 0, "closed": None})
++        state = chunk_states.setdefault(
++            str(llm_output.request_id),
++            {"sent": 0, "condition_seq": 0, "closed": None, "block_tokens": MINICPMO45_TURN_CHUNK_TOKENS},
++        )
+         if state["closed"] is not None:
+             tts_inputs.append(state["closed"])
+             continue
