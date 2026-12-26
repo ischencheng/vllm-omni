@@ -59,7 +59,7 @@ Raw outputs behind the H100 numbers in the PR description.
 - `metrics-id-reuse/` (CPU, `id_reuse.py`): synthetic: N metric-bearing stage-0 messages of one request fed through main's
   `OmniBase._handle_output_message`. When each message is freed after handling, 1 of 200 is recorded; when all stay alive, 200 of 200.
 
-## 2026-12-26: head `e559ba875` (main `41a7bb9b3` merged in), vLLM 0.36.0. The commit after it only changes docs.
+## 2026-12-26: head `e559ba875` (main `41a7bb9b3` merged in), vLLM 0.36.0. The commits after it change docs, two YAML comments and a docstring.
 
 - `head-ab-e559ba875/` (1x H100, `s6l_head_ab.py`): two containers, `turn-r1` / `chunked-r1` in the first (`driver-a.log`), `chunked-r2` / `turn-r2` in the
   second (`driver-b.log`), started in that order. Same layout as `head-ab-b017c3eb8/`, plus `block_end_errors.txt`.
