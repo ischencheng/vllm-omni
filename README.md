@@ -74,3 +74,7 @@ Raw outputs behind the H100 numbers in the PR description.
 - `e2e-23210276c/` (1x H100, `s10_e2e_1226.py`): as `e2e-26a92553e/`, on a trial head with larger later blocks.
 - `unit-e559ba875/` (`u112_1226.py`): `unit-chunk-model.xml` and `-core.xml` on `e559ba875`, `-entry.xml` and `-l4.xml` on `f520019ca`, `unit-main-*.xml` on main.
   `entry-main-repeats/`: four more runs of `tests/entrypoints/openai_api/` on main.
+- `length-85f19dd31/` (1x H100, `s11_length1226.py`): 6 replies at each of 100, 150, 200, 300 and 450 requested words per profile, at c4, with audio and
+  transcripts. `length_table.py` / `.txt`: WER by length (`python3 length_table.py . asr.json`).
+- `e2e-85f19dd31/`, `unit-85f19dd31/`: the e2e case and the model, core and API-server units on `85f19dd31`, which has `e559ba875`'s code with two YAML
+  comments dropped, one docstring line and docs. Main's side is in `unit-e559ba875/`.
