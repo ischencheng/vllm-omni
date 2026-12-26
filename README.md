@@ -1,6 +1,11 @@
 # Evidence for vllm-project/vllm-omni#10518
 
-vLLM 0.35.0 (`vllm/vllm-openai:v0.35.0`), main `5e59ee8df` merged in.
+- `s22-serving-329d24389/` (1x H100, vLLM 0.36.0, main `41a7bb9b3` merged in, `s22_merged1226.py`): run 3 in the PR, on its head. Same
+  layout and arguments as `s21-serving-47a95e1f7/` below; `apply_debug_audio1226.py` is the bench-client edit for this main.
+- `u112-unit-329d24389/` (CPU, vLLM 0.36.0, `u112_1226.py --part bench`): the same test selection as `u111-unit-250499822/` on the head
+  (`unit-cm-bench.xml`) and on main `41a7bb9b3` (`unit-main-bench.xml`).
+
+The runs below are on vLLM 0.35.0 (`vllm/vllm-openai:v0.35.0`) with main `5e59ee8df` merged in.
 
 - `s21-serving-47a95e1f7/` (1x H100, `s21_chunk_metrics1224.py`): MiniCPM-o 4.5 duplex with `overlay.yaml`, Omni-DuplexEval, `soundtrack` mix,
   `unit_receipts`, on `47a95e1f7` (run 2 in the PR). `c8-warmup/` (8 sessions), then `c1/` (8) and `c8/` (16). Each has the bench result JSON with the
