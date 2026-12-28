@@ -1,8 +1,8 @@
 # Evidence for vllm-project/vllm-omni#10518
 
-- `s22-serving-329d24389/` (1x H100, vLLM 0.36.0, main `41a7bb9b3` merged in, `s22_merged1226.py`): run 3 in the PR, on its head. Same
+- `s22-serving-329d24389/` (1x H100, vLLM 0.36.0, main `41a7bb9b3` merged in, `s22_merged1226.py`): run 3 in the PR. The PR head only adds a dataset name to the doc. Same
   layout and arguments as `s21-serving-47a95e1f7/` below; `apply_debug_audio1226.py` is the bench-client edit for this main.
-- `u112-unit-329d24389/` (CPU, vLLM 0.36.0, `u112_1226.py --part bench`): the same test selection as `u111-unit-250499822/` on the head
+- `u112-unit-329d24389/` (CPU, vLLM 0.36.0, `u112_1226.py --part bench`): the same test selection as `u111-unit-250499822/` on `329d24389`
   (`unit-cm-bench.xml`) and on main `41a7bb9b3` (`unit-main-bench.xml`).
 
 The runs below are on vLLM 0.35.0 (`vllm/vllm-openai:v0.35.0`) with main `5e59ee8df` merged in.
