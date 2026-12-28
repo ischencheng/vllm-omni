@@ -1,0 +1,407 @@
+Installed 8 packages in 34ms
+........................................................................ [  9%]
+........................................................................ [ 19%]
+..............F......................................................... [ 29%]
+.........................FFFF.FFFF...................................... [ 39%]
+.................................sssss.sssss............................ [ 49%]
+........................................................................ [ 59%]
+........................................................................ [ 69%]
+........................................................................ [ 78%]
+........................................................................ [ 88%]
+......FFF............................................................... [ 98%]
+..........                                                               [100%]
+=================================== FAILURES ===================================
+E   ModuleNotFoundError: No module named 'torch'
+<trees>/main/vllm_omni/patch.py:12: ModuleNotFoundError: No module named 'torch'
+E   AssertionError: --- Native in-pod ROCm CI
+      Commands:set +e
+      marker="full_model and diffusion and rocm and MI325 and (cards_1 or cards_2)"
+      timeout --signal=TERM --kill-after=2m 165m \
+        pytest -s -v \
+        "tests/e2e/accuracy/wan22_i2v/test_wan22_i2v_video_similarity.py::test_wan22_i2v_diffusers_offline_generates_video" \
+        "tests/e2e/accuracy/wan22_i2v/test_wan22_i2v_video_similarity.py::test_wan22_i2v_online_serving_generates_video" \
+        "tests/e2e/accuracy/wan22_i2v/test_wan22_i2v_video_similarity.py::test_wan22_i2v_serving_matches_diffusers_video_similarity" \
+        -m "$marker" --run-level full_model \
+        --junitxml="$ROCM_WAN22_ACCURACY_2GPU_ARTIFACT_DIR/pytest.xml" \
+        2>&1 | tee "$ROCM_WAN22_ACCURACY_2GPU_ARTIFACT_DIR/pytest.log"
+      status=${PIPESTATUS[0]}
+      set -e
+      if [[ -d tests/e2e/accuracy/wan22_i2v/result ]]; then
+        mkdir -p "$ROCM_WAN22_ACCURACY_2GPU_ARTIFACT_DIR/result"
+        cp -a tests/e2e/accuracy/wan22_i2v/result/. \
+          "$ROCM_WAN22_ACCURACY_2GPU_ARTIFACT_DIR/result/"
+      fi
+      if [[ "$status" -eq 0 ]]; then
+        python -c 'import sys, xml.etree.ElementTree as ET
+      root = ET.parse(sys.argv[1]).getroot()
+      if root.tag not in {"testsuite", "testsuites"}:
+          raise SystemExit("Unexpected JUnit root")
+      suites = [root] if root.tag == "testsuite" else list(root.findall("testsuite"))
+      tests = sum(int(suite.attrib.get("tests", "0")) for suite in suites)
+      skipped = sum(int(suite.attrib.get("skipped", "0")) for suite in suites)
+      failures = sum(int(suite.attrib.get("failures", "0")) for suite in suites)
+      errors = sum(int(suite.attrib.get("errors", "0")) for suite in suites)
+      if tests != 3 or skipped != 0 or failures != 0 or errors != 0:
+          print("Expected exactly 3 executed Wan2.2 I2V accuracy tests; "
+                f"tests={tests}, skipped={skipped}, failures={failures}, errors={errors}", file=sys.stderr)
+          raise SystemExit(5)
+      ' "$ROCM_WAN22_ACCURACY_2GPU_ARTIFACT_DIR/pytest.xml"
+      fi
+      exit "$status"
+      
+      fake pytest status=1
+      
+    assert 0 == 1
+     +  where 0 = CompletedProcess(args=['bash', '.buildkite/amd/scripts/run-amd-test.sh'], returncode=0, stdout='--- Native in-pod ROCm...t(5)\n\' "$ROCM_WAN22_ACCURACY_2GPU_ARTIFACT_DIR/pytest.xml"\nfi\nexit "$status"\n\nfake pytest status=1\n', stderr='').returncode
+<trees>/main/tests/buildkite/test_amd_pipeline.py:5496: AssertionError: --- Native in-pod ROCm CI
+E   AssertionError: --- Native in-pod ROCm CI
+      Commands:set +e
+      timeout --signal=TERM --kill-after=2m 165m \
+        pytest -s -v tests/e2e/accuracy/test_hunyuan_image3_lora.py \
+        -m "full_model and diffusion and rocm and MI325 and cards_4" --run-level full_model \
+        --junitxml="$ROCM_HUNYUANIMAGE3_LORA_ARTIFACT_DIR/pytest.xml" \
+        2>&1 | tee "$ROCM_HUNYUANIMAGE3_LORA_ARTIFACT_DIR/pytest.log"
+      status=${PIPESTATUS[0]}
+      set -e
+      if [[ -d tests/e2e/accuracy/artifacts ]]; then
+        mkdir -p "$ROCM_HUNYUANIMAGE3_LORA_ARTIFACT_DIR/accuracy"
+        cp -a tests/e2e/accuracy/artifacts/. "$ROCM_HUNYUANIMAGE3_LORA_ARTIFACT_DIR/accuracy/"
+      fi
+      
+      if [[ "$status" -eq 0 ]]; then
+        python -c 'import sys, xml.etree.ElementTree as ET
+      root = ET.parse(sys.argv[1]).getroot()
+      if root.tag not in {"testsuite", "testsuites"}:
+          raise SystemExit("Unexpected JUnit root")
+      suites = [root] if root.tag == "testsuite" else list(root.findall("testsuite"))
+      tests = sum(int(suite.attrib.get("tests", "0")) for suite in suites)
+      skipped = sum(int(suite.attrib.get("skipped", "0")) for suite in suites)
+      failures = sum(int(suite.attrib.get("failures", "0")) for suite in suites)
+      errors = sum(int(suite.attrib.get("errors", "0")) for suite in suites)
+      if tests != 1 or skipped != 0 or failures != 0 or errors != 0:
+          print("Expected exactly 1 executed HunyuanImage3 LoRA accuracy tests; "
+                f"tests={tests}, skipped={skipped}, failures={failures}, errors={errors}", file=sys.stderr)
+          raise SystemExit(5)
+      ' "$ROCM_HUNYUANIMAGE3_LORA_ARTIFACT_DIR/pytest.xml"
+      fi
+      exit "$status"
+      
+      fake pytest status=1
+      
+    assert 0 == 1
+     +  where 0 = CompletedProcess(args=['bash', '.buildkite/amd/scripts/run-amd-test.sh'], returncode=0, stdout='--- Native in-pod ROCm...it(5)\n\' "$ROCM_HUNYUANIMAGE3_LORA_ARTIFACT_DIR/pytest.xml"\nfi\nexit "$status"\n\nfake pytest status=1\n', stderr='').returncode
+<trees>/main/tests/buildkite/test_amd_pipeline.py:5496: AssertionError: --- Native in-pod ROCm CI
+E   AssertionError: --- Native in-pod ROCm CI
+      Commands:set +e
+      nodes=(
+        "tests/e2e/accuracy/hunyuanvideo15_t2v/test_hunyuanvideo15_t2v_video_similarity.py::test_hunyuanvideo15_t2v_diffusers_offline_generates_video"
+        "tests/e2e/accuracy/hunyuanvideo15_t2v/test_hunyuanvideo15_t2v_video_similarity.py::test_hunyuanvideo15_t2v_online_serving_generates_video"
+        "tests/e2e/accuracy/hunyuanvideo15_t2v/test_hunyuanvideo15_t2v_video_similarity.py::test_hunyuanvideo15_t2v_serving_matches_offline_video_similarity"
+        "tests/e2e/accuracy/hunyuanvideo15_i2v/test_hunyuanvideo15_i2v_video_similarity.py::test_hunyuanvideo15_i2v_diffusers_offline_generates_video"
+        "tests/e2e/accuracy/hunyuanvideo15_i2v/test_hunyuanvideo15_i2v_video_similarity.py::test_hunyuanvideo15_i2v_online_serving_generates_video"
+        "tests/e2e/accuracy/hunyuanvideo15_i2v/test_hunyuanvideo15_i2v_video_similarity.py::test_hunyuanvideo15_i2v_serving_matches_offline_video_similarity"
+      )
+      timeout --signal=TERM --kill-after=2m 165m \
+        pytest -s -v "${nodes[@]}" \
+        -m "slow and diffusion and rocm and MI325 and cards_1" --run-level full_model \
+        --junitxml="$ROCM_HUNYUANVIDEO15_ACCURACY_ARTIFACT_DIR/pytest.xml" \
+        2>&1 | tee "$ROCM_HUNYUANVIDEO15_ACCURACY_ARTIFACT_DIR/pytest.log"
+      status=${PIPESTATUS[0]}
+      set -e
+      if [[ -d tests/e2e/accuracy/artifacts ]]; then
+        mkdir -p "$ROCM_HUNYUANVIDEO15_ACCURACY_ARTIFACT_DIR/accuracy"
+        cp -a tests/e2e/accuracy/artifacts/. "$ROCM_HUNYUANVIDEO15_ACCURACY_ARTIFACT_DIR/accuracy/"
+      fi
+      
+      if [[ "$status" -eq 0 ]]; then
+        python -c 'import sys, xml.etree.ElementTree as ET
+      root = ET.parse(sys.argv[1]).getroot()
+      if root.tag not in {"testsuite", "testsuites"}:
+          raise SystemExit("Unexpected JUnit root")
+      suites = [root] if root.tag == "testsuite" else list(root.findall("testsuite"))
+      tests = sum(int(suite.attrib.get("tests", "0")) for suite in suites)
+      skipped = sum(int(suite.attrib.get("skipped", "0")) for suite in suites)
+      failures = sum(int(suite.attrib.get("failures", "0")) for suite in suites)
+      errors = sum(int(suite.attrib.get("errors", "0")) for suite in suites)
+      if tests != 6 or skipped != 0 or failures != 0 or errors != 0:
+          print("Expected exactly 6 executed HunyuanVideo-1.5 video similarity tests; "
+                f"tests={tests}, skipped={skipped}, failures={failures}, errors={errors}", file=sys.stderr)
+          raise SystemExit(5)
+      ' "$ROCM_HUNYUANVIDEO15_ACCURACY_ARTIFACT_DIR/pytest.xml"
+      fi
+      exit "$status"
+      
+      fake pytest status=1
+      
+    assert 0 == 1
+     +  where 0 = CompletedProcess(args=['bash', '.buildkite/amd/scripts/run-amd-test.sh'], returncode=0, stdout='--- Native in-pod ROCm...\n\' "$ROCM_HUNYUANVIDEO15_ACCURACY_ARTIFACT_DIR/pytest.xml"\nfi\nexit "$status"\n\nfake pytest status=1\n', stderr='').returncode
+<trees>/main/tests/buildkite/test_amd_pipeline.py:5496: AssertionError: --- Native in-pod ROCm CI
+E   AssertionError: --- Native in-pod ROCm CI
+      Commands:set +e
+      node="tests/e2e/accuracy/minimax_h3/test_minimax_h3_timeline_guides.py::test_minimax_h3_timeline_guides_condition_frames_and_audio"
+      timeout --signal=TERM --kill-after=2m 165m \
+        pytest -s -v "$node" \
+        -m "full_model and diffusion and rocm and MI325 and cards_2" --run-level full_model \
+        --junitxml="$ROCM_MINIMAX_H3_TIMELINE_ARTIFACT_DIR/pytest.xml" \
+        2>&1 | tee "$ROCM_MINIMAX_H3_TIMELINE_ARTIFACT_DIR/pytest.log"
+      status=${PIPESTATUS[0]}
+      set -e
+      if [[ -d tests/e2e/accuracy/artifacts ]]; then
+        mkdir -p "$ROCM_MINIMAX_H3_TIMELINE_ARTIFACT_DIR/accuracy"
+        cp -a tests/e2e/accuracy/artifacts/. "$ROCM_MINIMAX_H3_TIMELINE_ARTIFACT_DIR/accuracy/"
+      fi
+      
+      if [[ "$status" -eq 0 ]]; then
+        python -c 'import sys, xml.etree.ElementTree as ET
+      root = ET.parse(sys.argv[1]).getroot()
+      if root.tag not in {"testsuite", "testsuites"}:
+          raise SystemExit("Unexpected JUnit root")
+      suites = [root] if root.tag == "testsuite" else list(root.findall("testsuite"))
+      tests = sum(int(suite.attrib.get("tests", "0")) for suite in suites)
+      skipped = sum(int(suite.attrib.get("skipped", "0")) for suite in suites)
+      failures = sum(int(suite.attrib.get("failures", "0")) for suite in suites)
+      errors = sum(int(suite.attrib.get("errors", "0")) for suite in suites)
+      if tests != 1 or skipped != 0 or failures != 0 or errors != 0:
+          print("Expected exactly 1 executed MiniMax-H3 timeline accuracy tests; "
+                f"tests={tests}, skipped={skipped}, failures={failures}, errors={errors}", file=sys.stderr)
+          raise SystemExit(5)
+      ' "$ROCM_MINIMAX_H3_TIMELINE_ARTIFACT_DIR/pytest.xml"
+      fi
+      exit "$status"
+      
+      fake pytest status=1
+      
+    assert 0 == 1
+     +  where 0 = CompletedProcess(args=['bash', '.buildkite/amd/scripts/run-amd-test.sh'], returncode=0, stdout='--- Native in-pod ROCm...t(5)\n\' "$ROCM_MINIMAX_H3_TIMELINE_ARTIFACT_DIR/pytest.xml"\nfi\nexit "$status"\n\nfake pytest status=1\n', stderr='').returncode
+<trees>/main/tests/buildkite/test_amd_pipeline.py:5496: AssertionError: --- Native in-pod ROCm CI
+E   AssertionError: --- Native in-pod ROCm CI
+      Commands:set +e
+      marker="full_model and diffusion and rocm and MI325 and (cards_1 or cards_2)"
+      timeout --signal=TERM --kill-after=2m 165m \
+        pytest -s -v \
+        "tests/e2e/accuracy/wan22_i2v/test_wan22_i2v_video_similarity.py::test_wan22_i2v_diffusers_offline_generates_video" \
+        "tests/e2e/accuracy/wan22_i2v/test_wan22_i2v_video_similarity.py::test_wan22_i2v_online_serving_generates_video" \
+        "tests/e2e/accuracy/wan22_i2v/test_wan22_i2v_video_similarity.py::test_wan22_i2v_serving_matches_diffusers_video_similarity" \
+        -m "$marker" --run-level full_model \
+        --junitxml="$ROCM_WAN22_ACCURACY_2GPU_ARTIFACT_DIR/pytest.xml" \
+        2>&1 | tee "$ROCM_WAN22_ACCURACY_2GPU_ARTIFACT_DIR/pytest.log"
+      status=${PIPESTATUS[0]}
+      set -e
+      if [[ -d tests/e2e/accuracy/wan22_i2v/result ]]; then
+        mkdir -p "$ROCM_WAN22_ACCURACY_2GPU_ARTIFACT_DIR/result"
+        cp -a tests/e2e/accuracy/wan22_i2v/result/. \
+          "$ROCM_WAN22_ACCURACY_2GPU_ARTIFACT_DIR/result/"
+      fi
+      if [[ "$status" -eq 0 ]]; then
+        python -c 'import sys, xml.etree.ElementTree as ET
+      root = ET.parse(sys.argv[1]).getroot()
+      if root.tag not in {"testsuite", "testsuites"}:
+          raise SystemExit("Unexpected JUnit root")
+      suites = [root] if root.tag == "testsuite" else list(root.findall("testsuite"))
+      tests = sum(int(suite.attrib.get("tests", "0")) for suite in suites)
+      skipped = sum(int(suite.attrib.get("skipped", "0")) for suite in suites)
+      failures = sum(int(suite.attrib.get("failures", "0")) for suite in suites)
+      errors = sum(int(suite.attrib.get("errors", "0")) for suite in suites)
+      if tests != 3 or skipped != 0 or failures != 0 or errors != 0:
+          print("Expected exactly 3 executed Wan2.2 I2V accuracy tests; "
+                f"tests={tests}, skipped={skipped}, failures={failures}, errors={errors}", file=sys.stderr)
+          raise SystemExit(5)
+      ' "$ROCM_WAN22_ACCURACY_2GPU_ARTIFACT_DIR/pytest.xml"
+      fi
+      exit "$status"
+      
+      Traceback (most recent call last):
+        File "<string>", line 2, in <module>
+        File "~/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/xml/etree/ElementTree.py", line 1204, in parse
+          tree.parse(source, parser)
+        File "~/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/xml/etree/ElementTree.py", line 558, in parse
+          source = open(source, "rb")
+                   ^^^^^^^^^^^^^^^^^^
+      FileNotFoundError: [Errno 2] No such file or directory: '<tmp>
+      
+    assert 1 == 124
+     +  where 1 = CompletedProcess(args=['bash', '.buildkite/amd/scripts/run-amd-test.sh'], returncode=1, stdout='--- Native in-pod <tmp>/pytest-20/test_promoted_nightly_accuracy36/artifacts/pytest.xml\'\n').returncode
+<trees>/main/tests/buildkite/test_amd_pipeline.py:5496: AssertionError: --- Native in-pod ROCm CI
+E   AssertionError: --- Native in-pod ROCm CI
+      Commands:set +e
+      timeout --signal=TERM --kill-after=2m 165m \
+        pytest -s -v tests/e2e/accuracy/test_hunyuan_image3_lora.py \
+        -m "full_model and diffusion and rocm and MI325 and cards_4" --run-level full_model \
+        --junitxml="$ROCM_HUNYUANIMAGE3_LORA_ARTIFACT_DIR/pytest.xml" \
+        2>&1 | tee "$ROCM_HUNYUANIMAGE3_LORA_ARTIFACT_DIR/pytest.log"
+      status=${PIPESTATUS[0]}
+      set -e
+      if [[ -d tests/e2e/accuracy/artifacts ]]; then
+        mkdir -p "$ROCM_HUNYUANIMAGE3_LORA_ARTIFACT_DIR/accuracy"
+        cp -a tests/e2e/accuracy/artifacts/. "$ROCM_HUNYUANIMAGE3_LORA_ARTIFACT_DIR/accuracy/"
+      fi
+      
+      if [[ "$status" -eq 0 ]]; then
+        python -c 'import sys, xml.etree.ElementTree as ET
+      root = ET.parse(sys.argv[1]).getroot()
+      if root.tag not in {"testsuite", "testsuites"}:
+          raise SystemExit("Unexpected JUnit root")
+      suites = [root] if root.tag == "testsuite" else list(root.findall("testsuite"))
+      tests = sum(int(suite.attrib.get("tests", "0")) for suite in suites)
+      skipped = sum(int(suite.attrib.get("skipped", "0")) for suite in suites)
+      failures = sum(int(suite.attrib.get("failures", "0")) for suite in suites)
+      errors = sum(int(suite.attrib.get("errors", "0")) for suite in suites)
+      if tests != 1 or skipped != 0 or failures != 0 or errors != 0:
+          print("Expected exactly 1 executed HunyuanImage3 LoRA accuracy tests; "
+                f"tests={tests}, skipped={skipped}, failures={failures}, errors={errors}", file=sys.stderr)
+          raise SystemExit(5)
+      ' "$ROCM_HUNYUANIMAGE3_LORA_ARTIFACT_DIR/pytest.xml"
+      fi
+      exit "$status"
+      
+      Traceback (most recent call last):
+        File "<string>", line 2, in <module>
+        File "~/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/xml/etree/ElementTree.py", line 1204, in parse
+          tree.parse(source, parser)
+        File "~/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/xml/etree/ElementTree.py", line 558, in parse
+          source = open(source, "rb")
+                   ^^^^^^^^^^^^^^^^^^
+      FileNotFoundError: [Errno 2] No such file or directory: '<tmp>
+      
+    assert 1 == 124
+     +  where 1 = CompletedProcess(args=['bash', '.buildkite/amd/scripts/run-amd-test.sh'], returncode=1, stdout='--- Native in-pod <tmp>/pytest-20/test_promoted_nightly_accuracy37/artifacts/pytest.xml\'\n').returncode
+<trees>/main/tests/buildkite/test_amd_pipeline.py:5496: AssertionError: --- Native in-pod ROCm CI
+E   AssertionError: --- Native in-pod ROCm CI
+      Commands:set +e
+      nodes=(
+        "tests/e2e/accuracy/hunyuanvideo15_t2v/test_hunyuanvideo15_t2v_video_similarity.py::test_hunyuanvideo15_t2v_diffusers_offline_generates_video"
+        "tests/e2e/accuracy/hunyuanvideo15_t2v/test_hunyuanvideo15_t2v_video_similarity.py::test_hunyuanvideo15_t2v_online_serving_generates_video"
+        "tests/e2e/accuracy/hunyuanvideo15_t2v/test_hunyuanvideo15_t2v_video_similarity.py::test_hunyuanvideo15_t2v_serving_matches_offline_video_similarity"
+        "tests/e2e/accuracy/hunyuanvideo15_i2v/test_hunyuanvideo15_i2v_video_similarity.py::test_hunyuanvideo15_i2v_diffusers_offline_generates_video"
+        "tests/e2e/accuracy/hunyuanvideo15_i2v/test_hunyuanvideo15_i2v_video_similarity.py::test_hunyuanvideo15_i2v_online_serving_generates_video"
+        "tests/e2e/accuracy/hunyuanvideo15_i2v/test_hunyuanvideo15_i2v_video_similarity.py::test_hunyuanvideo15_i2v_serving_matches_offline_video_similarity"
+      )
+      timeout --signal=TERM --kill-after=2m 165m \
+        pytest -s -v "${nodes[@]}" \
+        -m "slow and diffusion and rocm and MI325 and cards_1" --run-level full_model \
+        --junitxml="$ROCM_HUNYUANVIDEO15_ACCURACY_ARTIFACT_DIR/pytest.xml" \
+        2>&1 | tee "$ROCM_HUNYUANVIDEO15_ACCURACY_ARTIFACT_DIR/pytest.log"
+      status=${PIPESTATUS[0]}
+      set -e
+      if [[ -d tests/e2e/accuracy/artifacts ]]; then
+        mkdir -p "$ROCM_HUNYUANVIDEO15_ACCURACY_ARTIFACT_DIR/accuracy"
+        cp -a tests/e2e/accuracy/artifacts/. "$ROCM_HUNYUANVIDEO15_ACCURACY_ARTIFACT_DIR/accuracy/"
+      fi
+      
+      if [[ "$status" -eq 0 ]]; then
+        python -c 'import sys, xml.etree.ElementTree as ET
+      root = ET.parse(sys.argv[1]).getroot()
+      if root.tag not in {"testsuite", "testsuites"}:
+          raise SystemExit("Unexpected JUnit root")
+      suites = [root] if root.tag == "testsuite" else list(root.findall("testsuite"))
+      tests = sum(int(suite.attrib.get("tests", "0")) for suite in suites)
+      skipped = sum(int(suite.attrib.get("skipped", "0")) for suite in suites)
+      failures = sum(int(suite.attrib.get("failures", "0")) for suite in suites)
+      errors = sum(int(suite.attrib.get("errors", "0")) for suite in suites)
+      if tests != 6 or skipped != 0 or failures != 0 or errors != 0:
+          print("Expected exactly 6 executed HunyuanVideo-1.5 video similarity tests; "
+                f"tests={tests}, skipped={skipped}, failures={failures}, errors={errors}", file=sys.stderr)
+          raise SystemExit(5)
+      ' "$ROCM_HUNYUANVIDEO15_ACCURACY_ARTIFACT_DIR/pytest.xml"
+      fi
+      exit "$status"
+      
+      Traceback (most recent call last):
+        File "<string>", line 2, in <module>
+        File "~/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/xml/etree/ElementTree.py", line 1204, in parse
+          tree.parse(source, parser)
+        File "~/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/xml/etree/ElementTree.py", line 558, in parse
+          source = open(source, "rb")
+                   ^^^^^^^^^^^^^^^^^^
+      FileNotFoundError: [Errno 2] No such file or directory: '<tmp>
+      
+    assert 1 == 124
+     +  where 1 = CompletedProcess(args=['bash', '.buildkite/amd/scripts/run-amd-test.sh'], returncode=1, stdout='--- Native in-pod <tmp>/pytest-20/test_promoted_nightly_accuracy38/artifacts/pytest.xml\'\n').returncode
+<trees>/main/tests/buildkite/test_amd_pipeline.py:5496: AssertionError: --- Native in-pod ROCm CI
+E   AssertionError: --- Native in-pod ROCm CI
+      Commands:set +e
+      node="tests/e2e/accuracy/minimax_h3/test_minimax_h3_timeline_guides.py::test_minimax_h3_timeline_guides_condition_frames_and_audio"
+      timeout --signal=TERM --kill-after=2m 165m \
+        pytest -s -v "$node" \
+        -m "full_model and diffusion and rocm and MI325 and cards_2" --run-level full_model \
+        --junitxml="$ROCM_MINIMAX_H3_TIMELINE_ARTIFACT_DIR/pytest.xml" \
+        2>&1 | tee "$ROCM_MINIMAX_H3_TIMELINE_ARTIFACT_DIR/pytest.log"
+      status=${PIPESTATUS[0]}
+      set -e
+      if [[ -d tests/e2e/accuracy/artifacts ]]; then
+        mkdir -p "$ROCM_MINIMAX_H3_TIMELINE_ARTIFACT_DIR/accuracy"
+        cp -a tests/e2e/accuracy/artifacts/. "$ROCM_MINIMAX_H3_TIMELINE_ARTIFACT_DIR/accuracy/"
+      fi
+      
+      if [[ "$status" -eq 0 ]]; then
+        python -c 'import sys, xml.etree.ElementTree as ET
+      root = ET.parse(sys.argv[1]).getroot()
+      if root.tag not in {"testsuite", "testsuites"}:
+          raise SystemExit("Unexpected JUnit root")
+      suites = [root] if root.tag == "testsuite" else list(root.findall("testsuite"))
+      tests = sum(int(suite.attrib.get("tests", "0")) for suite in suites)
+      skipped = sum(int(suite.attrib.get("skipped", "0")) for suite in suites)
+      failures = sum(int(suite.attrib.get("failures", "0")) for suite in suites)
+      errors = sum(int(suite.attrib.get("errors", "0")) for suite in suites)
+      if tests != 1 or skipped != 0 or failures != 0 or errors != 0:
+          print("Expected exactly 1 executed MiniMax-H3 timeline accuracy tests; "
+                f"tests={tests}, skipped={skipped}, failures={failures}, errors={errors}", file=sys.stderr)
+          raise SystemExit(5)
+      ' "$ROCM_MINIMAX_H3_TIMELINE_ARTIFACT_DIR/pytest.xml"
+      fi
+      exit "$status"
+      
+      Traceback (most recent call last):
+        File "<string>", line 2, in <module>
+        File "~/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/xml/etree/ElementTree.py", line 1204, in parse
+          tree.parse(source, parser)
+        File "~/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/xml/etree/ElementTree.py", line 558, in parse
+          source = open(source, "rb")
+                   ^^^^^^^^^^^^^^^^^^
+      FileNotFoundError: [Errno 2] No such file or directory: '<tmp>
+      
+    assert 1 == 124
+     +  where 1 = CompletedProcess(args=['bash', '.buildkite/amd/scripts/run-amd-test.sh'], returncode=1, stdout='--- Native in-pod <tmp>/pytest-20/test_promoted_nightly_accuracy39/artifacts/pytest.xml\'\n').returncode
+<trees>/main/tests/buildkite/test_amd_pipeline.py:5496: AssertionError: --- Native in-pod ROCm CI
+E   AssertionError: bash: line 2: timeout: command not found
+      
+    assert 127 == 0
+     +  where 127 = CompletedProcess(args=['/bin/sh', '-e', '-c', "bash -e <<'BASH'\nmkdir -p tests/e2e/online_serving/results/minicpmo_du...ts/minicpmo_duplex/junit.xml\nBASH\n"], returncode=127, stdout='', stderr='bash: line 2: timeout: command not found\n').returncode
+<trees>/main/tests/buildkite/test_upload_pipeline.py:773: AssertionError: bash: line 2: timeout: command not found
+E   AssertionError: bash: line 2: timeout: command not found
+      
+    assert 127 == 1
+     +  where 127 = CompletedProcess(args=['/bin/sh', '-e', '-c', "bash -e <<'BASH'\nmkdir -p tests/e2e/online_serving/results/minicpmo_du...ts/minicpmo_duplex/junit.xml\nBASH\n"], returncode=127, stdout='', stderr='bash: line 2: timeout: command not found\n').returncode
+<trees>/main/tests/buildkite/test_upload_pipeline.py:773: AssertionError: bash: line 2: timeout: command not found
+E   AssertionError: bash: line 2: timeout: command not found
+      
+    assert 127 == 124
+     +  where 127 = CompletedProcess(args=['/bin/sh', '-e', '-c', "bash -e <<'BASH'\nmkdir -p tests/e2e/online_serving/results/minicpmo_du...ts/minicpmo_duplex/junit.xml\nBASH\n"], returncode=127, stdout='', stderr='bash: line 2: timeout: command not found\n').returncode
+<trees>/main/tests/buildkite/test_upload_pipeline.py:773: AssertionError: bash: line 2: timeout: command not found
+=============================== warnings summary ===============================
+../../../../../../../..~/.cache/uv/archive-v0/5585cgct-Gu2lDeUoUMyL/lib/python3.12/site-packages/_pytest/config/__init__.py:1636
+  ~/.cache/uv/archive-v0/5585cgct-Gu2lDeUoUMyL/lib/python3.12/site-packages/_pytest/config/__init__.py:1636: PytestConfigWarning: Unknown config option: asyncio_mode
+  
+    self._warn_or_fail_if_strict(f"Unknown config option: {key}\n")
+
+tests/buildkite/test_amd_pipeline.py::test_hunyuan_rocm_reliability_disables_expert_parallel
+  <trees>/main/vllm_omni/__init__.py:22: RuntimeWarning: Failed to import version from _version.py: No module named 'vllm_omni._version'
+  This typically happens in development mode before building.
+  Using fallback version 'dev'.
+    from .version import __version__, __version_tuple__  # isort:skip # noqa: F401
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/buildkite/test_amd_pipeline.py::test_hunyuan_rocm_reliability_disables_expert_parallel
+FAILED tests/buildkite/test_amd_pipeline.py::test_promoted_nightly_accuracy_doc_execution_guard[pytest-failure-Wan2.2 I2V Accuracy 2 GPU-3-Wan2.2 I2V accuracy-ROCM_WAN22_ACCURACY_2GPU_ARTIFACT_DIR]
+FAILED tests/buildkite/test_amd_pipeline.py::test_promoted_nightly_accuracy_doc_execution_guard[pytest-failure-HunyuanImage3 LoRA Accuracy-1-HunyuanImage3 LoRA accuracy-ROCM_HUNYUANIMAGE3_LORA_ARTIFACT_DIR]
+FAILED tests/buildkite/test_amd_pipeline.py::test_promoted_nightly_accuracy_doc_execution_guard[pytest-failure-HunyuanVideo-1.5 Video Similarity-6-HunyuanVideo-1.5 video similarity-ROCM_HUNYUANVIDEO15_ACCURACY_ARTIFACT_DIR]
+FAILED tests/buildkite/test_amd_pipeline.py::test_promoted_nightly_accuracy_doc_execution_guard[pytest-failure-MiniMax-H3 Timeline Guide Accuracy-1-MiniMax-H3 timeline accuracy-ROCM_MINIMAX_H3_TIMELINE_ARTIFACT_DIR]
+FAILED tests/buildkite/test_amd_pipeline.py::test_promoted_nightly_accuracy_doc_execution_guard[timeout-Wan2.2 I2V Accuracy 2 GPU-3-Wan2.2 I2V accuracy-ROCM_WAN22_ACCURACY_2GPU_ARTIFACT_DIR]
+FAILED tests/buildkite/test_amd_pipeline.py::test_promoted_nightly_accuracy_doc_execution_guard[timeout-HunyuanImage3 LoRA Accuracy-1-HunyuanImage3 LoRA accuracy-ROCM_HUNYUANIMAGE3_LORA_ARTIFACT_DIR]
+FAILED tests/buildkite/test_amd_pipeline.py::test_promoted_nightly_accuracy_doc_execution_guard[timeout-HunyuanVideo-1.5 Video Similarity-6-HunyuanVideo-1.5 video similarity-ROCM_HUNYUANVIDEO15_ACCURACY_ARTIFACT_DIR]
+FAILED tests/buildkite/test_amd_pipeline.py::test_promoted_nightly_accuracy_doc_execution_guard[timeout-MiniMax-H3 Timeline Guide Accuracy-1-MiniMax-H3 timeline accuracy-ROCM_MINIMAX_H3_TIMELINE_ARTIFACT_DIR]
+FAILED tests/buildkite/test_upload_pipeline.py::test_minicpmo_duplex_command_runs_from_sh_and_preserves_pytest_status[0]
+FAILED tests/buildkite/test_upload_pipeline.py::test_minicpmo_duplex_command_runs_from_sh_and_preserves_pytest_status[1]
+FAILED tests/buildkite/test_upload_pipeline.py::test_minicpmo_duplex_command_runs_from_sh_and_preserves_pytest_status[124]
+12 failed, 708 passed, 10 skipped, 2 warnings in 288.66s (0:04:48)
