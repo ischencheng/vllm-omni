@@ -105,3 +105,15 @@ Raw outputs behind the H100 numbers in the PR description.
 
 - `head-a59c8760e/ab/` (1x H100, `s13_base_ab1228.py --order main-turn,turn,chunked`): one container of `head-47aa68abc/ab/` on this head and this main. `table.txt` has the table.
 - `head-a59c8760e/unit/` (`u125_1228.py`): `model` (with the MiniCPM-o 5.5 tests), `core`, `entry` and `engine` on the head and on main, `l4` on 1x L4.
+
+## 2026-12-28: head `86e9096a6` (two commits on `a59c8760e`: the Talker's token count over all blocks, and token lists copied only when a block goes out)
+
+`f7ae3347f` is the same code; the head only adds a method to a test double.
+
+- `head-86e9096a6/ab/` (1x H100, on `f7ae3347f`): as `head-a59c8760e/ab/`, arms in the opposite order.
+- `head-86e9096a6/metrics/` (1x H100, `s15_metrics1228.py`, on `f7ae3347f`): `num_tokens_out` of the Talker against its audio on 12 replies, on the default profile, the
+  chunked one, and the chunked one with the terminal update held back 1.5 s so it finds a parked Talker (`probe_s6k/`). `metrics.json` has the rows.
+- `head-86e9096a6/default-profile/` (1x H100, `s16_default1228.py`): `minicpmo_4_5_turn.yaml` on main `5e688bbaa` and on the head, servers alternating twice.
+- `head-86e9096a6/bridge-cost/` (CPU, on `f7ae3347f`): as `head-83e72c259/bridge-cost/`.
+- `head-86e9096a6/unit/`: `new-tests-head` runs the two changed engine test files, `undo-*` the same with one fix undone (`u127_guard1228.py`), `engine` and `unit-chunk-core`
+  are on the head, `unit-*-model`, `-entry`, `-route`, `-l4` on `f7ae3347f`. Main `5e688bbaa`'s side of the others is in `head-a59c8760e/unit/`.

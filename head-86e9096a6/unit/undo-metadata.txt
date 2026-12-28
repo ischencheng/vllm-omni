@@ -1,0 +1,53 @@
+Running 117 items in this shard
+......FF................................................................ [ 61%]
+.............................................                            [100%]
+=================================== FAILURES ===================================
+E   AssertionError: assert False
+     +  where False = _forwards_partial_outputs(0, OrchestratorRequestState(request_id='req-partial', prompt=None, sampling_params_list=[SamplingParams(n=1, presence_pen...fer_id=None, upstream_first_audio=False, pending_upstream_first_audio=None, pending_first_audio_outputs=[], trace=None))
+     +    where _forwards_partial_outputs = <vllm_omni.engine.orchestrator.Orchestrator object at 0x2b1437968910>._forwards_partial_outputs
+     +    and   OrchestratorRequestState(request_id='req-partial', prompt=None, sampling_params_list=[SamplingParams(n=1, presence_pen...fer_id=None, upstream_first_audio=False, pending_upstream_first_audio=None, pending_first_audio_outputs=[], trace=None) = _partial_handoff_request(<vllm_omni.engine.orchestrator.Orchestrator object at 0x2b1437968910>)
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_partial_handoff_needs_an_opted_in_bridge_and_a_streamed_stage
+/opt/vllm-omni/tests/engine/test_orchestrator_stage_input_bridge.py:430: AssertionError: assert False
+E   assert [] == [True, True, True, True]
+      
+      Right contains 4 more items, first extra item: True
+      Use -v to get more diff
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_partial_handoff_forwards_each_output_resumably_then_ends_the_request
+/opt/vllm-omni/tests/engine/test_orchestrator_stage_input_bridge.py:457: assert [] == [True, True, True, True]
+=============================== warnings summary ===============================
+<frozen importlib._bootstrap>:496
+  <frozen importlib._bootstrap>:496: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+
+<frozen importlib._bootstrap>:496
+  <frozen importlib._bootstrap>:496: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120: DeprecationWarning: cutlass.utils.smem_allocator.get_smem_capacity_in_bytes is deprecated; use cutlass.memory.get_smem_capacity_in_bytes instead. It will be removed in a future release.
+    _SMEM_CAPACITY_BYTES = cutlass.utils.get_smem_capacity_in_bytes("sm_100")
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55
+../../usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55
+  /usr/local/lib/python3.14/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+=========================== short test summary info ============================
+FAILED tests/engine/test_orchestrator_stage_input_bridge.py::test_partial_handoff_needs_an_opted_in_bridge_and_a_streamed_stage
+FAILED tests/engine/test_orchestrator_stage_input_bridge.py::test_partial_handoff_forwards_each_output_resumably_then_ends_the_request
+2 failed, 115 passed, 9 warnings in 6.41s
