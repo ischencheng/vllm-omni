@@ -55,3 +55,5 @@ in) only adds the bound for a request with assistant text after `<|tts_bos|>`.
 - `sched-unit-l4-395c88942/` (1x L4, `u10_sched_main1215.py`): `unit-red-main.xml` runs the reply-bound tests on main
   with only `handoff.py` and the test file copied in, `unit-green-fix.xml` on the branch; `unit-fix.xml` /
   `unit-main.xml` run the scheduler test file and the turn, duplex and bridge tests on the branch and main.
+- `sched-unit-l4-trial-merge-4a2e7c144/` (1x L4, vLLM 0.36.0, `u120_1228.py`): seven scheduler test files and the duplex window-wiring one on `395c88942` merged with main `4a2e7c144`
+  (`unit-prefix-l4.xml`) and on that main (`unit-main-l4.xml`).
