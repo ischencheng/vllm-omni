@@ -163,3 +163,4 @@ that declare `supports_speak_open_stats` (MiniCPM-o 4.5), and reports its `submi
   `offline/s23_s24_check.txt` and `offline/s25_check.txt`: `s15_check.py` on them (head, span-based tree `9ab342dbd`).
 - `offline/main1226_rule.py` / `.txt`: what the server key would read under main's rule since #12339, on the two nightly-case runs recorded before it.
   Run: `python3 offline/main1226_rule.py <checkout at dca7ef3bc> <level dir>...` (needs `offline_a7a8_head.py` next to it).
+- `u120-trial-merge-4a2e7c144/` (CPU, `u120_1228.py`): the suites of `u112-unit-cc28f4f2a/` on `12605fd4e` merged with main `4a2e7c144` (`unit-ttfp-*.xml`) and on that main.
