@@ -164,3 +164,6 @@ that declare `supports_speak_open_stats` (MiniCPM-o 4.5), and reports its `submi
 - `offline/main1226_rule.py` / `.txt`: what the server key would read under main's rule since #12339, on the two nightly-case runs recorded before it.
   Run: `python3 offline/main1226_rule.py <checkout at dca7ef3bc> <level dir>...` (needs `offline_a7a8_head.py` next to it).
 - `u120-trial-merge-4a2e7c144/` (CPU, `u120_1228.py`): the suites of `u112-unit-cc28f4f2a/` on `12605fd4e` merged with main `4a2e7c144` (`unit-ttfp-*.xml`) and on that main.
+- `s26-serving-97901a09a/` (1x H100, vLLM 0.36.0, `s22_merged1226.py --what ttfp --phases br@8:24`): the c8 run of `s23-serving-cc28f4f2a/` on the PR head, main
+  `5e688bbaa` merged in (MiniCPM-o 5.5, #12930). `offline/s26_three_keys.txt`: the three TTFP keys on its replies.
+- `u125-unit-97901a09a/` (CPU, `u125_1228.py`): the suites of `u112-unit-cc28f4f2a/` plus the MiniCPM-o 5.5 tests on the head and on main `5e688bbaa`.
