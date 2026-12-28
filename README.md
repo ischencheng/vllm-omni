@@ -78,3 +78,11 @@ Raw outputs behind the H100 numbers in the PR description.
   transcripts. `length_table.py` / `.txt`: WER by length (`python3 length_table.py . asr.json`).
 - `e2e-85f19dd31/`, `unit-85f19dd31/`: the e2e case and the model, core and API-server units on `85f19dd31`, which has `e559ba875`'s code with two YAML
   comments dropped, one docstring line and docs. Main's side is in `unit-e559ba875/`.
+
+## 2026-12-28: head `83e72c259` (main `4a2e7c144` merged in), vLLM 0.36.0. Main doesn't touch the AR engine, the schedulers or MiniCPM-o since `41a7bb9b3`.
+
+- `head-83e72c259/unit/` (`u120_1228.py`): the suites in the PR and `tests/buildkite/` on the head (`unit-chunk-*.xml`) and on main (`unit-main-*.xml`);
+  `l4` is 1x L4, the rest CPU.
+- `head-83e72c259/e2e/` (1x H100, `s12_e2e_1228.py`): `test_text_to_audio_turn_chunked` with the CUDA weekly job's selection, full log and junit XML.
+  `ci-selection.txt`: what the CUDA weekly, CUDA nightly, AMD nightly and NPU nightly jobs select from the file, on the branch and on main.
+- `head-83e72c259/bridge-cost/` (CPU, `u121_bridge_cost1228.py`): time of one `llm2tts_chunked` call by prompt length, one call per Thinker output of a 160-token reply.
