@@ -1,0 +1,57 @@
+Mon Dec 28 11:18:28 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 620.70.10              KMD Version: 620.70.10     CUDA UMD Version: 13.5     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H100 80GB HBM3          On  |   00000008:00:00.0 Off |                    0 |
+| N/A   28C    P0             72W /  700W |       4MiB /  81559MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+Loading weights:   0%|          | 0/479 [00:00<?, ?it/s]
+Loading weights:  16%|█▌        | 75/479 [00:00<00:00, 728.44it/s]
+Loading weights:  36%|███▌      | 171/479 [00:00<00:00, 810.81it/s]
+Loading weights: 100%|██████████| 479/479 [00:00<00:00, 1774.37it/s]
+[main-turn-r1] ready=True after 366s
+[transformers] Using custom `forced_decoder_ids` from the (generation) config. This is deprecated in favor of the `task` and `language` flags/config options.
+[transformers] Passing `generation_config` together with generation-related arguments=({'suppress_tokens', 'begin_suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+[transformers] You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[transformers] Whisper did not predict an ending timestamp, which can happen if audio is cut off in the middle of a word. Also make sure WhisperTimeStampLogitsProcessor was used during generation.
+[transformers] Whisper did not predict an ending timestamp, which can happen if audio is cut off in the middle of a word. Also make sure WhisperTimeStampLogitsProcessor was used during generation.
+[main-turn-r1] c1 n=16 bad=0 wer=0.2145 audio_s=328.5 underrun_max=0.000 ttfa={'short': [0.152, 0.098, 0.088, 0.151], 'medium': [0.418, 0.462, 0.369, 0.397, 0.71, 0.516, 0.524, 0.416], 'long': [0.928, 1.217, 0.81, 1.232], 'essay': []}
+[main-turn-r1] c4 n=24 bad=0 wer=2.0347 audio_s=502.4 underrun_max=0.000 ttfa={'short': [0.422, 0.207, 0.241, 0.365, 0.212, 0.336, 0.365, 0.298], 'medium': [0.663, 0.771, 0.635, 0.705, 0.941, 0.713, 0.77, 0.692], 'long': [1.218, 1.293, 1.119, 1.444, 1.306, 1.619, 1.114, 1.465], 'essay': []}
+[main-turn-r1] c8 n=24 bad=0 wer=12.1114 audio_s=505.1 underrun_max=0.000 ttfa={'short': [0.384, 0.397, 0.191, 0.298, 0.458, 0.409, 0.303, 0.377], 'medium': [0.636, 0.813, 0.604, 0.758, 1.082, 0.748, 0.822, 0.763], 'long': [1.564, 1.706, 1.159, 1.576, 1.419, 1.452, 1.175, 1.543], 'essay': []}
+[main-turn-r1] long n=2 bad=0 wer=0.9031 audio_s=164.0 underrun_max=0.000 ttfa={'short': [], 'medium': [], 'long': [], 'essay': [8.102, 7.644]}
+[main-turn-r1] nostream n=4 bad=0 wer=0.0134 audio_s=59.2 underrun_max=0.000 ttfa={'short': [-1, -1], 'medium': [-1], 'long': [-1], 'essay': []}
+[main-turn-r1] log hits: []
+[turn-r1] ready=True after 222s
+[transformers] Whisper did not predict an ending timestamp, which can happen if audio is cut off in the middle of a word. Also make sure WhisperTimeStampLogitsProcessor was used during generation.
+[transformers] Whisper did not predict an ending timestamp, which can happen if audio is cut off in the middle of a word. Also make sure WhisperTimeStampLogitsProcessor was used during generation.
+[turn-r1] c1 n=16 bad=0 wer=0.2145 audio_s=328.5 underrun_max=0.000 ttfa={'short': [0.167, 0.11, 0.093, 0.153], 'medium': [0.42, 0.472, 0.374, 0.394, 0.715, 0.515, 0.513, 0.411], 'long': [0.924, 1.224, 0.822, 1.254], 'essay': []}
+[turn-r1] c4 n=24 bad=0 wer=0.8039 audio_s=496.1 underrun_max=0.000 ttfa={'short': [0.411, 0.191, 0.234, 0.379, 0.277, 0.172, 0.394, 0.389], 'medium': [0.663, 0.779, 0.629, 0.661, 1.005, 0.691, 0.871, 0.586], 'long': [1.22, 1.37, 1.119, 1.386, 1.212, 1.443, 1.199, 1.474], 'essay': []}
+[turn-r1] c8 n=24 bad=0 wer=30.6937 audio_s=574.5 underrun_max=0.000 ttfa={'short': [0.399, 0.377, 0.187, 0.377, 0.442, 0.398, 0.238, 0.415], 'medium': [0.657, 0.649, 0.638, 0.791, 1.066, 0.803, 0.868, 0.717], 'long': [1.344, 1.712, 1.088, 1.526, 1.266, 1.474, 1.326, 1.514], 'essay': []}
+[turn-r1] long n=2 bad=0 wer=0.9000 audio_s=164.0 underrun_max=0.000 ttfa={'short': [], 'medium': [], 'long': [], 'essay': [8.092, 7.667]}
+[turn-r1] nostream n=4 bad=0 wer=0.0134 audio_s=59.2 underrun_max=0.000 ttfa={'short': [-1, -1], 'medium': [-1], 'long': [-1], 'essay': []}
+[turn-r1] log hits: []
+[chunked-r1] ready=True after 243s
+[transformers] Whisper did not predict an ending timestamp, which can happen if audio is cut off in the middle of a word. Also make sure WhisperTimeStampLogitsProcessor was used during generation.
+[transformers] Whisper did not predict an ending timestamp, which can happen if audio is cut off in the middle of a word. Also make sure WhisperTimeStampLogitsProcessor was used during generation.
+[transformers] Whisper did not predict an ending timestamp, which can happen if audio is cut off in the middle of a word. Also make sure WhisperTimeStampLogitsProcessor was used during generation.
+[chunked-r1] c1 n=16 bad=0 wer=0.0189 audio_s=323.0 underrun_max=0.000 ttfa={'short': [0.148, 0.107, 0.097, 0.151], 'medium': [0.219, 0.21, 0.219, 0.215, 0.204, 0.211, 0.219, 0.219], 'long': [0.216, 0.218, 0.201, 0.224], 'essay': []}
+[chunked-r1] c4 n=24 bad=0 wer=18.6388 audio_s=518.9 underrun_max=0.000 ttfa={'short': [0.332, 0.198, 0.216, 0.344, 0.349, 0.353, 0.393, 0.276], 'medium': [0.334, 0.415, 0.398, 0.406, 0.372, 0.403, 0.452, 0.436], 'long': [0.355, 0.433, 0.398, 0.436, 0.433, 0.448, 0.391, 0.439], 'essay': []}
+[chunked-r1] c8 n=24 bad=0 wer=9.3975 audio_s=518.1 underrun_max=0.000 ttfa={'short': [0.357, 0.366, 0.195, 0.391, 0.482, 0.38, 0.403, 0.492], 'medium': [0.361, 0.349, 0.352, 0.416, 0.345, 0.385, 0.329, 0.449], 'long': [0.371, 0.37, 0.31, 0.498, 0.37, 0.449, 0.404, 0.473], 'essay': []}
+[chunked-r1] long n=2 bad=0 wer=0.7299 audio_s=241.7 underrun_max=0.000 ttfa={'short': [], 'medium': [], 'long': [], 'essay': [0.202, 0.23]}
+[chunked-r1] nostream n=4 bad=0 wer=0.0134 audio_s=59.2 underrun_max=0.000 ttfa={'short': [-1, -1], 'medium': [-1], 'long': [-1], 'essay': []}
+[chunked-r1] log hits: ['\x1b[0;36m(APIServer pid=1886)\x1b[0;0m \x1b[33mWARNING\x1b[0m \x1b[90m12-28 11:39:03\x1b[0m \x1b[90m[minicpmo_4_5_omni.py:1835]\x1b[0m MiniCPM-o turn-chunked handoff: req=chatcmpl-8b4e7073c14b3cd3-a8654281 outgrew the Talker context; the text past it is not spoken', '\x1b[0;36m(APIServer pid=1886)\x1b[0;0m \x1b[33mWARNING\x1b[0m \x1b[90m12-28 11:39:14\x1b[0m \x1b[90m[minicpmo_4_5_omni.py:1835]\x1b[0m MiniCPM-o turn-chunked handoff: req=chatcmpl-96f2481c2ebb1138-8ffee0f8 outgrew the Talker context; the text past it is not spoken']

@@ -100,3 +100,8 @@ Raw outputs behind the H100 numbers in the PR description.
   Talker) and each scheduler's requests and KV use; `disconnect.json` has the summary.
 - `head-47aa68abc/unit/` (`u123_1228.py`): `engine` is `tests/engine/` without `duplex/`, `route` every other test that drives the orchestrator; `-model`, `-core` and `-entry`
   as in `head-83e72c259/unit/`, which has main's side of them.
+
+## 2026-12-28: head `a59c8760e` (main `5e688bbaa` merged in, which has MiniCPM-o 5.5, #12930)
+
+- `head-a59c8760e/ab/` (1x H100, `s13_base_ab1228.py --order main-turn,turn,chunked`): one container of `head-47aa68abc/ab/` on this head and this main. `table.txt` has the table.
+- `head-a59c8760e/unit/` (`u125_1228.py`): `model` (with the MiniCPM-o 5.5 tests), `core`, `entry` and `engine` on the head and on main, `l4` on 1x L4.
