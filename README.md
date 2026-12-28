@@ -57,3 +57,4 @@ in) only adds the bound for a request with assistant text after `<|tts_bos|>`.
   `unit-main.xml` run the scheduler test file and the turn, duplex and bridge tests on the branch and main.
 - `sched-unit-l4-trial-merge-4a2e7c144/` (1x L4, vLLM 0.36.0, `u120_1228.py`): seven scheduler test files and the duplex window-wiring one on `395c88942` merged with main `4a2e7c144`
   (`unit-prefix-l4.xml`) and on that main (`unit-main-l4.xml`).
+- `sched-unit-l4-trial-merge-5e688bbaa/` (1x L4, `u125_1228.py`): the same on main `5e688bbaa`, which has MiniCPM-o 5.5 (#12930).
