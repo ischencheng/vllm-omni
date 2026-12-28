@@ -117,3 +117,14 @@ Raw outputs behind the H100 numbers in the PR description.
 - `head-86e9096a6/bridge-cost/` (CPU, on `f7ae3347f`): as `head-83e72c259/bridge-cost/`.
 - `head-86e9096a6/unit/`: `new-tests-head` runs the two changed engine test files, `undo-*` the same with one fix undone (`u127_guard1228.py`), `engine` and `unit-chunk-core`
   are on the head, `unit-*-model`, `-entry`, `-route`, `-l4` on `f7ae3347f`. Main `5e688bbaa`'s side of the others is in `head-a59c8760e/unit/`.
+
+## 2026-12-28: head `f64f951f0` (one commit on `86e9096a6`: the Talker timed from its first block, blocks without the token lists, the e2e order check)
+
+- `head-f64f951f0/ab/` (1x H100, `s13_base_ab1228.py`): two containers in opposite orders, main `5e688bbaa` with `minicpmo_4_5_turn.yaml` (`main-turn`) and this head with
+  both profiles. `table.txt` (`body_1228.py`) has first audio, `stage_table.txt` (`stage_table.py`) the per-stage times, `asr.json` / `asr_table.txt` the Whisper
+  large-v3-turbo transcripts and WER, `block_end_errors.txt` the repeated or dropped phrases.
+- `head-f64f951f0/load/` (1x H100, `s8_queue1226.py --arms main/turn,main/chunked --loads 12,16,24,32,64`): as `queue-e559ba875/`. `main` in the names is the driver's label
+  for the tree under test, this head.
+- `head-f64f951f0/zh/` (1x H100, `s17_zh1228.py`): 8 Chinese prompts at c1 and 8 at c4 on both profiles, with audio and transcripts.
+- `head-f64f951f0/e2e/` (1x H100, `s18_e2e_1228.py`), `unit/` (`u125_1228.py`, main's side in `head-a59c8760e/unit/` and `head-86e9096a6/unit/unit-main-route.xml`),
+  `bridge-cost/`: as in the directories above.

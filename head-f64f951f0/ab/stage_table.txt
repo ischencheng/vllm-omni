@@ -1,0 +1,52 @@
+
+c1 medium, n=16 per column
+| | main-turn | turn | chunked |
+| --- | --- | --- | --- |
+| reply tokens | 52 / 93 | 52 / 93 | 52 / 93 |
+| audio (s) | 15.6 / 29.1 | 15.6 / 29.1 | 16.8 / 27.7 |
+| Talker tokens (`num_tokens_out`) | 388 / 725 | 388 / 725 | 421 / 700 |
+| first text (ms) | 25 / 37 | 25 / 33 | 26 / 32 |
+| first audio (ms) | 420 / 720 | 421 / 718 | 214 / 234 |
+| Thinker, stage 0 (ms) | 343 / 638 | 342 / 636 | 364 / 694 |
+| Talker, stage 1 (ms) | 510 / 900 | 501 / 895 | 771 / 1466 |
+| Code2Wav, stage 2 (ms) | 865 / 1567 | 856 / 1558 | 977 / 1576 (1 missing) |
+| end to end (ms) | 879 / 1580 | 869 / 1568 | 899 / 1589 |
+
+c1 long, n=8 per column
+| | main-turn | turn | chunked |
+| --- | --- | --- | --- |
+| reply tokens | 146 / 175 | 146 / 175 | 146 / 175 |
+| audio (s) | 42.6 / 50.4 | 42.6 / 50.4 | 43.9 / 47.9 |
+| Talker tokens (`num_tokens_out`) | 1064 / 1257 | 1064 / 1257 | 1110 / 1211 |
+| first text (ms) | 25 / 34 | 23 / 34 | 25 / 33 |
+| first audio (ms) | 1005 / 1250 | 995 / 1249 | 209 / 238 |
+| Thinker, stage 0 (ms) | 932 / 1166 | 927 / 1168 | 1027 / 1279 |
+| Talker, stage 1 (ms) | 1330 / 1652 | 1280 / 1650 | 2317 / 2600 |
+| Code2Wav, stage 2 (ms) | 2379 / 2844 | 2320 / 2841 | 2426 / 2726 |
+| end to end (ms) | 2393 / 2858 | 2332 / 2853 | 2439 / 2740 |
+
+c8 medium, n=16 per column
+| | main-turn | turn | chunked |
+| --- | --- | --- | --- |
+| reply tokens | 53 / 99 | 53 / 82 | 53 / 85 |
+| audio (s) | 18.2 / 27.2 | 16.2 / 24.9 | 16.6 / 24.6 |
+| Talker tokens (`num_tokens_out`) | 452 / 679 | 403 / 620 | 417 / 620 |
+| first text (ms) | 36 / 78 | 37 / 77 | 36 / 80 |
+| first audio (ms) | 774 / 1078 | 729 / 1011 | 389 / 504 |
+| Thinker, stage 0 (ms) | 435 / 805 | 417 / 673 | 444 / 628 |
+| Talker, stage 1 (ms) | 1811 / 2440 | 1711 / 2316 | 2366 / 3321 |
+| Code2Wav, stage 2 (ms) | 2314 / 3343 | 2182 / 3062 | 2532 / 3481 |
+| end to end (ms) | 2333 / 3359 | 2211 / 3086 | 2544 / 3504 |
+
+c8 long, n=16 per column
+| | main-turn | turn | chunked |
+| --- | --- | --- | --- |
+| reply tokens | 140 / 174 | 139 / 172 | 145 / 175 |
+| audio (s) | 42.6 / 52.2 | 39.8 / 51.3 | 45.4 / 57.7 |
+| Talker tokens (`num_tokens_out`) | 1064 / 1304 | 993 / 1280 | 1147 / 1456 |
+| first text (ms) | 36 / 80 | 36 / 76 | 38 / 78 |
+| first audio (ms) | 1376 / 1649 | 1413 / 1734 | 446 / 496 |
+| Thinker, stage 0 (ms) | 1142 / 1348 | 1105 / 1382 | 1147 / 1351 |
+| Talker, stage 1 (ms) | 3568 / 5044 | 3369 / 4988 | 5112 / 8041 |
+| Code2Wav, stage 2 (ms) | 4461 / 6454 | 4541 / 6429 | 5239 / 8270 |
+| end to end (ms) | 4495 / 6498 | 4552 / 6461 | 5258 / 8302 |
