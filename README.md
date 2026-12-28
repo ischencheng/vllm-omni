@@ -19,3 +19,4 @@ The runs below are on vLLM 0.35.0 (`vllm/vllm-openai:v0.35.0`) with main `5e59ee
 - `head_keys.py` / `.txt`: the keys the head `250499822` computes from both runs' saved session rows.
 - `u111-unit-250499822/` (CPU, `u101_bench1224.py`): `tests/benchmarks/`, `tests/clients/` and two duplex client tests on the branch
   (`unit-cm-bench.xml`) and on main (`unit-main-bench.xml`).
+- `u120-trial-merge-4a2e7c144/` (CPU, `u120_1228.py`): the same suites on `d8f62c059` merged with main `4a2e7c144` (`unit-cm-bench.xml`) and on that main.
