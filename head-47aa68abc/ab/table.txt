@@ -1,0 +1,21 @@
+a [('main-turn', '4a2e7c144', 13.12, 9.07, 0), ('turn', '47aa68abc', 13.27, 8.66, 0), ('chunked', '47aa68abc', 13.02, 8.95, 2)]
+b [('chunked', '47aa68abc', 14.31, 10.09, 2), ('turn', '47aa68abc', 13.28, 9.37, 0), ('main-turn', '4a2e7c144', 14.15, 9.15, 0)]
+| c1 short (2-11, median 3, n=8) | 0.109 / 0.161 s | 0.108 / 0.159 s | 0.114 / 0.160 s |
+| c1 medium (44-93, median 52, n=16) | 0.426 / 0.715 s | 0.421 / 0.714 s | 0.211 / 0.227 s |
+| c1 long (115-175, median 126, n=8) | 0.927 / 1.240 s | 0.927 / 1.246 s | 0.210 / 0.225 s |
+| c4 short (2-10, median 3, n=16) | 0.366 / 0.437 s | 0.337 / 0.410 s | 0.339 / 0.463 s |
+| c4 medium (44-91, median 54, n=16) | 0.695 / 1.050 s | 0.720 / 1.059 s | 0.373 / 0.420 s |
+| c4 long (118-171, median 133, n=16) | 1.286 / 1.539 s | 1.243 / 1.573 s | 0.404 / 0.450 s |
+| c8 short (2-10, median 3, n=16) | 0.382 / 0.486 s | 0.370 / 0.555 s | 0.382 / 0.460 s |
+| c8 medium (44-86, median 53, n=16) | 0.698 / 0.999 s | 0.768 / 1.043 s | 0.419 / 0.491 s |
+| c8 long (93-169, median 146, n=16) | 1.461 / 1.735 s | 1.441 / 1.709 s | 0.429 / 0.475 s |
+| c1 essay (1079-1148, n=4) | 7.663 / 8.077 s | 7.661 / 8.092 s | 0.203 / 0.225 s |
+requests 420 bad 0 underrun max 0
+c1 medium e2e per audio second vs main-turn: {'turn': '+0.5%', 'chunked': '+1.7%'}
+c1 long e2e per audio second vs main-turn: {'turn': '+0.6%', 'chunked': '+3.6%'}
+c4 medium e2e per audio second vs main-turn: {'turn': '+0.5%', 'chunked': '-1.1%'}
+c4 long e2e per audio second vs main-turn: {'turn': '-1.1%', 'chunked': '-2.0%'}
+c8 medium e2e per audio second vs main-turn: {'turn': '-1.6%', 'chunked': '+6.4%'}
+c8 long e2e per audio second vs main-turn: {'turn': '+1.2%', 'chunked': '+8.1%'}
+same reply text as main-turn {'turn': 103, 'chunked': 104} of 140
+c1 audio lengths identical main-turn/turn: True

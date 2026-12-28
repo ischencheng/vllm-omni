@@ -88,3 +88,15 @@ Raw outputs behind the H100 numbers in the PR description.
 - `head-83e72c259/e2e/` (1x H100, `s12_e2e_1228.py`): `test_text_to_audio_turn_chunked` with the CUDA weekly job's selection, full log and junit XML.
   `ci-selection.txt`: what the CUDA weekly, CUDA nightly, AMD nightly and NPU nightly jobs select from the file, on the branch and on main.
 - `head-83e72c259/bridge-cost/` (CPU, `u121_bridge_cost1228.py`): time of one `llm2tts_chunked` call by prompt length, one call per Thinker output of a 160-token reply.
+
+## 2026-12-28: head `47aa68abc` (one commit on `83e72c259`: the orchestrator reads the opt-in from the stage metadata, plus tests)
+
+- `head-47aa68abc/ab/` (1x H100, `s13_base_ab1228.py`): two containers, `a/` with the arms in the order `main-turn`, `turn`, `chunked` and `b/` in the opposite one.
+  `main-turn` is main `4a2e7c144` with `minicpmo_4_5_turn.yaml`; the other two are this head. Same prompts and layout as `head-ab-e559ba875/`; each `server.log` starts
+  with the commit, `wav-sha256.txt` hashes the WAVs the Opus files were made from. `body_1228.py` prints the first-audio table (`table.txt`), `asr.json` / `asr_table.txt`
+  have the Whisper large-v3-turbo transcripts and WER, `block_end_errors.txt` the repeated or dropped phrases.
+- `head-47aa68abc/disconnect/` (1x H100, `s14_disconnect1228.py`): `busy/` 3 rounds of 64 long replies whose clients hang up, `parked/` 4 rounds of 16 with 60 ms added to
+  every Thinker step so the Talker waits between blocks. `probe_s14/` logs the status each aborted request had in its scheduler (`WAITING_FOR_STREAMING_REQ` is a parked
+  Talker) and each scheduler's requests and KV use; `disconnect.json` has the summary.
+- `head-47aa68abc/unit/` (`u123_1228.py`): `engine` is `tests/engine/` without `duplex/`, `route` every other test that drives the orchestrator; `-model`, `-core` and `-entry`
+  as in `head-83e72c259/unit/`, which has main's side of them.
