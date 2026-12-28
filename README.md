@@ -84,6 +84,7 @@ Raw outputs behind the H100 numbers in the PR description.
 - `head-83e72c259/unit/` (`u120_1228.py`): the suites in the PR and `tests/buildkite/` on the head (`unit-chunk-*.xml`) and on main (`unit-main-*.xml`);
   `l4` is 1x L4, the rest CPU. The `ci` ones ran with 8 workers, whose tests share fixed /tmp paths, so a few different cases fail on each side;
   `ci-serial-*.txt` runs `test_amd_pipeline.py` and `test_upload_pipeline.py` serially on macOS, where the same 12 fail on both.
+  `entry-repeats/`: three more runs of `tests/entrypoints/openai_api/` on each side; the four log-capture cases that differ between single runs all fail on main at least once.
 - `head-83e72c259/e2e/` (1x H100, `s12_e2e_1228.py`): `test_text_to_audio_turn_chunked` with the CUDA weekly job's selection, full log and junit XML.
   `ci-selection.txt`: what the CUDA weekly, CUDA nightly, AMD nightly and NPU nightly jobs select from the file, on the branch and on main.
 - `head-83e72c259/bridge-cost/` (CPU, `u121_bridge_cost1228.py`): time of one `llm2tts_chunked` call by prompt length, one call per Thinker output of a 160-token reply.
