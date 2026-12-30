@@ -81,3 +81,5 @@ It starts a 4.5 turn reply after the prompt's last open `<|tts_bos|>` and keeps 
   `burst` as above, and `literal` (no prefill, the user message quotes `<|tts_bos|>`, twice).
 - `unit-l4-7db514ab6/` (1x L4, `u13_1230.py`): `unit-red-main.xml` runs the new tests on main with only `handoff.py` and the test files copied in, `unit-red-nolimit.xml` on the
   branch without the bound, `unit-green-fix.xml` on the branch; `unit-fix.xml` / `unit-main.xml` run the whole files on the branch and main.
+- `unit-l4-3c3f2819b/` (1x L4, `u15_1230.py`): the PR head `3c3f2819b` (`7db514ab6` plus a docstring and one test) and that main on the prefix-hit file, the other MiniCPM-o terminal-row,
+  prewarm, Live and async-chunk tests, and the Sage-Interaction and Realtime-Venus tests.
