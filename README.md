@@ -58,3 +58,15 @@ in) only adds the bound for a request with assistant text after `<|tts_bos|>`.
 - `sched-unit-l4-trial-merge-4a2e7c144/` (1x L4, vLLM 0.36.0, `u120_1228.py`): seven scheduler test files and the duplex window-wiring one on `395c88942` merged with main `4a2e7c144`
   (`unit-prefix-l4.xml`) and on that main (`unit-main-l4.xml`).
 - `sched-unit-l4-trial-merge-5e688bbaa/` (1x L4, `u125_1228.py`): the same on main `5e688bbaa`, which has MiniCPM-o 5.5 (#12930).
+
+## 2026-12-30: the prefilled words are spoken again, on vLLM 0.36.0
+
+#13183 made `llm2tts` look for `<|tts_bos|>` from the last prompt token on, so on main a 4.5 turn reply is spoken without its prefilled start.
+The branch head `221f94294` (main `5815cb316` merged in) searches the whole prompt for 4.5 turn requests and keeps the reply-start bound.
+
+- `prefill-221f94294/` (1x H100, `pf2_prefill_1230.py` with `pf_prefill.py` and `pc3_ab.py` as its helpers): `main/` is main `5815cb316`, `fix/` is
+  `221f94294`, `slice/` is `221f94294` with the scheduler's reply-start bound removed. Per tree 17 streamed text + audio requests: `repeat` (the same request
+  three times), `multi` (2 conversations x 3 turns), `burst` (4 copies of another request at once, twice). In `results.json`, `wer` scores the transcript against
+  prefill + generated text and `wer_reply_only` against the generated text alone (Whisper small.en, sequential long-form). `audio/` is Opus 32 kbit/s.
+- `unit-l4-221f94294/` (1x L4, `u12_1230.py`): `unit-red-main.xml` runs the new tests on main with only `handoff.py` and the test files copied in,
+  `unit-green-fix.xml` on the branch; `unit-fix.xml` / `unit-main.xml` run the whole files on the branch and main.
