@@ -128,3 +128,11 @@ Raw outputs behind the H100 numbers in the PR description.
 - `head-f64f951f0/zh/` (1x H100, `s17_zh1228.py`): 8 Chinese prompts at c1 and 8 at c4 on both profiles, with audio and transcripts.
 - `head-f64f951f0/e2e/` (1x H100, `s18_e2e_1228.py`), `unit/` (`u125_1228.py`, main's side in `head-a59c8760e/unit/` and `head-86e9096a6/unit/unit-main-route.xml`),
   `bridge-cost/`: as in the directories above.
+
+## 2026-12-30: main `5815cb316` merged in (`8d884e774`), then `315451343`
+
+- `head-8d884e774/ab/` (1x H100, `s13_base_ab1228.py --order chunked,turn,main-turn`): one container, main `5815cb316` with `minicpmo_4_5_turn.yaml` and this head with both profiles.
+  `table.txt` is the first-audio table, `asr_table.txt` the Whisper large-v3-turbo WER, `audio/` Opus 32 kbit/s, `wav-sha256.txt` the hashes of the original WAVs.
+- `head-8d884e774/e2e/` (1x H100, `s18_e2e_1228.py`) and `unit/` (`u125_1228.py`, the branch and that main; `entry-repeats/` is `test_serving_speech.py` alone five times on each).
+- `head-8d884e774/unit/quoted-marker/` (CPU, `u133_1230.py`): `315451343` skips a `<|tts_bos|>` inside a closed message. `unit-red.xml` runs the bridge tests on it with the bridge of
+  `8d884e774`, `unit-green.xml` and `unit-bridge.xml` as committed.
