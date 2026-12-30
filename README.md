@@ -136,3 +136,7 @@ Raw outputs behind the H100 numbers in the PR description.
 - `head-8d884e774/e2e/` (1x H100, `s18_e2e_1228.py`) and `unit/` (`u125_1228.py`, the branch and that main; `entry-repeats/` is `test_serving_speech.py` alone five times on each).
 - `head-8d884e774/unit/quoted-marker/` (CPU, `u133_1230.py`): `315451343` skips a `<|tts_bos|>` inside a closed message. `unit-red.xml` runs the bridge tests on it with the bridge of
   `8d884e774`, `unit-green.xml` and `unit-bridge.xml` as committed.
+- `head-229835fd1/` replaces `315451343` (never pushed to the PR): the bridge looks for `<|tts_bos|>` from the last prompt token on, as `llm2tts` does. `unit/` has the suites of `u125_1228.py`
+  on the branch (main's side in `head-8d884e774/unit/`) and the red/green of the start test (`u134_1230.py`). `load/` (1x H100, `s20_loadq1230.py`): 32 replies at c16 and 64 at c32 on both profiles,
+  with audio, large-v3-turbo transcripts (`asr.json`, `asr_table.txt`), phrase errors (`block_end_errors.txt`) and peak memory (`summary.json`). `marker/` (1x H100, `pf3_prefill_1230.py --arms chunked`):
+  requests with a prefilled reply and with a quoted marker; main's side is `prefill-7db514ab6/main/` on the `evidence/minicpmo-turn-thinker-prefix-cache` branch. `e2e/` (1x H100, `s18_e2e_1228.py`).
