@@ -70,3 +70,14 @@ The branch head `221f94294` (main `5815cb316` merged in) searches the whole prom
   prefill + generated text and `wer_reply_only` against the generated text alone (Whisper small.en, sequential long-form). `audio/` is Opus 32 kbit/s.
 - `unit-l4-221f94294/` (1x L4, `u12_1230.py`): `unit-red-main.xml` runs the new tests on main with only `handoff.py` and the test files copied in,
   `unit-green-fix.xml` on the branch; `unit-fix.xml` / `unit-main.xml` run the whole files on the branch and main.
+
+### Final head `7db514ab6`
+
+It starts a 4.5 turn reply after the prompt's last open `<|tts_bos|>` and keeps the reply-start bound there. The `*-221f94294/` directories above belong to an earlier head.
+
+- `prefill-7db514ab6/` (1x H100, `pf3_prefill_1230.py` with `pf_prefill.py` and `pc3_ab.py` as its helpers), two containers: `main/` (main `5815cb316`) and `slice/` in one,
+  `fix/` (`7db514ab6`) and `duplex/` (`7db514ab6` on `minicpmo_4_5.yaml`) in the other. `slice/` is the branch without the scheduler's reply-start bound, made from its previous
+  commit `f4476f702`, which differs from `7db514ab6` only in the check that switches that bound on and in its tests. Per server 19 streamed text + audio requests: `repeat`, `multi` and
+  `burst` as above, and `literal` (no prefill, the user message quotes `<|tts_bos|>`, twice).
+- `unit-l4-7db514ab6/` (1x L4, `u13_1230.py`): `unit-red-main.xml` runs the new tests on main with only `handoff.py` and the test files copied in, `unit-red-nolimit.xml` on the
+  branch without the bound, `unit-green-fix.xml` on the branch; `unit-fix.xml` / `unit-main.xml` run the whole files on the branch and main.
