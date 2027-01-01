@@ -1,0 +1,37 @@
+===== head df934826a33cf83c520112fd51d0aef55a1e7a3d
+Running 162 items in this shard
+........................................................................ [ 44%]
+........................................................................ [ 88%]
+..................                                                       [100%]
+--- Running Summary
+162 passed in 4.37s
+===== head rc 0
+Running 1 items in this shard
+F                                                                        [100%]
+=================================== FAILURES ===================================
+E   assert [37, 37] == [37, 42]
+      
+      At index 1 diff: 37 != 42
+      Use -v to get more diff
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_next_turn_chunk_block_keeps_its_penalty_window_in_a_mixed_prefill_batch
+/opt/vllm-omni/tests/model_executor/models/minicpmo_4_5/test_talker_kstep_feedback.py:1505: assert [37, 37] == [37, 42]
+--- Running Summary
+=========================== short test summary info ============================
+FAILED tests/model_executor/models/minicpmo_4_5/test_talker_kstep_feedback.py::test_next_turn_chunk_block_keeps_its_penalty_window_in_a_mixed_prefill_batch
+1 failed, 161 deselected in 0.22s
+===== nowindow rc 1
+Running 1 items in this shard
+F                                                                        [100%]
+=================================== FAILURES ===================================
+E   ValueError: expected sequence of length 16 at dim 1 (got 20)
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_next_turn_chunk_block_keeps_its_penalty_window_in_a_mixed_prefill_batch
+/opt/trees/unbounded/vllm_omni/utils/device_copy.py:41: ValueError: expected sequence of length 16 at dim 1 (got 20)
+--- Running Summary
+=========================== short test summary info ============================
+FAILED tests/model_executor/models/minicpmo_4_5/test_talker_kstep_feedback.py::test_next_turn_chunk_block_keeps_its_penalty_window_in_a_mixed_prefill_batch
+1 failed, 161 deselected in 0.21s
+===== unbounded rc 1
+===== ready 339 s rc None
+===== curl rc 0 audio chunks 54 first audio 0.722 last text 1.69 | Once upon a time, there was a lighthouse keeper named Jack. He lived in a small cottage near the lighthouse, and his job was to keep the light burning all night long. Every day, he would climb the win

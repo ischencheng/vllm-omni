@@ -148,3 +148,6 @@ Raw outputs behind the H100 numbers in the PR description.
 - `head-be71ef42a/ab/` (1x H100, `s13_base_ab1228.py --order main-turn,turn,chunked`): one container, main with `minicpmo_4_5_turn.yaml` and this head with both profiles. `table.txt` is the first-audio
   table, `stage_table.txt` the per-stage times, `asr_table.txt` the Whisper large-v3-turbo WER and the one-word replies, `audio/` Opus 32 kbit/s, `wav-sha256.txt` the hashes of the original WAVs.
 - `head-be71ef42a/load/` (1x H100, `s20_loadq1230.py`): as `head-229835fd1/load/`. `head-be71ef42a/e2e/` (1x H100, `s18_e2e_1228.py`), `unit/` (1x L4, `u140_0101.py`, the branch and that main side by side).
+- `head-df934826a/` (1x H100, `s21_recipe0101.py`): the PR head, which adds a test and a recipe command to `be71ef42a`. `unit-head.xml` is `test_talker_kstep_feedback.py`, `unit-nowindow.xml` and
+  `unit-unbounded.xml` the new test with the penalty window emptied and with its bound removed. `recipe.sh` is the command block run as written, `driver.log` what the request got back.
+- `one_word_replies.py` counts the one-word replies in every committed `rows.json` here per profile, `one_word_replies.txt` is its output.
