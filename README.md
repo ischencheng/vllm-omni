@@ -140,3 +140,11 @@ Raw outputs behind the H100 numbers in the PR description.
   on the branch (main's side in `head-8d884e774/unit/`) and the red/green of the start test (`u134_1230.py`). `load/` (1x H100, `s20_loadq1230.py`): 32 replies at c16 and 64 at c32 on both profiles,
   with audio, large-v3-turbo transcripts (`asr.json`, `asr_table.txt`), phrase errors (`block_end_errors.txt`) and peak memory (`summary.json`). `marker/` (1x H100, `pf3_prefill_1230.py --arms chunked`):
   requests with a prefilled reply and with a quoted marker; main's side is `prefill-7db514ab6/main/` on the `evidence/minicpmo-turn-thinker-prefix-cache` branch. `e2e/` (1x H100, `s18_e2e_1228.py`).
+
+## 2027-01-01: main `ee5a96127` merged in (`89a490fd5`), head `be71ef42a`
+
+#13343 in that main moves the default turn profile's Thinker to FlashAttention and 32 requests and samples the first Talker frame of a mixed prefill batch in one go. `be71ef42a` only updates a test.
+
+- `head-be71ef42a/ab/` (1x H100, `s13_base_ab1228.py --order main-turn,turn,chunked`): one container, main with `minicpmo_4_5_turn.yaml` and this head with both profiles. `table.txt` is the first-audio
+  table, `stage_table.txt` the per-stage times, `asr_table.txt` the Whisper large-v3-turbo WER and the one-word replies, `audio/` Opus 32 kbit/s, `wav-sha256.txt` the hashes of the original WAVs.
+- `head-be71ef42a/load/` (1x H100, `s20_loadq1230.py`): as `head-229835fd1/load/`. `head-be71ef42a/e2e/` (1x H100, `s18_e2e_1228.py`), `unit/` (1x L4, `u140_0101.py`, the branch and that main side by side).
