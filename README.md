@@ -83,3 +83,16 @@ It starts a 4.5 turn reply after the prompt's last open `<|tts_bos|>` and keeps 
   branch without the bound, `unit-green-fix.xml` on the branch; `unit-fix.xml` / `unit-main.xml` run the whole files on the branch and main.
 - `unit-l4-3c3f2819b/` (1x L4, `u15_1230.py`): the PR head `3c3f2819b` (`7db514ab6` plus a docstring and one test) and that main on the prefix-hit file, the other MiniCPM-o terminal-row,
   prewarm, Live and async-chunk tests, and the Sage-Interaction and Realtime-Venus tests.
+
+## 2027-01-01: the reply-start bound comes from the Thinker's scheduler policy
+
+`466c68443` merges main `ee5a96127` and moves the bound into `MiniCPMO45SchedulerWindowPolicy.prefix_cache_hit_limit`, asked only with prefix caching on. The PR head
+`a5b1c0b93` adds one line to a test stub on top.
+
+- `prefill-466c68443/` (1x H100, `pf4_prefill_0101.py` with `pf_prefill.py` and `pc3_ab.py` as its helpers), one container, one server after the other: `main/` is main
+  `ee5a96127`, `slice/` is `466c68443` with the scheduler's call to the policy switched off, `fix/` is `466c68443`. The 19 requests per server are the ones in `prefill-7db514ab6/`.
+- `unit-l4-466c68443/` (1x L4, `u16_0101.py`): `unit-green.xml` is the prefix-hit file, `unit-nogate.xml` the new scan test without the scheduler's caching check,
+  `unit-broad-head.xml` / `unit-broad-main.xml` the scheduler, MiniCPM-o, Sage-Interaction, Realtime-Venus and config tests side by side. `probe-oldhook.log` / `probe-head.log`: the limit a
+  prefilled request gets with caching off and on, before and after the move, and the time to scan a prompt without the marker.
+- `unit-l4-a5b1c0b93/` (1x L4, `u18_0101.py`): `unit-carry.xml` is the window-carry file whose stub the head fixes, with the other users of the policy;
+  `unit-sample-{head,main}-{0..4}.xml` repeat `test_talker_cuda_sample.py` on its own.
