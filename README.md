@@ -86,8 +86,8 @@ It starts a 4.5 turn reply after the prompt's last open `<|tts_bos|>` and keeps 
 
 ## 2027-01-01: the reply-start bound comes from the Thinker's scheduler policy
 
-`466c68443` merges main `ee5a96127` and moves the bound into `MiniCPMO45SchedulerWindowPolicy.prefix_cache_hit_limit`, asked only with prefix caching on. The PR head
-`a5b1c0b93` adds one line to a test stub on top.
+`466c68443` merges main `ee5a96127` and moves the bound into `MiniCPMO45SchedulerWindowPolicy.prefix_cache_hit_limit`, asked only with prefix caching on.
+`a5b1c0b93` adds one line to a test stub, and the PR head `0506630f1` changes docs, docstrings and one test on top.
 
 - `prefill-466c68443/` (1x H100, `pf4_prefill_0101.py` with `pf_prefill.py` and `pc3_ab.py` as its helpers), one container, one server after the other: `main/` is main
   `ee5a96127`, `slice/` is `466c68443` with the scheduler's call to the policy switched off, `fix/` is `466c68443`. The 19 requests per server are the ones in `prefill-7db514ab6/`.
@@ -96,3 +96,5 @@ It starts a 4.5 turn reply after the prompt's last open `<|tts_bos|>` and keeps 
   prefilled request gets with caching off and on, before and after the move, and the time to scan a prompt without the marker.
 - `unit-l4-a5b1c0b93/` (1x L4, `u18_0101.py`): `unit-carry.xml` is the window-carry file whose stub the head fixes, with the other users of the policy;
   `unit-sample-{head,main}-{0..4}.xml` repeat `test_talker_cuda_sample.py` on its own.
+- `prefill-nodraft-0506630f1/` (1x H100, `pf5_nodraft_0101.py` on `pf4_prefill_0101.py`): the same 19 requests on the PR head with CUDA stage 0 `speculative_config: null`, so the Thinker uses the
+  stage-output cache. `unit-head.xml` is the prefix-hit, window, scheduler-streaming and bridge tests in the same container.

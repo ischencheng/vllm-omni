@@ -1,0 +1,47 @@
+===== unit 0506630f13534369a6f5ac82680341cee973d204
+bringing up nodes...
+bringing up nodes...
+
+........................................................................ [ 15%]
+........................................................................ [ 30%]
+........................................................................ [ 46%]
+........................................................................ [ 61%]
+........................................................................ [ 76%]
+........................................................................ [ 92%]
+....................................                                     [100%]
+--- Running Summary
+468 passed in 85.26s (0:01:25)
+[ERROR] `past_key_values` is part of Qwen3TTSTokenizerV2DecoderTransformerModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /opt/vllm-omni/vllm_omni/model_executor/models/qwen3_tts/tokenizer_12hz/modeling_qwen3_tts_tokenizer_v2.py.
+===== unit rc 0
+GPU 0: NVIDIA H100 80GB HBM3 (UUID: GPU-817c6da9-fd01-38c2-c634-2e577bf17072)
+
+Loading weights:   0%|          | 0/479 [00:00<?, ?it/s]
+Loading weights:  20%|██        | 98/479 [00:00<00:00, 927.96it/s]
+Loading weights:  40%|███▉      | 191/479 [00:00<00:00, 802.46it/s]
+Loading weights:  57%|█████▋    | 273/479 [00:00<00:00, 755.92it/s]
+Loading weights: 100%|██████████| 479/479 [00:00<00:00, 1323.92it/s]
+[nodraft] ready=True 375s
+[transformers] Using custom `forced_decoder_ids` from the (generation) config. This is deprecated in favor of the `task` and `language` flags/config options.
+[transformers] Passing `generation_config` together with generation-related arguments=({'suppress_tokens', 'begin_suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+[transformers] You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[nodraft] {"workload": "repeat", "conversation": 0, "turn": 0, "status": 200, "prompt_tokens": 791, "stage0_hit_tokens": 0.0, "completion_tokens": 27, "audio_s": 28.04, "ttfa_s": 0.337, "wer": 0.012, "wer_reply_only": 2.864, "opens_with": "Shou, I can help with that."}
+[nodraft] {"workload": "repeat", "conversation": 0, "turn": 1, "status": 200, "prompt_tokens": 791, "stage0_hit_tokens": 768.0, "completion_tokens": 27, "audio_s": 28.4, "ttfa_s": 0.302, "wer": 0.012, "wer_reply_only": 2.864, "opens_with": "Shou, I can help with that."}
+[nodraft] {"workload": "repeat", "conversation": 0, "turn": 2, "status": 200, "prompt_tokens": 791, "stage0_hit_tokens": 768.0, "completion_tokens": 27, "audio_s": 28.4, "ttfa_s": 0.293, "wer": 0.012, "wer_reply_only": 2.864, "opens_with": "Shou, I can help with that."}
+[nodraft] {"workload": "multi", "conversation": 0, "turn": 0, "status": 200, "prompt_tokens": 793, "stage0_hit_tokens": 0.0, "completion_tokens": 28, "audio_s": 29.88, "ttfa_s": 0.304, "wer": 0.012, "wer_reply_only": 2.783, "opens_with": "sure, I can help with that."}
+[nodraft] {"workload": "multi", "conversation": 0, "turn": 1, "status": 200, "prompt_tokens": 847, "stage0_hit_tokens": 704.0, "completion_tokens": 1, "audio_s": 18.56, "ttfa_s": 0.136, "wer": 0.0, "wer_reply_only": 63.0, "opens_with": "Sure, I can help with that."}
+[nodraft] {"workload": "multi", "conversation": 0, "turn": 2, "status": 200, "prompt_tokens": 894, "stage0_hit_tokens": 0.0, "completion_tokens": 18, "audio_s": 29.24, "ttfa_s": 0.25, "wer": 0.0, "wer_reply_only": 7.875, "opens_with": "Sure, I can help with that."}
+[nodraft] {"workload": "multi", "conversation": 1, "turn": 0, "status": 200, "prompt_tokens": 799, "stage0_hit_tokens": 768.0, "completion_tokens": 31, "audio_s": 33.8, "ttfa_s": 0.328, "wer": 0.0, "wer_reply_only": 2.739, "opens_with": "sure, I can help with that."}
+[nodraft] {"workload": "multi", "conversation": 1, "turn": 1, "status": 200, "prompt_tokens": 848, "stage0_hit_tokens": 704.0, "completion_tokens": 25, "audio_s": 29.76, "ttfa_s": 0.287, "wer": 0.012, "wer_reply_only": 3.368, "opens_with": "sure, I can help with that."}
+[nodraft] {"workload": "multi", "conversation": 1, "turn": 2, "status": 200, "prompt_tokens": 896, "stage0_hit_tokens": 768.0, "completion_tokens": 1, "audio_s": 18.44, "ttfa_s": 0.128, "wer": 0.016, "wer_reply_only": 64.0, "opens_with": "that. Sure, I can help with"}
+[nodraft] {"workload": "burst", "conversation": 0, "turn": 0, "status": 200, "prompt_tokens": 782, "burst_hit_tokens": 2304.0, "completion_tokens": 41, "audio_s": 35.16, "ttfa_s": 0.574, "wer": 0.011, "wer_reply_only": 2.1, "opens_with": "sure, I can help with that."}
+[nodraft] {"workload": "burst", "conversation": 0, "turn": 1, "status": 200, "prompt_tokens": 782, "burst_hit_tokens": 2304.0, "completion_tokens": 31, "audio_s": 27.52, "ttfa_s": 0.422, "wer": 0.0, "wer_reply_only": 2.739, "opens_with": "sure, I can help with that."}
+[nodraft] {"workload": "burst", "conversation": 0, "turn": 2, "status": 200, "prompt_tokens": 782, "burst_hit_tokens": 2304.0, "completion_tokens": 31, "audio_s": 28.76, "ttfa_s": 0.566, "wer": 0.0, "wer_reply_only": 2.739, "opens_with": "sure, I can help with that."}
+[nodraft] {"workload": "burst", "conversation": 0, "turn": 3, "status": 200, "prompt_tokens": 782, "burst_hit_tokens": 2304.0, "completion_tokens": 31, "audio_s": 28.76, "ttfa_s": 0.56, "wer": 0.0, "wer_reply_only": 2.739, "opens_with": "sure, I can help with that."}
+[nodraft] {"workload": "burst", "conversation": 1, "turn": 0, "status": 200, "prompt_tokens": 782, "burst_hit_tokens": 3072.0, "completion_tokens": 39, "audio_s": 34.92, "ttfa_s": 0.515, "wer": 0.0, "wer_reply_only": 2.25, "opens_with": "sure, I can help with that."}
+[nodraft] {"workload": "burst", "conversation": 1, "turn": 1, "status": 200, "prompt_tokens": 782, "burst_hit_tokens": 3072.0, "completion_tokens": 31, "audio_s": 28.76, "ttfa_s": 0.504, "wer": 0.0, "wer_reply_only": 2.739, "opens_with": "sure, I can help with that."}
+[nodraft] {"workload": "burst", "conversation": 1, "turn": 2, "status": 200, "prompt_tokens": 782, "burst_hit_tokens": 3072.0, "completion_tokens": 31, "audio_s": 28.52, "ttfa_s": 0.382, "wer": 0.012, "wer_reply_only": 2.783, "opens_with": "sure, I can help with that."}
+[nodraft] {"workload": "burst", "conversation": 1, "turn": 3, "status": 200, "prompt_tokens": 782, "burst_hit_tokens": 3072.0, "completion_tokens": 31, "audio_s": 28.76, "ttfa_s": 0.507, "wer": 0.0, "wer_reply_only": 2.739, "opens_with": "sure, I can help with that."}
+[nodraft] {"workload": "literal", "conversation": 0, "turn": 0, "status": 200, "prompt_tokens": 35, "completion_tokens": 8, "audio_s": 2.48, "ttfa_s": 0.149, "wer": 0.913, "wer_reply_only": 0.0, "opens_with": "The capital of France is Paris."}
+[nodraft] {"workload": "literal", "conversation": 0, "turn": 1, "status": 200, "prompt_tokens": 35, "completion_tokens": 8, "audio_s": 2.48, "ttfa_s": 0.143, "wer": 0.913, "wer_reply_only": 0.0, "opens_with": "The capital of France is Paris."}
+[nodraft] literal marker is a token: True; rows-stop warnings 0
